@@ -2,5 +2,5 @@
 * [Installation](https://github.com/introlab/rtabmap/wiki/Installation)
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
  * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Kinect-mapping)
- * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Change-parameters)
+ * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)
 * [Tools](https://github.com/introlab/rtabmap/wiki/Tools)

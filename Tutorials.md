@@ -1,13 +1,5 @@
 Tutorials of RTAB-Map. Installation instructions can be found [here](https://github.com/introlab/rtabmap/wiki/Installation).
 
-## Robot RGB-D mapping (ROS)
-If you want to use RTAB-Map with ROS, the easiest way is to use the ros-pkg provided, refer to [ROS#Demos ROS Demos]. Otherwise, you could use the RTAB-Map library in C++, giving the required inputs (see this [RGBDExample example] of usage).
-
-### Robot configurations
- * This page shows how to integrate RTAB-Map on your robot.
-  
-  <a href="https://code.google.com/p/rtabmap/wiki/SetupOnYourRobot"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/rgbd/setupA.png" alt="SetupOnYourRobot" width="400">
-
 ## Standalone RTAB-Map application
 
 ### Hand-held Kinect RGB-D Mapping

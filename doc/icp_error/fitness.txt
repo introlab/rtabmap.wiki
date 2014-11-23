@@ -1,0 +1,8 @@
+icp fitness:
+
+wrong example = 0.002064
+ok example = 0.005312
+
+visual:
+wrong example = Correspondences = 12 RANSAC inliers=10 outliers=2
+ok example = Correspondences = 69 RANSAC inliers=50 outliers=19

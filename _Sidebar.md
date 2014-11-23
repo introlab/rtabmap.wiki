@@ -1,0 +1,5 @@
+* [Wiki Home](https://github.com/introlab/rtabmap/wiki/Home)
+* [Installation](https://github.com/introlab/rtabmap/wiki/Installation)
+* [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
+ * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Kinect-mapping)
+* [Tools](https://github.com/introlab/rtabmap/wiki/Tools)

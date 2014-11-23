@@ -1,7 +1,5 @@
 Tutorials of RTAB-Map. Installation instructions can be found [here](https://github.com/introlab/rtabmap/wiki/Installation).
 
-## RTAB-Map application
-
 ### Hand-held Kinect RGB-D Mapping
  * This tutorial shows how to use RTAB-Map out-of-the-box to map an environment using a hand-held Kinect.
   
@@ -31,7 +29,7 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 
   <a href="https://github.com/introlab/rtabmap/wiki/Plot-statistics"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/PlotStatistics/figure1_attributes.png" alt="Statistics" width="400">
 
-## C++ usage (library)
+### C++ usage (library)
 
 How to use RTAB-Map library in your C++ project.
 

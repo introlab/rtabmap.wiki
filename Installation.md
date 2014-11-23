@@ -125,7 +125,9 @@ If ROS Hydro is installed, dependencies should already be satisfied.
   * Kinect Xbox 360: Install OpenNI packages: [OpenNI-MacOSX-v1.5.4.0.pkg](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-v1.5.4.0.pkg) and [Sensor-MacOSX-v5.1.0.41.pkg](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-MacOSX-v5.1.0.41.pkg).
   * XtionPRO Live: Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute 
 
-   ```$ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules```
+   ```
+$ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
+```
 
  * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 

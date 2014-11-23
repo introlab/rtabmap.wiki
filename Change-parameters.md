@@ -32,7 +32,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Source.png)
 
- 1. Increase input rate to 20/30 Hz to feed the [https://code.google.com/p/rtabmap/wiki/FastRGBDMapping#Odometry fast odometry approach used below].
+ 1. Increase input rate to 20/30 Hz to feed the [fast odometry approach used below](https://github.com/introlab/rtabmap/wiki/Change-parameters#odometry).
 
 ### RTAB-Map settings
 

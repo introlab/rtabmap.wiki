@@ -33,7 +33,7 @@ If you want to use RTAB-Map with ROS, the easiest way is to use the ros-pkg prov
   <a href="https://github.com/introlab/rtabmap/wiki/Loop-closure-detection"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/ProcessADataSet/main_loop_detected.png" alt="Appearanced-based mapping" width="400">
 
 ### Benchmark loop closure detection
- * This tutorial shows how to use rtabmap-console tool to process all data sets in the paper "[https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/b/bc/TRO2013.pdf Appearance-Based Loop Closure Detection for Online Large-Scale and Long-Term Operation]", then using MATLAB and ground truth files to show Precision/Recall curves.
+ * This tutorial shows how to use rtabmap-console tool to process all data sets in the paper "[Appearance-Based Loop Closure Detection for Online Large-Scale and Long-Term Operation](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/b/bc/TRO2013.pdf)", then using MATLAB and ground truth files to show Precision/Recall curves.
 
   <a href="https://github.com/introlab/rtabmap/wiki/Benchmark"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/Benchmark/Precision_Recall_TRO.png" alt="Benchmark" width="400">
 

@@ -1,6 +1,6 @@
 Tutorial about mapping an environment using a hand-held Kinect.
 
- * [Scanning](#scanning)  
+ * [Mapping](#mapping)  
   * [Your first map!](#yourfirstmap)  
   * [Lost Odometry (RED screens!) ](#lostodometry)
   * [Restart/New mapping session](#restart)
@@ -14,8 +14,8 @@ Tutorial about mapping an environment using a hand-held Kinect.
 
 [![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/speedup.jpeg)](http://www.youtube.com/watch?v=Bh8WZsU4YC8)
 
-<a name="scanning"/>
-## Scanning
+<a name="mapping"/>
+## Mapping
 
 <a name="yourfirstmap"/>
 ### Your first map! 

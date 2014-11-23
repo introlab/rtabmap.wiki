@@ -5,7 +5,7 @@ Tutorial about mapping an environment using a hand-held Kinect.
   * [Lost Odometry (RED screens!) ](#lostodometry)
   * [Restart/New mapping session](#restart)
   * [Open a previous mapping session](#open)
- * [Export scanned cloud](#export)
+ * [Export cloud](#export)
  * [Exporting TORO graph](#exporttoro)
  * [Increasing speed](#increasespeed)
 
@@ -113,7 +113,7 @@ $ rtabmap
  * Now you should see the clouds of the previous session.
  
 <a name="export"/>
-## Export scanned cloud
+## Export cloud
  * You can export the point clouds in PCD or PLY formats: "File -> Export 3D clouds (`*`.ply `*`.pcd)".
   
   ![106.png](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/KinectMapping/106.png)

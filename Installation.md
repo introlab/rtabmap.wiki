@@ -275,18 +275,18 @@ Input format=5 (line 117)
 
 <a name="uubuntu"/>
 ### Ubuntu (or built from source)
- # Remove the RTAB-Map's source directory.
- # Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
- # Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
+ 1. Remove the RTAB-Map's source directory.
+ 2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
+ 3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="umacosx"/>
 ### Mac OS X (standalone)
- # Drag-and-drop the application in the trash.
- # Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
- # Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
+ 1. Drag-and-drop the application in the trash.
+ 2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
+ 3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="uwindows"/>
 ### Windows (standalone)
- # Use the uninstaller provided.
- # Remove RTAB-Map's working directory in "User's directory/Documents/RTAB-Map".
- # Remove RTAB-Map's configuration file in "User's directory/.rtabmap/rtabmap.ini".
+ 1. Use the uninstaller provided.
+ 2. Remove RTAB-Map's working directory in "User's directory/Documents/RTAB-Map".
+ 3. Remove RTAB-Map's configuration file in "User's directory/.rtabmap/rtabmap.ini".

@@ -6,7 +6,7 @@ This simple example shows how to use RTAB-Map to process a data set.
 
  * Open RTAB-Map application. At the first execution, you should see a dialog saying that a working directory is created in your "Documents" folder, click ok. This working directory holds the database and log files.
 
-[https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/ProcessADataSet/dialog_working_directory.png]
+  ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/ProcessADataSet/dialog_working_directory.png)
  * At this point, you should see the main window of RTAB-Map. 
 
   ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/ProcessADataSet/main_window.png)

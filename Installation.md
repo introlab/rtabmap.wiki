@@ -11,9 +11,9 @@ This page shows how to install RTAB-Map on different systems.
   * [Mac OS X (standalone)](#umacosx)
   * [Windows (standalone)](#uwindows)
 
-***
-
 <a href="https://github.com/introlab/rtabmap/wiki/Installation#ros"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ros.png" alt="ROS" width="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#ubuntu"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#macosx"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#windows"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/windows.png" alt="Windows" width ="100"/></a> 
+
+***
 
 <a name="ros"/>
 ## ROS version <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>

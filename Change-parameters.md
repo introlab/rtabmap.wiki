@@ -1,5 +1,3 @@
-Speed up RTAB-Map for fast RGB-D mapping
-
 ## Introduction
 
 I will show in this page how we can speed-up RTAB-Map for small environments and computers with less computing power. This example will also use only codes under the *BSD License*, so without SIFT or SURF here.

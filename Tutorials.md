@@ -15,13 +15,12 @@ If you want to use RTAB-Map with ROS, the easiest way is to use the ros-pkg prov
   
   <a href="https://github.com/introlab/rtabmap/wiki/Kinect-mapping"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/KinectMapping/5.png" alt="RGB-D Kinect mapping" width="400">
 
-### Fast RGB-D Mapping
- * This tutorial shows how to setup RTAB-Map with fast odometry (~20/30Hz).
-
-  <a href="https://github.com/introlab/rtabmap/wiki/Speed-up-RTAB-Map"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/fast_odometry.png" alt="Fast RGB-D Mapping" width="400">
+### Change RTAB-Map's parameters
+ * This example shows how to change most used RTAB-Map's parameters.
+  <a href="https://code.google.com/p/rtabmap/wiki/ChangeParameters"><img src="http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/ChangeParameters/panel_1.png" alt="Parameters" width="400">
 
 ### Multi-session mapping
- * This tutorial shows a demonstration with real robot data for multi-session mapping.
+ * This tutorial shows a demonstration with real robot data for multi-session mapping. It is the data used in the paper "[Online Global Loop Closure Detection for Large-Scale Multi-Session Graph-Based SLAM](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/eb/Labbe14-IROS.pdf)".
 
   <a href="https://github.com/introlab/rtabmap/wiki/Multi-session"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/MultiSession/3.png" alt="Multi-session mapping" width="400">
 

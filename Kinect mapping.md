@@ -11,7 +11,7 @@ Tutorial about mapping an environment using a hand-held Kinect.
 
 ***
 
-[![video](http://img.youtube.com/vi/Nm2ggyAW4rw/0.jpg)](http://www.youtube.com/watch?v=Nm2ggyAW4rw)
+[![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/desktop.jpeg)](http://www.youtube.com/watch?v=Nm2ggyAW4rw)
 
 <a name="scanning"/>
 ## Scanning
@@ -74,7 +74,7 @@ $ rtabmap
 
  * Here a video example showing what happens on odometry reset and map merging.
 
-  [![video](http://img.youtube.com/vi/xbKVhZQFKgA/0.jpg)](http://www.youtube.com/watch?v=xbKVhZQFKgA)
+  [![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/redscreens.jpeg)](http://www.youtube.com/watch?v=xbKVhZQFKgA)
 
 <a name="restart"/>
 ### Restart/New mapping session
@@ -173,4 +173,4 @@ EDGE3 6 4 -0.000277 -0.001431 -0.001244 0.003501 -0.001753 -0.000819 1 0 0 0 0 0
 ## Increasing speed
 With RTAB-Map 0.7, you can use binary features to increase odometry speed. See the page [FastRGBDMapping](https://code.google.com/p/rtabmap/wiki/FastRGBDMapping) for more information.
 
-[![video](http://img.youtube.com/vi/Bh8WZsU4YC8/0.jpg)](http://www.youtube.com/watch?v=Bh8WZsU4YC8)
+[![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/speedup.jpeg)](http://www.youtube.com/watch?v=Bh8WZsU4YC8)

@@ -17,7 +17,7 @@ If you want to use RTAB-Map with ROS, the easiest way is to use the ros-pkg prov
 
 ### Change RTAB-Map's parameters
  * This example shows how to change most used RTAB-Map's parameters.
-  <a href="https://code.google.com/p/rtabmap/wiki/ChangeParameters"><img src="http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/ChangeParameters/panel_1.png" alt="Parameters" width="400">
+  <a href="https://github.com/introlab/rtabmap/wiki/Change-parameters"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/ChangeParameters/panel_1.png" alt="Parameters" width="400">
 
 ### Multi-session mapping
  * This tutorial shows a demonstration with real robot data for multi-session mapping. It is the data used in the paper "[Online Global Loop Closure Detection for Large-Scale Multi-Session Graph-Based SLAM](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/eb/Labbe14-IROS.pdf)".

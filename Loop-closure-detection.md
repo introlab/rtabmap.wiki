@@ -1,8 +1,8 @@
-= Introduction =
+## Introduction
 
 This simple example shows how to use RTAB-Map to process a data set.
 
-= Details =
+## Details
 
  * Open RTAB-Map application. At the first execution, you should see a dialog saying that a working directory is created in your "Documents" folder, click ok. This working directory holds the database and log files.
 

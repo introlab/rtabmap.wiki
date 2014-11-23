@@ -1,14 +1,23 @@
 Tutorial about mapping an environment using a hand-held Kinect.
 
-***
+ * [Scanning](#scanning)  
+  * [Your first map!](#yourfirstmap)  
+  * [Lost Odometry (RED screens!) ](#lostodometry)
+  * [Restart/New mapping session](#restart)
+  * [Open a previous mapping session](#open)
+ * [Export scanned cloud](#export)
+ * [Exporting TORO graph](#exporttoro)
+ * [Increasing speed](#increasespeed)
 
-[Return to Tutorials page.](https://code.google.com/p/rtabmap/wiki/Tutorials)
+***
 
 [![video](http://img.youtube.com/vi/Nm2ggyAW4rw/0.jpg)](http://www.youtube.com/watch?v=Nm2ggyAW4rw)
 
-# Scanning
+<a name="scanning"/>
+## Scanning
 
-## Your first map! 
+<a name="yourfirstmap"/>
+### Your first map! 
  * Open RTAB-Map. At the first start, RTAB-Map tells you that it will put some data (database, screenshots...) in your documents folder.
  ```
 $ rtabmap
@@ -30,7 +39,8 @@ $ rtabmap
   ![6.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/6.png)
   ![7.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/7.png)
 
-## Lost Odometry (RED screens!) 
+<a name="lostodometry"/>
+### Lost Odometry (RED screens!) 
  * When the background turns RED, it means that odometry cannot be computed, i.e. the odometry is lost and the mapping cannot continue. These  events would cause RED screens:
   1. Featureless environments: white walls, uniform texture, dark areas, etc. Without enough features, odometry cannot be computed. Odometry quality would be over 100 for environments with enough visual features.
   2. "Empty space" environments: For sensors like the Kinect, good features are within around 0.4 to 4 meters of the sensor. By default, features farther than 4 meters are not used. For example, if you point the sensor over a clear area where there are no objects under 4 meters, there are good chances that the odometry will lose tracking.
@@ -44,14 +54,16 @@ $ rtabmap
  * Here a video example showing what happens on odometry reset and map merging.
   [![video](http://img.youtube.com/vi/xbKVhZQFKgA/0.jpg)](http://www.youtube.com/watch?v=xbKVhZQFKgA)
 
-## Restart/New mapping session
+<a name="restart"/>
+### Restart/New mapping session
  * (**RTAB-Map>=0.7.1**) RTAB-Map has the ability to automatically merge mapping sessions together, like appending new scans to a previous map. When you press pause/resume, the mapping continues from the last pose in the same map. If you stop the mapping, then start again, a new map is created in the current database: when a loop closure will be found between the current mapping session and a previous one in the database, the maps will be merged together. When you want to start a new mapping session from a clean database, you should close the current one and create a new one, press "File->Close database" (note that a backup of the current database is automatically saved):
   ![105b.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/105b.png)
   ![105c.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/105c.png)
  * If you want to clear the current mapping session, press "Edit -> Delete memory".
   ![105a.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/105a.png)
 
-== Open a previous mapping session==
+<a name="open"/>
+### Open a previous mapping session
  * (**RTAB-Map>=0.7.1**) If you want to continue mapping in a previously saved session or to export the point clouds of  a previous session, you can do: "File -> Open database...":
   ![120.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/120.png)
   ![121.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/121.png)
@@ -63,7 +75,8 @@ $ rtabmap
   ![125.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/125.png)
  * Now you should see the clouds of the previous session.
  
-=Export scanned cloud=
+<a name="export"/>
+## Export scanned cloud
  * You can export the point clouds in PCD or PLY formats: "File -> Export 3D clouds (`*`.ply `*`.pcd)".
   ![106.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/106.png)
  * The "Export 3D clouds..." dialog will open with some options to export the clouds. By default, the clouds are regenerated with more points and are assembled together:
@@ -79,7 +92,8 @@ $ pcl_viewer cloud*
   ![13.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/13.png)
   ![14.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/14.png)
 
-# Exporting TORO graph
+<a name="exporttoro"/>
+## Exporting TORO graph
  * To know the constraints used in the graph, you can generate the TORO graph, this will save the poses of each node and the links (odometry and loop closure constraints) between them. You can select whether you want the graph optimized or not.
   ![15.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/15.png)
 ```
@@ -109,9 +123,8 @@ EDGE3 6 4 -0.000277 -0.001431 -0.001244 0.003501 -0.001753 -0.000819 1 0 0 0 0 0
 [...]
 ```
 
-# Increasing speed
+<a name="increasespeed"/>
+## Increasing speed
 With RTAB-Map 0.7, you can use binary features to increase odometry speed. See the page [FastRGBDMapping](https://code.google.com/p/rtabmap/wiki/FastRGBDMapping) for more information.
 
 [![video](http://img.youtube.com/vi/Bh8WZsU4YC8/0.jpg)](http://www.youtube.com/watch?v=Bh8WZsU4YC8)
-
-[Return to Tutorials page.](https://code.google.com/p/rtabmap/wiki/Tutorials)

@@ -1,5 +1,6 @@
-# Kinect hand-held mapping
 Tutorial about mapping an environment using a hand-held Kinect.
+
+***
 
 [Return to Tutorials page.](https://code.google.com/p/rtabmap/wiki/Tutorials)
 

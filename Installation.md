@@ -123,8 +123,12 @@ If ROS Hydro is installed, dependencies should already be satisfied.
  * [RTABMap-0.6.5-Darwin.dmg](http://bit.ly/1mAjtyL) (56 MB)
  * Sensor setup:
   * Kinect Xbox 360: Install OpenNI packages: [OpenNI-MacOSX-v1.5.4.0.pkg](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-v1.5.4.0.pkg) and [Sensor-MacOSX-v5.1.0.41.pkg](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-MacOSX-v5.1.0.41.pkg).
-  * XtionPRO Live: Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute ```$ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules```
- * [Tutorials]
+  * XtionPRO Live: Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute 
+
+   ```$ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules```
+
+ * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
+
 #### Source
  1. Install [CMake] (http://www.cmake.org/cmake/resources/software.html)
  2. Install [Qt4 libraries] (http://qt.nokia.com/downloads/downloads#qt-lib)
@@ -161,7 +165,7 @@ If ROS Hydro is installed, dependencies should already be satisfied.
 #### Issues
  * If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
 
-  <img src="http://rtabmap.googlecode.com/svn/trunk/doc/install/macIssue.png" alt="" width="800">
+  <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/install/macIssue.png" alt="" width="800">
 
  * On my machine, the SamplesConfig.xml is located here `/etc/openni/SamplesConfig.xml`, it should look like this (note GlobalMirror=False, RegistrationType and Registration are set) after modifications:
 

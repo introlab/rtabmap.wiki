@@ -73,7 +73,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
  1. Publishing visual words is only used to show features on the images in the GUI.
  2. Here we use GFTT+BRIEF visual dictionary. This binary descriptor can be used under the BSD License. Though less descriptive than SIFT/SURF, for small environnements it works ok. On large-scale environments, SURF/SIFT are preferred. **When changing the feature type, you must restart with a clean database** (Edit->Delete memory).
  3. Maximum depth is set to be under the Kinect maximum precision distance. 
- 4. The maximum words per image is set to 0 because [https://code.google.com/p/rtabmap/wiki/FastRGBDMapping#GFTT GFTT has already this parameter set below]. 
+ 4. The maximum words per image is set to 0 because [GFTT has already this parameter set below](https://github.com/introlab/rtabmap/wiki/Change-parameters#gftt). 
  5. NNDR (Nearest Neighbor Distance Ratio): Default 0.8.
  6. We use binary descriptors, so use Brute Force matching (kd-tree is only for float descriptors like SURF/SIFT).
 
@@ -81,6 +81,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/BRIEF.png)
  1. Use the smallest BRIEF descriptor. Maybe on medium size environment, more discriminative descriptors (size 32/64) would be better for loop closure detection (better likelihood for the Bayes filter).
 
+<a name="gftt"/>
 ### GFTT
 
 ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/GFTT.png)
@@ -95,7 +96,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
  1. Must be checked for RGB-D SLAM.
  2. We don't refine loop closure constraint transformations (computed visually) to save CPU time. While ICP 2D is useful on a robot with a 2D laser, 3D ICP suffers from difficult problems to detect (see [ICP page] for a discussion why ICP 3D is not used by default).
  3. When checked, the referential of the map is set according to the last node added to the map's graph, so the last map created.
- 4. I disabled local loop closure detection because I use the [FastRGBDMapping#Odometry local history approach] for odometry. I've found that activating both at the same time results in a lower quality of the map. Local loop closure detection adds also more constraints in the graph, so more time required to optimize the graph (not ideal when RTAB-Map's update rate is fast).
+ 4. I disabled local loop closure detection because I use the [local history approach](https://github.com/introlab/rtabmap/wiki/Change-parameters#odometry) for odometry. I've found that activating both at the same time results in a lower quality of the map. Local loop closure detection adds also more constraints in the graph, so more time required to optimize the graph (not ideal when RTAB-Map's update rate is fast).
 
 ### Loop closure constraint
 
@@ -110,12 +111,13 @@ I will show each panel from the Preferences dialog with the corresponding parame
  7. Binary desriptors, use Brute Force matching here too.
  8. The nearest neighbor distance ratio (NNDR) used for matching features.
 
+<a name="odometry"/>
 ### Odometry 
 
 ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Odometry.png)
 
  1. With some tests, I've found that GFTT+BRIEF gives the higher reliability across all available binary feature detectors. FAST/ORB detectors are faster than GFTT but they generate less good features to track. FREAK and BRIEF descriptors give similar results.
- 2. Local history size is used to keep a local map of the features instead of using only frame-to-frame odometry. The local map represents the 1000 most discriminative features across the past frames. **A big advantage to use the local map is to limit the camera drifting** when it is not physically moving. Another advantage is when the camera is moved in an area with less features and the **odometry looses tracking, it will be easier to track back** with the local map (with at last 1000 features) than only the last frame (that could have very low features and thus more difficult, even not possible, to resolve lost odometry). [Local loop closure in time](https://github.com/introlab/rtabmap/wiki#rgbdslam) should also be disabled when the local history is enabled.
+ 2. Local history size is used to keep a local map of the features instead of using only frame-to-frame odometry. The local map represents the 1000 most discriminative features across the past frames. **A big advantage to use the local map is to limit the camera drifting** when it is not physically moving. Another advantage is when the camera is moved in an area with less features and the **odometry looses tracking, it will be easier to track back** with the local map (with at last 1000 features) than only the last frame (that could have very low features and thus more difficult, even not possible, to resolve lost odometry). [Local loop closure in time](https://github.com/introlab/rtabmap/wiki/Change-parameters#rgbdslam) should also be disabled when the local history is enabled.
  3. It looks like that increasing this threshold to 2 cm (default 1 cm) doesn't decrease a lot the quality of the loop closure transform, because more visual words correspondences are kept.
  4. Higher this threshold, higher the quality of the loop closure transformation computed. However, less loop closures would be accepted.
  5. We just want good visual words with reliable depth values, which are under 3 m for Kinect-like sensors.

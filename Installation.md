@@ -21,7 +21,7 @@ This section shows how to install RTAB-Map ros-pkg on **ROS Hydro** (Catkin buil
 
 **Note for ROS Indigo**: You have to build OpenCV from source to have access to **nonfree module** required by RTAB-Map. See issue 8 for more details.
 
-The next instructions assume that you have setup your ROS workspace using this [http://wiki.ros.org/catkin/Tutorials/create_a_workspace tutorial]. The workspace path is `~/catkin_ws` and your `~/.bashrc` contains:
+The next instructions assume that you have setup your ROS workspace using this [tutorial](http://wiki.ros.org/catkin/Tutorials/create_a_workspace). The workspace path is `~/catkin_ws` and your `~/.bashrc` contains:
  
  ```
 source /opt/ros/hydro/setup.bash

@@ -6,7 +6,7 @@ Tutorial about mapping an environment using a hand-held Kinect.
   * [Restart/New mapping session](#restart)
   * [Open a previous mapping session](#open)
  * [Export cloud](#export)
- * [Exporting TORO graph](#exporttoro)
+ * [Export TORO graph](#exporttoro)
  * [Increasing speed](#increasespeed)
 
 ***
@@ -140,7 +140,7 @@ $ pcl_viewer cloud*
   ![14.png](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/KinectMapping/14.png)
 
 <a name="exporttoro"/>
-## Exporting TORO graph
+## Export TORO graph
  * To know the constraints used in the graph, you can generate the TORO graph, this will save the poses of each node and the links (odometry and loop closure constraints) between them. You can select whether you want the graph optimized or not.
   
   ![15.png](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/KinectMapping/15.png)

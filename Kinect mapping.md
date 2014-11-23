@@ -19,9 +19,10 @@ Tutorial about mapping an environment using a hand-held Kinect.
 <a name="yourfirstmap"/>
 ### Your first map! 
  * Open RTAB-Map. At the first start, RTAB-Map tells you that it will put some data (database, screenshots...) in your documents folder.
- ```
+
+  ```
 $ rtabmap
- ```
+```
 
 ![AZIMUT3](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/MultiSession/4.png)
 

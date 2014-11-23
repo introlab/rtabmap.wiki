@@ -14,7 +14,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### General settings (GUI)
 
-[https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/GeneralSettings.png]
+![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/GeneralSettings.png)
 
  1. This parameter should be true to update the 3D map.
  2. When odometry inliers between consecutive images are below this threshold, the background of the 3D map becomes yellow to warn the user that the scanning area doesn't have many discriminative features. Staying in this zone would cause odometry to loose tracking (red background).

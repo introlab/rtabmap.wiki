@@ -26,7 +26,7 @@ $ rtabmap
 
 ![AZIMUT3](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/MultiSession/4.png)
 
-![1.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/1.png)
+![1.png](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/KinectMapping/1.png)
   ![1.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/1.png)
   ![http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/2.png](2.png)
  * (**RTAB-Map>=0.7.1**) When the GUI is opened, the actions are disabled like in the first screenshot below. You need to create a new database or open a previous session to continue to map in it. Here we will create a new database, so click on "File -> New database..." like in the second screenshot. The third screenshot shows the progress dialog telling that the database is initialized.

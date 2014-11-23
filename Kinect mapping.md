@@ -7,7 +7,6 @@ Tutorial about mapping an environment using a hand-held Kinect.
   * [Open a previous mapping session](#open)
  * [Export cloud](#export)
  * [Export TORO graph](#exporttoro)
- * [Increasing speed](#increasespeed)
 
 ***
 
@@ -170,9 +169,3 @@ EDGE3 6 3 -0.001129 0.009211 0.004070 -0.006041 0.002271 -0.004176 1 0 0 0 0 0 1
 EDGE3 6 4 -0.000277 -0.001431 -0.001244 0.003501 -0.001753 -0.000819 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 1 0 1
 [...]
 ```
-
-<a name="increasespeed"/>
-## Increasing speed
-With RTAB-Map 0.7, you can use binary features to increase odometry speed. See the page [FastRGBDMapping](https://code.google.com/p/rtabmap/wiki/FastRGBDMapping) for more information.
-
-[![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/speedup.jpeg)](http://www.youtube.com/watch?v=Bh8WZsU4YC8)

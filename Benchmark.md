@@ -9,6 +9,7 @@ To to that, we use the tool called "rtabmap-console" created when building RTAB-
 Let's take for example the Lip6Indoor dataset. For other datasets, look at [this section](BenchmarkLoopClosureDetection) below. Download the [ENSTA page](http://cogrob.ensta-paristech.fr/assets/Lip6IndoorDataSet.tar.gz indoor dataset] on the [http://cogrob.ensta-paristech.fr/loopclosure.html). Since RTAB-Map's default parameters changed over time for RGB-D mapping/scanning, we must specify some loop closure parameters manually. A exhaustive list of all parameters can be found in "[Parameters.h](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h)".
 
 Here a mapping between parameters in the paper and those in the code:
+
 | Paper | C++ Code |
 | ----- | -------- |
 | `T_STM=30` | `Mem/STMSize=30` |
@@ -19,6 +20,7 @@ Here a mapping between parameters in the paper and those in the code:
 | SURF `T_bad=0.25` | `Kp/BadSignRatio=false` |
 
 Variable thresholds depending on the datasets:
+
 | Paper | C++ Code |
 | ----- | -------- |
 | `T_time` (s) | `Rtabmap/TimeThr` (ms) |

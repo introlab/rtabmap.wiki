@@ -46,7 +46,8 @@ While in the Preferences dialog, select "Source" on the left. Scroll down, check
 ## Start mapping 
  * Press start! (or Edit->Start)
  * When the mapping of the first map is done, the process should stop itself. Now process the second map. Select Detection->"Select source"->"Database...", and chose the second database (map2_1Hz.db or map2_10Hz.db). Redo this step after map 2 is finished, then for maps 3, 4 and 5. You should see something like this (note this video is not the actual first database):
-<wiki:video url="http://www.youtube.com/watch?v=c0qrEd5rR7M"/>
+
+  [![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/demorobotmapping.jpeg)](http://www.youtube.com/watch?v=c0qrEd5rR7M)
 
 ## Show the global map and global graph
 During the online mapping, only the local map and local graph can be visualized. After processing the data or when you do "Pause", you can request that the core generates the global graph for you. To show the global map and the global graph, select Edit->"Download graph only", then in the dialog, select "Global map optimized" (you can try the other options to see what happens). 
@@ -57,7 +58,7 @@ From RTAB-Map 0.7.1, you can press key "2" in the cloud view to show maps segmen
 
 ![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/MultiSession/5.jpg)
 
-= Results =
+## Results
 If you don't want to process all the data above and just see the results in RTAB-Map, two resulting output databases can be downloaded here:
  * [5MappingSessions_OnlineConstraint700ms.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaYVpSZWpoSW1NTVE) (with online constraint to 700 ms, like in the example above)
  * [5MappingSessions_NoOnlineConstraint.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaRDVRZ2hHVEVIdlU) (without online constraint)
@@ -67,6 +68,7 @@ If you don't want to process all the data above and just see the results in RTAB
  * Edit -> "Download all clouds (update cache)" and select "Global map optimized", this will download the global map with all point clouds data. You should see in "3D Map" view the map (you may need to scroll with the mouse to zoom out or turn the camera by clicking with the mouse in the view). If you want to see the occupancy grid map and the graph, open Window->"Show view" -> "Graph view". If it was not visible when downloading the map, you should re-download de graph (only the graph without the clouds) by clicking on Edit->"Download graph only". 
 
 Here a video comparing the two resulting databases (with and without online constraint):
-<wiki:video url="http://www.youtube.com/watch?v=XrnyhaxPCro"/>
+
+[![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/demomultisession.jpeg)](http://www.youtube.com/watch?v=XrnyhaxPCro)
 
  

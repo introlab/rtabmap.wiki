@@ -22,7 +22,9 @@ Tutorial about mapping an environment using a hand-held Kinect.
  ```
 $ rtabmap
  ```
+
 ![AZIMUT3](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/MultiSession/4.png)
+
 ![1.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/1.png)
   ![1.png](http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/1.png)
   ![http://rtabmap.googlecode.com/svn/trunk/doc/Tutorials/KinectMapping/2.png](2.png)

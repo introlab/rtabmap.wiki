@@ -1,6 +1,6 @@
 Tutorials of RTAB-Map. Installation instructions can be found [here](https://github.com/introlab/rtabmap/wiki/Installation).
 
-## Standalone RTAB-Map application
+## RTAB-Map application
 
 ### Hand-held Kinect RGB-D Mapping
  * This tutorial shows how to use RTAB-Map out-of-the-box to map an environment using a hand-held Kinect.

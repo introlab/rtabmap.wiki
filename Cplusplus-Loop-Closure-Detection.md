@@ -16,8 +16,8 @@ MyProject
 ```
 
 Files:
- * [https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CplusplusExample/CMakeLists.txt CMakeLists.txt]
- * [https://github.com/introlab/rtabmap/blob/master/examples/BOWMapping/main.cpp main.cpp]
+ * [CMakeLists.txt](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CplusplusExample/CMakeLists.txt)
+ * [main.cpp](https://github.com/introlab/rtabmap/blob/master/examples/BOWMapping/main.cpp)
  
 
 In your 'CMakeLists.txt':

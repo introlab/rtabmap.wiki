@@ -6,4 +6,5 @@
  * [Multi-session](https://github.com/introlab/rtabmap/wiki/Multi-session)
  * [Loop closure detection](https://github.com/introlab/rtabmap/wiki/Loop-closure-detection)
  * [Benchmark](https://github.com/introlab/rtabmap/wiki/Benchmark)
+ * [Plot statistics](https://github.com/introlab/rtabmap/wiki/Plot-statistics)
 * [Tools](https://github.com/introlab/rtabmap/wiki/Tools)

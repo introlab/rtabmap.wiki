@@ -75,7 +75,7 @@ $ rtabmap
 
  * Here a video example showing what happens on odometry reset and map merging.
 
-  [[[doc/video_screenshots/redscreens.jpeg]]](http://www.youtube.com/watch?v=xbKVhZQFKgA)
+  [![[doc/video_screenshots/redscreens.jpeg]]](http://www.youtube.com/watch?v=xbKVhZQFKgA)
 
 <a name="restart"/>
 ### Restart/New mapping session

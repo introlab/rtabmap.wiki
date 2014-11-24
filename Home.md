@@ -16,6 +16,6 @@ Welcome to the rtabmap wiki!
 * [IROS 2014 Kinect Challenge](https://github.com/introlab/rtabmap/wiki/IROS-2014-Kinect-Challenge)
 
 ## Home pages
- * [Home page for RGB-D Mapping](http://introlab.github.io/rtabmap)
- * [Home page for loop closure detection on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map)
- * [Home page on ROS.org](http://wiki.ros.org/rtabmap)
+ * [RTAB-Map RGB-D Mapping](http://introlab.github.io/rtabmap)
+ * [RTAB-Map Loop Closure Detection on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map)
+ * [RTAB-Map on ROS.org](http://wiki.ros.org/rtabmap)

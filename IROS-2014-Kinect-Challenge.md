@@ -17,7 +17,7 @@ The challenge was held in the exhibit room in the Palmer House Hotel. Since RTAB
 
 | Contest environment | Filtering visual features of the floor |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/palmerhouse.jpg" alt="Palmer House" width="640"> | [https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/features.png] |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/palmerhouse.jpg" alt="Palmer House" width="640"> | [[doc/IROS-Kinect-Challenge/features.png]] |
 
 ## Results
 After the mapping, no wrong loop closures were found. However, the robot missed a loop closure on the bottom of the map (because the camera was not facing the same direction), causing a wall at the end of the hall. This is a case when exploring an unknown environment, it would be better to do occasionally a 360 to see more images at different angles to find more loop closures when revisiting an area "backward". However, using [rtabmap-databaseViewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) tool, a loop closure between locations before and after exploring the hall could be detected (by reprocessing data included in the database). The result is an aligned bottom corner. There's still a misalignment on the middle-top, but the map was good enough in the time we had to do the navigation part of the contest. Section [IROS2014KinectChallenge#Updated_Results Updated Results] shows results with these remaining errors corrected. The loop closures are shown in red.
@@ -71,12 +71,13 @@ $ rosrun rtabmap rtabmap --params
 
 The following pictures show a comparison of the results with and without loop closures:
 
-| | 2D Map | 3D Cloud | 2D Map + 3D Cloud |
-| --- | --- | --- | --- |
-|Odometry-only | [[doc/IROS-Kinect-Challenge/top_map_raw.png]] | [[doc/IROS-Kinect-Challenge/top_cloud_raw.png]] | [[doc/IROS-Kinect-Challenge/top_combined_raw.png]] |
-| With loop closures | [[doc/IROS-Kinect-Challenge/top_map.png]] | [[doc/IROS-Kinect-Challenge/top_cloud.png]] | [[doc/IROS-Kinect-Challenge/top_combined.png]] |
+| | Odometry-only | With loop closures |
+| --- | --- | --- |
+| 2D Map | [[doc/IROS-Kinect-Challenge/top_map_raw.png]] | [[doc/IROS-Kinect-Challenge/top_map.png]] |
+| 3D Cloud | [[doc/IROS-Kinect-Challenge/top_cloud_raw.png]] | [[doc/IROS-Kinect-Challenge/top_cloud.png]] |
+| 2D Map + 3D Cloud | [[doc/IROS-Kinect-Challenge/top_combined_raw.png]] | [[doc/IROS-Kinect-Challenge/top_combined.png]] |
 
-| 3D Cloud (download here: [cloud.ply](https://drive.google.com/open?id=0B46akLGdg-uaSHR4VmF4NXVKRE0&authuser=0)) | 3D Cloud + 2D Map (saved with [http://wiki.ros.org/map_server map_server]: [map.pgm](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.pgm) and [map.yaml](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.yaml)) |
+| 3D Cloud (download here: [cloud.ply](https://drive.google.com/open?id=0B46akLGdg-uaSHR4VmF4NXVKRE0&authuser=0)) | 3D Cloud + 2D Map (saved with [http://wiki.ros.org/map_server map_server]: [map.pgm](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.pgm) and [map.yaml](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.yaml) ) |
 | --- | --- |
 | [[doc/IROS-Kinect-Challenge/cloud.png]] | [[doc/IROS-Kinect-Challenge/combined.png]] |
 

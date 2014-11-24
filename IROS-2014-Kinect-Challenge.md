@@ -71,7 +71,7 @@ $ rosrun rtabmap rtabmap --params
 
 The following pictures show a comparison of the results with and without loop closures:
 
-| | Odometry-only | With loop closures |
+|   | Odometry-only | With loop closures |
 | --- | --- | --- |
 | 2D Map | [[doc/IROS-Kinect-Challenge/top_map_raw.png]] | [[doc/IROS-Kinect-Challenge/top_map.png]] |
 | 3D Cloud | [[doc/IROS-Kinect-Challenge/top_cloud_raw.png]] | [[doc/IROS-Kinect-Challenge/top_cloud.png]] |

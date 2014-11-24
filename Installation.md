@@ -11,7 +11,7 @@ This page shows how to install RTAB-Map on different systems.
   * [Mac OS X (standalone)](#umacosx)
   * [Windows (standalone)](#uwindows)
 
-<a href="https://github.com/introlab/rtabmap/wiki/Installation#ros"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" width="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#ubuntu"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#macosx"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#windows"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" width ="100"/></a> 
+<a href="https://github.com/introlab/rtabmap/wiki/Installation#ros"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" width="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#ubuntu"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#macosx"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#windows"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" width ="100"/></a> 
 
 ***
 
@@ -118,7 +118,7 @@ If ROS Hydro is installed, dependencies should already be satisfied.
  4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="macosx"/>
-### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" height="20"/> 
+### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
  * [RTABMap-0.6.5-Darwin.dmg](http://bit.ly/1mAjtyL) (56 MB)
  * Sensor setup:

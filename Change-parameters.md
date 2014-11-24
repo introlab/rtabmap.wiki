@@ -91,7 +91,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 <a name="rgbdslam"/>
 ### RGBD-SLAM
 
-[[doc/Tutorials/SpeedUp/RGB-D%20SLAM.png]]
+[[doc/Tutorials/SpeedUp/RGB-D_SLAM.png]]
 
  1. Must be checked for RGB-D SLAM.
  2. We don't refine loop closure constraint transformations (computed visually) to save CPU time. While ICP 2D is useful on a robot with a 2D laser, 3D ICP suffers from difficult problems to detect (see [ICP page] for a discussion why ICP 3D is not used by default).

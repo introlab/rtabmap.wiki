@@ -8,4 +8,5 @@
  * [Benchmark](https://github.com/introlab/rtabmap/wiki/Benchmark)
  * [Plot statistics](https://github.com/introlab/rtabmap/wiki/Plot-statistics)
  * [C++ RGB-D Mapping](https://github.com/introlab/rtabmap/wiki/Cplusplus-RGBD-Mapping)
+ * [C++ Loop closure detection](https://github.com/introlab/rtabmap/wiki/Cplusplus-Loop-Closure-Detection)
 * [Tools](https://github.com/introlab/rtabmap/wiki/Tools)

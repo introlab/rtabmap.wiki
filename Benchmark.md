@@ -44,7 +44,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 ### Recision/Recall results with MATLAB
 Open MATLAB and add to path the directory of the file ShowLog.m from RTAB-Map: **rtabmap-source/Matlab/ShowLogs**. Then execute the `showlogs` method. The first path is where the **LogF.txt** dans **LogI.txt** files were saved and the second path is the ground truth. The ground truth is simply a matrix represented by a image file for convenience where white pixels are loop closures between the corresponding indexes of images and the black pixels are no loop closures. For this example, the ground truth can be downloaded here:
 
- ![](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/a/a5/Lip6Indoor.png)
+ ![Lip6Indoor](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/a/a5/Lip6Indoor.png)
 
  ```
 >> showlogs('~/Documents/RTAB-Map', '~/Documents/RTAB-Map/Lip6Indoor.png');
@@ -73,7 +73,7 @@ Recall max accepted (Precision=100%) = 98.2301% (p=0.11422), accepted=222
 ignored = 0
 ```
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/Benchmark/recall_lip6indoor.png)
+[[doc/Tutorials/Benchmark/recall_lip6indoor.png]]
 
 ## Commands for all datasets
 

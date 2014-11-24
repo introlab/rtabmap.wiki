@@ -14,14 +14,14 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### General settings (GUI)
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/GeneralSettings.png)
+[[doc/Tutorials/SpeedUp/GeneralSettings.png]]
 
  1. This parameter should be true to update the 3D map.
  2. When odometry inliers between consecutive images are below this threshold, the background of the 3D map becomes yellow to warn the user that the scanning area doesn't have many discriminative features. Staying in this zone would cause odometry to loose tracking (red background).
 
 ### 3D Rendering
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/3DRendering.png)
+[[doc/Tutorials/SpeedUp/3DRendering.png]]
 
  1. Don't show multiple clouds for the same scanned area. Clouds taken from the same point of view will be filtered to keep only the most recent one. Less point clouds shown will increase display performance.
   * Radius of the filtering zone.
@@ -30,13 +30,13 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### Source
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Source.png)
+[[doc/Tutorials/SpeedUp/Source.png]]
 
  1. Increase input rate to 20/30 Hz to feed the [fast odometry approach used below](https://github.com/introlab/rtabmap/wiki/Change-parameters#odometry).
 
 ### RTAB-Map settings
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/RTAB-Map%20settings.png)
+[[doc/Tutorials/SpeedUp/RTAB-Map settings.png]]
 
  1. Activate SLAM mode if you want to extend the current map. Deactivate to just localize in a prebuilt map.
  2. Increasing detection rate will increase the number of loop closures found when returning to a previous area, so more constraints used for the map optimization and possibly a better map quality. Increasing the detection rate will increase the map size too, so more processing power are required. At 2 Hz, the visual dictionary will increase in size 2x times faster than at 1 Hz. 
@@ -47,20 +47,20 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### Bayes filter
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Bayes%20filter.png)
+[[doc/Tutorials/SpeedUp/Bayes%20filter.png]]
 
  1. Don't regenerate all prediction matrix of the Bayes filter, just increment removed/added nodes.
  2. Use tf-idf approach to compute the likelihood, which is faster than comparing images to images.
 
 ### Memory
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Memory.png)
+[[doc/Tutorials/SpeedUp/Memory.png]]
 
  1. Bad signatures should never be ignored in RGB-D SLAM mode.
 
 ### Database
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Database.png)
+[[doc/Tutorials/SpeedUp/Database.png]]
 
  1. Keep raw sensor data in the database to be able to regenerate clouds from the resulting database.
  2. Keeping rehearsed locations are only helpful for debugging, so don't keep them.
@@ -68,7 +68,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### Visual word
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/VisualWord.png)
+[[doc/Tutorials/SpeedUp/VisualWord.png]]
 
  1. Publishing visual words is only used to show features on the images in the GUI.
  2. Here we use GFTT+BRIEF visual dictionary. This binary descriptor can be used under the BSD License. Though less descriptive than SIFT/SURF, for small environnements it works ok. On large-scale environments, SURF/SIFT are preferred. **When changing the feature type, you must restart with a clean database** (Edit->Delete memory).
@@ -78,20 +78,20 @@ I will show each panel from the Preferences dialog with the corresponding parame
  6. We use binary descriptors, so use Brute Force matching (kd-tree is only for float descriptors like SURF/SIFT).
 
 ### BRIEF
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/BRIEF.png)
+[[doc/Tutorials/SpeedUp/BRIEF.png]]
  1. Use the smallest BRIEF descriptor. Maybe on medium size environment, more discriminative descriptors (size 32/64) would be better for loop closure detection (better likelihood for the Bayes filter).
 
 <a name="gftt"/>
 ### GFTT
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/GFTT.png)
+[[doc/Tutorials/SpeedUp/GFTT.png]]
 
  1. Set maximum of 400 features to track. Increasing this number would increase processing time for odometry and visual dictionary update, though increasing quality of odometry and loop closures detected.
 
 <a name="rgbdslam"/>
 ### RGBD-SLAM
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/RGB-D%20SLAM.png)
+[[doc/Tutorials/SpeedUp/RGB-D%20SLAM.png]]
 
  1. Must be checked for RGB-D SLAM.
  2. We don't refine loop closure constraint transformations (computed visually) to save CPU time. While ICP 2D is useful on a robot with a 2D laser, 3D ICP suffers from difficult problems to detect (see [ICP page] for a discussion why ICP 3D is not used by default).
@@ -100,7 +100,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### Loop closure constraint
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/LCC.png)
+[[doc/Tutorials/SpeedUp/LCC.png]]
  
  1. Higher this threshold, higher the quality of the loop closure transformation computed. However, less loop closures would be accepted.
  2. It looks like that increasing this threshold to 2 cm (default 1 cm) doesn't decrease a lot the quality of the loop closure transform, because more visual words correspondences are kept.
@@ -114,7 +114,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 <a name="odometry"/>
 ### Odometry 
 
-![](https://raw.githubusercontent.com/introlab/rtabmap/doc/Tutorials/SpeedUp/Odometry.png)
+[[doc/Tutorials/SpeedUp/Odometry.png]]
 
  1. With some tests, I've found that GFTT+BRIEF gives the higher reliability across all available binary feature detectors. FAST/ORB detectors are faster than GFTT but they generate less good features to track. FREAK and BRIEF descriptors give similar results.
  2. Local history size is used to keep a local map of the features instead of using only frame-to-frame odometry. The local map represents the 1000 most discriminative features across the past frames. **A big advantage to use the local map is to limit the camera drifting** when it is not physically moving. Another advantage is when the camera is moved in an area with less features and the **odometry looses tracking, it will be easier to track back** with the local map (with at last 1000 features) than only the last frame (that could have very low features and thus more difficult, even not possible, to resolve lost odometry). [Local loop closure in time](https://github.com/introlab/rtabmap/wiki/Change-parameters#rgbdslam) should also be disabled when the local history is enabled.

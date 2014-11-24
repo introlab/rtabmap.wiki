@@ -36,7 +36,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### RTAB-Map settings
 
-[[doc/Tutorials/SpeedUp/RTAB-Map settings.png]]
+[[doc/Tutorials/SpeedUp/RTAB-Map_settings.png]]
 
  1. Activate SLAM mode if you want to extend the current map. Deactivate to just localize in a prebuilt map.
  2. Increasing detection rate will increase the number of loop closures found when returning to a previous area, so more constraints used for the map optimization and possibly a better map quality. Increasing the detection rate will increase the map size too, so more processing power are required. At 2 Hz, the visual dictionary will increase in size 2x times faster than at 1 Hz. 
@@ -47,7 +47,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 ### Bayes filter
 
-[[doc/Tutorials/SpeedUp/Bayes%20filter.png]]
+[[doc/Tutorials/SpeedUp/Bayes_filter.png]]
 
  1. Don't regenerate all prediction matrix of the Bayes filter, just increment removed/added nodes.
  2. Use tf-idf approach to compute the likelihood, which is faster than comparing images to images.

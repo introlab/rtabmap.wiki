@@ -33,5 +33,5 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 
 How to use RTAB-Map library in your C++ project.
 
- * [C++ usage example for RGB-D Mapping](https://github.com/introlab/rtabmap/wiki/CplusplusRGBD)
- * [C++ usage example for appearance-based loop closure detection only](https://github.com/introlab/rtabmap/wiki/CplusplusLoopClosure)
+ * [C++ usage example for RGB-D Mapping](https://github.com/introlab/rtabmap/wiki/Cplusplus-RGBD-Mapping)
+ * [C++ usage example for appearance-based loop closure detection only](https://github.com/introlab/rtabmap/wiki/Cplusplus-Loop-Closure-Detection)

@@ -10,9 +10,9 @@ Tutorial about mapping an environment using a hand-held Kinect.
 
 ***
 
-[![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/desktop.jpeg)](http://www.youtube.com/watch?v=Nm2ggyAW4rw)
+[![[doc/video_screenshots/desktop.jpeg]]](http://www.youtube.com/watch?v=Nm2ggyAW4rw)
 
-[![video](https://raw.githubusercontent.com/introlab/rtabmap/doc/video_screenshots/speedup.jpeg)](http://www.youtube.com/watch?v=Bh8WZsU4YC8)
+[![[doc/video_screenshots/speedup.jpeg]]](http://www.youtube.com/watch?v=Bh8WZsU4YC8)
 
 <a name="mapping"/>
 ## Mapping

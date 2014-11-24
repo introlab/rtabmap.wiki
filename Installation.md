@@ -11,12 +11,12 @@ This page shows how to install RTAB-Map on different systems.
   * [Mac OS X (standalone)](#umacosx)
   * [Windows (standalone)](#uwindows)
 
-<a href="https://github.com/introlab/rtabmap/wiki/Installation#ros"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ros.png" alt="ROS" width="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#ubuntu"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#macosx"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#windows"><img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/windows.png" alt="Windows" width ="100"/></a> 
+<a href="https://github.com/introlab/rtabmap/wiki/Installation#ros"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" width="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#ubuntu"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#macosx"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#windows"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" width ="100"/></a> 
 
 ***
 
 <a name="ros"/>
-## ROS version <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
+## ROS version <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
 This section shows how to install RTAB-Map ros-pkg on **ROS Hydro** (Catkin build). Note that RTAB-Map 0.6 works only with the PCL 1.7, which is the default version installed with ROS Hydro (**Fuerte and Groovy are not supported**).
 
 **Note for ROS Indigo**: You have to build OpenCV from source to have access to **nonfree module** required by RTAB-Map. See issue 8 for more details.
@@ -52,7 +52,7 @@ See [ROS page](http://wiki.ros.org/rtabmap) for an example of RTAB-Map ros-pkg u
 ## Standalone version
 
 <a name="ubuntu"/>
-### Ubuntu <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
+### Ubuntu <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
 
 #### If ROS Hydro is already installed
 If ROS Hydro is installed, dependencies should already be satisfied.
@@ -118,7 +118,7 @@ If ROS Hydro is installed, dependencies should already be satisfied.
  4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="macosx"/>
-### Mac OS X <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" height="20"/> 
+### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.jpg" alt="Mac OS X" height="20"/> 
 #### Binaries
  * [RTABMap-0.6.5-Darwin.dmg](http://bit.ly/1mAjtyL) (56 MB)
  * Sensor setup:
@@ -167,7 +167,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 #### Issues
  * If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
 
-  <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/install/macIssue.png" alt="" width="800">
+  <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/install/macIssue.png" alt="" width="800">
 
  * On my machine, the SamplesConfig.xml is located here `/etc/openni/SamplesConfig.xml`, it should look like this (note GlobalMirror=False, RegistrationType and Registration are set) after modifications:
 
@@ -198,7 +198,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 ```
 
 <a name="windows"/>
-### Windows <img src="https://raw.githubusercontent.com/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
+### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
  * ZIP
   * [RTABMap-0.7.0-win64.zip](http://bit.ly/1mM3pRs)

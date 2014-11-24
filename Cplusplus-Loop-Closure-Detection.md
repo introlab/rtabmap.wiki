@@ -159,7 +159,7 @@ int main(int argc, char * argv[])
         return 0;
 }
 ```
-Note that an exhaustive list of parameters can be found in [https://github.com/introlab/rtabmap/blob/master/rtabmap/corelib/include/rtabmap/core/Parameters.h#120 Parameters.h]. 
+Note that an exhaustive list of parameters can be found in [https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h Parameters.h]. 
 
 ## Build and run
 In your directory:

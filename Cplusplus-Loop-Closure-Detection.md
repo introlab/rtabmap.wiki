@@ -159,7 +159,7 @@ int main(int argc, char * argv[])
         return 0;
 }
 ```
-Note that an exhaustive list of parameters can be found in [https://code.google.com/p/rtabmap/source/browse/trunk/rtabmap/corelib/include/rtabmap/core/Parameters.h#120 Parameters.h]. 
+Note that an exhaustive list of parameters can be found in [https://github.com/introlab/rtabmap/blob/master/rtabmap/corelib/include/rtabmap/core/Parameters.h#120 Parameters.h]. 
 
 ## Build and run
 In your directory:
@@ -169,7 +169,7 @@ In your directory:
  $ make
  $ ./example "PATH_TO_A_DIRECTORY_OF_IMAGES"
 ```
-For image samples to test, download [https://rtabmap.googlecode.com/svn/trunk/rtabmap/bin/data/samples.zip this]... so you can do:
+For image samples to test, download [this](https://github.com/introlab/rtabmap/blob/master/rtabmap/bin/data/samples.zip)... so you can do:
  
  ```
  ./example samples

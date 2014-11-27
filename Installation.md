@@ -25,13 +25,17 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros) for installation in
 <a name="ubuntu"/>
 ### Ubuntu <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
 
-#### If ROS Hydro is already installed
-If ROS Hydro is installed, dependencies should already be satisfied.
+#### If ROS is already installed
+If ROS is installed, dependencies should already be satisfied.
 
  1. System dependencies
-  
-  ```
-  $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libfreenect-dev ros-hydro-opencv2
+  * Indigo:
+   ```
+   $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libfreenect-dev libopencv-dev 
+```
+  * Hydro:
+   ```
+   $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libfreenect-dev ros-hydro-opencv2
 ```
  2. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap)
   
@@ -45,12 +49,12 @@ If ROS Hydro is installed, dependencies should already be satisfied.
  3. Execute the application (named "rtabmap").
  4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
-#### If ROS Hydro is not installed
+#### If ROS is not installed
 
  1. System dependencies
   
   ```
-  $ sudo apt-get install cmake libsqlite3-dev libqt4-dev libpcl-1.7-all libfreenect-dev 
+  $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libfreenect-dev libopencv-dev 
 ```
   * To install `libpcl-1.7-all`, you may need to add ROS repositories by doing steps 1.2, 1.3 and 1.4 of this [page](http://wiki.ros.org/hydro/Installation/Ubuntu) (on step 1.3, use _trusty_ instead of _raring_ if you are on Ubuntu 14.04):
    * Ubuntu 14.04 LTS Trusty

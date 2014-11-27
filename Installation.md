@@ -17,36 +17,7 @@ This page shows how to install RTAB-Map on different systems.
 
 <a name="ros"/>
 ## ROS version <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
-This section shows how to install RTAB-Map ros-pkg on **ROS Hydro** (Catkin build). Note that RTAB-Map 0.6 works only with the PCL 1.7, which is the default version installed with ROS Hydro (**Fuerte and Groovy are not supported**).
-
-**Note for ROS Indigo**: You have to build OpenCV from source to have access to **nonfree module** required by RTAB-Map. See issue 8 for more details.
-
-The next instructions assume that you have setup your ROS workspace using this [tutorial](http://wiki.ros.org/catkin/Tutorials/create_a_workspace). The workspace path is `~/catkin_ws` and your `~/.bashrc` contains:
- 
- ```
-source /opt/ros/hydro/setup.bash
-source ~/catkin_ws/devel/setup.bash
-```
-
-First, you need to install the RTAB-Map standalone libraries in your Catkin workspace.
- 
- ```
-$ svn checkout http://rtabmap.googlecode.com/svn/trunk/rtabmap rtabmaplib
-$ cd rtabmaplib/build
-$ cmake -DCMAKE_INSTALL_PREFIX=~/catkin_ws/devel ..  [<---double dots included]
-$ make -j4
-$ make install
-```
-
-Now install the RTAB-Map ros-pkg in your src folder of your Catkin workspace.
- 
- ```
-$ cd ~/catkin_ws
-$ svn checkout http://rtabmap.googlecode.com/svn/trunk/ros-pkg src/rtabmap
-$ catkin_make
-```
-
-See [ROS page](http://wiki.ros.org/rtabmap) for an example of RTAB-Map ros-pkg usage.
+Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros) for installation instructions.
 
 <a name="standalone"/>
 ## Standalone version

@@ -17,7 +17,7 @@ This page shows how to install RTAB-Map on different systems.
 
 <a name="ros"/>
 ## ROS version <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
-Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros) for installation instructions.
+Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for installation instructions.
 
 <a name="standalone"/>
 ## Standalone version

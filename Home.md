@@ -13,6 +13,9 @@ Welcome to the rtabmap wiki!
  * [C++ RGB-D Mapping](https://github.com/introlab/rtabmap/wiki/Cplusplus-RGBD-Mapping)
  * [C++ Loop closure detection](https://github.com/introlab/rtabmap/wiki/Cplusplus-Loop-Closure-Detection)
 * [Tools](https://github.com/introlab/rtabmap/wiki/Tools)
+ * [Database viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) 
+ * [Odometry viewer](https://github.com/introlab/rtabmap/wiki/Tools#odometry-viewer)
+ * [Data recorder](https://github.com/introlab/rtabmap/wiki/Tools#data-recorder)
 * [IROS 2014 Kinect Challenge](https://github.com/introlab/rtabmap/wiki/IROS-2014-Kinect-Challenge)
 
 ## Home pages

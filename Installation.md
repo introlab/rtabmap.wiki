@@ -33,10 +33,10 @@ If ROS Hydro is installed, dependencies should already be satisfied.
   ```
   $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libfreenect-dev ros-hydro-opencv2
 ```
- 2. Download RTAB-Map source:  [SVN](https://code.google.com/p/rtabmap/source/checkout)
+ 2. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap)
   
   ```
-  $ svn checkout http://rtabmap.googlecode.com/svn/trunk/rtabmap rtabmap
+  $ git clone https://github.com/introlab/rtabmap.git rtabmap
   $ cd rtabmap/build
   $ cmake ..
   $ make -j4
@@ -67,7 +67,7 @@ If ROS Hydro is installed, dependencies should already be satisfied.
   $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
   $ sudo apt-get update
 ```
-  * You will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** required by RTAB-Map:
+  * If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module**:
    ```
   $ cd opencv
   $ mkdir build
@@ -76,10 +76,10 @@ If ROS Hydro is installed, dependencies should already be satisfied.
   $ make -j4
   $ sudo make install
 ```
- 2. Download RTAB-Map source:  [https://code.google.com/p/rtabmap/source/checkout SVN]
+ 2. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap)
 
   ```
-  $ svn checkout http://rtabmap.googlecode.com/svn/trunk/rtabmap rtabmap
+  $ git clone https://github.com/introlab/rtabmap.git rtabmap
   $ cd rtabmap/build
   $ cmake ..
   $ make -j4
@@ -87,6 +87,17 @@ If ROS Hydro is installed, dependencies should already be satisfied.
 ```
  3. Execute the application (named "rtabmap").
  4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+
+#### Update code
+If you want the latest changes after the git clone is done, you can update the code like this:
+  ```
+  $ cd rtabmap
+  $ git pull origin master
+  $ cd rtabmap/build
+  $ cmake ..
+  $ make -j4
+  $ make install
+```
 
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
@@ -123,10 +134,10 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   $ make -j4
   $ sudo make install
 ```
- 6. Download RTAB-Map source:  [SVN](https://code.google.com/p/rtabmap/source/checkout):
+ 6. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap):
 
   ```
-  $ svn checkout http://rtabmap.googlecode.com/svn/trunk/rtabmap rtabmap
+  $ git clone https://github.com/introlab/rtabmap.git rtabmap
   $ cd rtabmap/build
   $ cmake ..
   $ make
@@ -186,7 +197,7 @@ Example for NMake (Visual Studio 2010)
   * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
  2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
  3. Install [OpenCV 2.4+](http://opencv.org)
- 4. Install [TortoiseSVN](http://tortoisesvn.net/downloads.html) for a SVN interface
+ 4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) for a Git interface
  5. Install [zlib](http://www.zlib.net/)
   * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
   * Note if you build zlib from source: 
@@ -217,9 +228,9 @@ $ nmake install
   $ nmake
   $ nmake install
 ```
-  You would need to add the installed "bin" directory to the Path (see environnement variable).
+  You would need to add the installed "bin" directory to the Path (see environment variable).
  8. Get RTAB-Map source and build :
-  * Download RTAB-Map source: [SVN](https://code.google.com/p/rtabmap/source/checkout):
+  * Download RTAB-Map source: [Git](https://github.com/introlab/rtabmap):
 
    ```
   $ cd rtabmap/build

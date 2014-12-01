@@ -2,6 +2,10 @@ Welcome to the rtabmap wiki!
 
 ## The main sections
 * [Installation](https://github.com/introlab/rtabmap/wiki/Installation)
+ * [ROS Version](https://github.com/introlab/rtabmap_ros#rtabmap_ros)  
+ * [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu)
+ * [Mac OS X](https://github.com/introlab/rtabmap/wiki/Installation#macosx)
+ * [Windows](https://github.com/introlab/rtabmap/wiki/Installation#windows)
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
  * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Kinect-mapping)
  * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)

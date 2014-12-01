@@ -241,7 +241,7 @@ $ nmake install
   $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
   $ nmake
 ```
- 9. Execute the application (named "rtabmap").
+ 9. Execute the application (named "RTABMap.exe").
  10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="issues"/>

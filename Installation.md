@@ -187,9 +187,9 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
  * ZIP
-  * [RTABMap-0.7.0-win64.zip](http://bit.ly/1mM3pRs)
+  * [RTABMap-0.7.2-win64.zip](http://bit.ly/RTABMap072win64zip) (33 MB)
  * Installer
-  * [RTABMap-0.7.0-win64.exe](http://bit.ly/1qSgELI) (24 MB)
+  * [RTABMap-0.7.2-win64.exe](http://bit.ly/RTABMap072win64exe) (24 MB)
  * Dependencies
   * Driver for Kinect XBox 360: [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi), [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi)
   * Driver for XtionPRO Live: [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)

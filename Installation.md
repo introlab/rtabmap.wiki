@@ -138,7 +138,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   $ make -j4
   $ sudo make install
 ```
- 6. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap):
+ 6. Download RTAB-Map source:  [Releases](https://github.com/introlab/rtabmap/releases) [Latest](https://github.com/introlab/rtabmap):
 
   ```
   $ git clone https://github.com/introlab/rtabmap.git rtabmap
@@ -190,6 +190,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   * [RTABMap-0.7.0-win64.zip](http://bit.ly/1mM3pRs)
  * Installer
   * [RTABMap-0.7.0-win64.exe](http://bit.ly/1qSgELI) (24 MB)
+ * [Old releases](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing)
  * Dependencies
   * Driver for Kinect XBox 360: [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi), [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi)
   * Driver for XtionPRO Live: [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)
@@ -234,7 +235,7 @@ $ nmake install
 ```
   You would need to add the installed "bin" directory to the Path (see environment variable).
  8. Get RTAB-Map source and build :
-  * Download RTAB-Map source: [Git](https://github.com/introlab/rtabmap):
+  * Download RTAB-Map source: [Releases](https://github.com/introlab/rtabmap/releases) [Latest](https://github.com/introlab/rtabmap):
 
    ```
   $ cd rtabmap/build

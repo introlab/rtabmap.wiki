@@ -80,7 +80,7 @@ If ROS is installed, dependencies should already be satisfied.
   $ make -j4
   $ sudo make install
 ```
- 2. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap)
+ 2. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
   ```
   $ git clone https://github.com/introlab/rtabmap.git rtabmap
@@ -138,7 +138,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   $ make -j4
   $ sudo make install
 ```
- 6. Download RTAB-Map source:  see [releases](https://github.com/introlab/rtabmap/releases) or [latest](https://github.com/introlab/rtabmap)
+ 6. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
   ```
   $ git clone https://github.com/introlab/rtabmap.git rtabmap
@@ -235,7 +235,7 @@ $ nmake install
 ```
   You would need to add the installed "bin" directory to the Path (see environment variable).
  8. Get RTAB-Map source and build :
-  * Download RTAB-Map source: see [releases](https://github.com/introlab/rtabmap/releases) or [latest](https://github.com/introlab/rtabmap)
+  * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
    ```
   $ cd rtabmap/build

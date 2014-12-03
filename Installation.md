@@ -150,38 +150,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
  7. Execute the application (named "rtabmap").
  8. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
-#### Issues
- * If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
 
-  <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/install/macIssue.png" alt="" width="800">
-
- * On my machine, the SamplesConfig.xml is located here `/etc/openni/SamplesConfig.xml`, it should look like this (note GlobalMirror=False, RegistrationType and Registration are set) after modifications:
-
-  ```
-<OpenNI>
-	<Licenses>
-	</Licenses>
-	<Log writeToConsole="false" writeToFile="false">
-		<LogLevel value="3"/>
-		<Masks>
-			<Mask name="ALL" on="true"/>
-		</Masks>
-		<Dumps>
-		</Dumps>
-	</Log>
-	<ProductionNodes>
-		<GlobalMirror on="false"/> <!-- Disable mirror -->
-		<Node type="Depth" name="MyDepth">
-			<Configuration>
-				<!-- Kinect works only with RegistrationType 2. Asus works only with RegistrationType 1. -->
-                		<Property type="int" name="RegistrationType" value="2"/>
-                		<Property type="int" name="Registration" value="1"/>
-			</Configuration>
-		</Node>
-		<Node type="Image" stopOnError="false" />
-	</ProductionNodes>
-</OpenNI>
-```
 
 <a name="windows"/>
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
@@ -245,16 +214,51 @@ $ nmake install
  10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="issues"/>
-### Sensor Issues
- * Low performance of ASUS Xtion with OpenNI2 on USB3
-  * If the Xtion is not detected on USB3: try [updating the firmware](https://my.artec3d.com/kb/upgrading_asus_firmware) of the Xtion.
-  * If the Xtion is connected on an USB3 and there is a very low acquisition performance, try [this](https://my.artec3d.com/kb/ps1080) by editing the `PS1080.ini` file located in OpenNI2 installation folder (if RTAB-Map is installed with binaries, the file is in `bin/OpenNI2/Drivers/PS1080.ini`). Uncomment lines:
+## Issues
 
-   ```
+### Depth not registered to RGB
+ * If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
+
+  <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/install/macIssue.png" alt="" width="800">
+
+ * On my machine, the SamplesConfig.xml is located here `/etc/openni/SamplesConfig.xml`, it should look like this (note GlobalMirror=False, RegistrationType and Registration are set) after modifications:
+
+  ```
+<OpenNI>
+	<Licenses>
+	</Licenses>
+	<Log writeToConsole="false" writeToFile="false">
+		<LogLevel value="3"/>
+		<Masks>
+			<Mask name="ALL" on="true"/>
+		</Masks>
+		<Dumps>
+		</Dumps>
+	</Log>
+	<ProductionNodes>
+		<GlobalMirror on="false"/> <!-- Disable mirror -->
+		<Node type="Depth" name="MyDepth">
+			<Configuration>
+				<!-- Kinect works only with RegistrationType 2. Asus works only with RegistrationType 1. -->
+                		<Property type="int" name="RegistrationType" value="2"/>
+                		<Property type="int" name="Registration" value="1"/>
+			</Configuration>
+		</Node>
+		<Node type="Image" stopOnError="false" />
+	</ProductionNodes>
+</OpenNI>
+```
+
+### Low performance of ASUS Xtion with OpenNI2 on USB3
+ * If the Xtion is not detected on USB3: try [updating the firmware](https://my.artec3d.com/kb/upgrading_asus_firmware) of the Xtion.
+ * If the Xtion is connected on an USB3 and there is a very low acquisition performance, try [this](https://my.artec3d.com/kb/ps1080) by editing the `PS1080.ini` file located in OpenNI2 installation folder (if RTAB-Map is installed with binaries, the file is in `bin/OpenNI2/Drivers/PS1080.ini`). Uncomment lines:
+
+  ```
 USB interface=2 (line 28)
 Input format=1 (line 50)
 Input format=5 (line 117)
 ```
+
 
 <a name="uninstall"/>
 ## Uninstall

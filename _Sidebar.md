@@ -4,7 +4,7 @@
  * [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu)
  * [Mac OS X](https://github.com/introlab/rtabmap/wiki/Installation#macosx)
  * [Windows](https://github.com/introlab/rtabmap/wiki/Installation#windows)
- * [Sensor Issues](#issues)
+ * [Sensor Issues](https://github.com/introlab/rtabmap/wiki/Installation#issues)
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
  * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Kinect-mapping)
  * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)

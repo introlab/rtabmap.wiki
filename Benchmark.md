@@ -46,8 +46,15 @@ Open MATLAB and add to path the directory of the file ShowLog.m from RTAB-Map: *
 
  [[doc/Tutorials/Benchmark/Lip6Indoor.png]]
 
- ```
->> showlogs('~/Documents/RTAB-Map', '~/Documents/RTAB-Map/Lip6Indoor.png');
+ * MATLAB:
+  ```
+>> showlogs('~/.', '~/Lip6Indoor.png');
+```
+
+ * Octave 3.8 (copy files from [[https://github.com/introlab/rtabmap/tree/master/Matlab/ShowLogs|rtabmap/Matlab/ShowLogs]] in the current directory where `LogF.txt` and `LogI.txt` are):
+   ```
+$ octave
+octave:1> showlogs('.', 'Lip6Indoor.png');
 ```
 
 Figure 9 is the Precision/Recall curve and you should see an output like this:

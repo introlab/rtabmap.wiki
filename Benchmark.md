@@ -6,7 +6,7 @@ To to that, we use the tool called "rtabmap-console" created when building RTAB-
 
 ## Processing a dataset with rtabmap-console
 
-Let's take for example the Lip6Indoor dataset. For other datasets, look at [this section](https://github.com/introlab/rtabmap/wiki/Benchmark#commands-for-all-datasets) below. Download the [ENSTA page](http://cogrob.ensta-paristech.fr/assets/Lip6IndoorDataSet.tar.gz indoor dataset] on the [http://cogrob.ensta-paristech.fr/loopclosure.html). Since RTAB-Map's default parameters changed over time for RGB-D mapping/scanning, we must specify some loop closure parameters manually. A exhaustive list of all parameters can be found in "[Parameters.h](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h)".
+Let's take for example the Lip6Indoor dataset. For other datasets, look at [this section](https://github.com/introlab/rtabmap/wiki/Benchmark#commands-for-all-datasets) below. Download the [indoor dataset](http://cogrob.ensta-paristech.fr/assets/Lip6IndoorDataSet.tar.gz] on the [ENSTA](http://cogrob.ensta-paristech.fr/loopclosure.html) page. Since RTAB-Map's default parameters changed over time for RGB-D mapping/scanning, we must specify some loop closure parameters manually. A exhaustive list of all parameters can be found in "[Parameters.h](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h)".
 
 Here a mapping between parameters in the paper and those in the code:
 

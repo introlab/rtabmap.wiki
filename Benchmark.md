@@ -51,7 +51,7 @@ Open MATLAB and add to path the directory of the file ShowLog.m from RTAB-Map: *
 >> showlogs('~/.', '~/Lip6Indoor.png');
 ```
 
- * Octave 3.8 (copy files from [[https://github.com/introlab/rtabmap/tree/master/Matlab/ShowLogs|rtabmap/Matlab/ShowLogs]] in the current directory where `LogF.txt` and `LogI.txt` are):
+ * Octave 3.8 (copy files from [rtabmap/Matlab/ShowLogs](https://github.com/introlab/rtabmap/tree/master/Matlab/ShowLogs) in the current directory where `LogF.txt` and `LogI.txt` are):
    ```
 $ octave
 octave:1> showlogs('.', 'Lip6Indoor.png');

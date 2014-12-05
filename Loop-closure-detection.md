@@ -2,6 +2,9 @@
 
 This simple example shows how to use RTAB-Map to process a data set.
 
+<a href="http://www.youtube.com/watch?v=LlcqK5HJeQU" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/loopclosuredemo.jpeg"
+ alt="video" title="video"/></a>
+
 ## Details
 
  * Open RTAB-Map application. At the first execution, you should see a dialog saying that a working directory is created in your "Documents" folder, click ok. This working directory holds the database and log files.
@@ -61,12 +64,15 @@ This simple example shows how to use RTAB-Map to process a data set.
  * You can try with larger data sets that you can find at [RTAB-Map on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map):
   * UdeS data set:
   
-   [![[doc/video_screenshots/udes.jpeg]]](http://www.youtube.com/watch?v=0zWs6jTaAwQ)
+   <a href="http://www.youtube.com/watch?v=0zWs6jTaAwQ" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/udes.jpeg"
+ alt="video" title="video"/></a>
 
   * NFSMW data set
 
-   [![[doc/video_screenshots/nfsmw1.jpeg]]](http://www.youtube.com/watch?v=kghs6XM8Yzw)
+   <a href="http://www.youtube.com/watch?v=kghs6XM8Yzw" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/nfsmw1.jpeg"
+ alt="video" title="video"/></a>
 
-   [![[doc/video_screenshots/nfsmw2.jpeg]]](http://www.youtube.com/watch?v=awV2Xbjq7OM)
+   <a href="http://www.youtube.com/watch?v=awV2Xbjq7OM" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/nfsmw2.jpeg"
+ alt="video" title="video"/></a>
 
    

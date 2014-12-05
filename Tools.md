@@ -60,8 +60,9 @@ Using this database: [input.db](https://docs.google.com/uc?id=0B46akLGdg-uaUnowO
   ./rtabmap-odometryViewer -hz 10 -db input.db -bin -clouds 0 -in 0.005 -bin_brief_bytes 64
   ./rtabmap-odometryViewer -hz 10 -db input.db -icp -in 0.04 -v 0.02 -clouds 0 -f 1 -i 30
 ```
-  
-  [ [[doc/video_screenshots/odomcomparison.jpeg]] ](http://www.youtube.com/watch?v=3xggFmS5-1s)
+
+  <a href="http://www.youtube.com/watch?v=3xggFmS5-1s" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/odomcomparison.jpeg"
+ alt="video" title="video"/></a>
 
 ## Data recorder
 This tool can be used to record images from a webcam or an OpenNI camera (with depth) to RTAB-Map database format, which can be after used as input for RTAB-Map.

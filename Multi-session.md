@@ -47,7 +47,8 @@ While in the Preferences dialog, select "Source" on the left. Scroll down, check
  * Press start! (or Edit->Start)
  * When the mapping of the first map is done, the process should stop itself. Now process the second map. Select Detection->"Select source"->"Database...", and chose the second database (map2_1Hz.db or map2_10Hz.db). Redo this step after map 2 is finished, then for maps 3, 4 and 5. You should see something like this (note this video is not the actual first database):
 
-  [![[doc/video_screenshots/demorobotmapping.jpeg]]](http://www.youtube.com/watch?v=c0qrEd5rR7M)
+  <a href="http://www.youtube.com/watch?v=c0qrEd5rR7M" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/demorobotmapping.jpeg"
+ alt="video" title="video"/></a>
 
 ## Show the global map and global graph
 During the online mapping, only the local map and local graph can be visualized. After processing the data or when you do "Pause", you can request that the core generates the global graph for you. To show the global map and the global graph, select Edit->"Download graph only", then in the dialog, select "Global map optimized" (you can try the other options to see what happens). 
@@ -69,6 +70,6 @@ If you don't want to process all the data above and just see the results in RTAB
 
 Here a video comparing the two resulting databases (with and without online constraint):
 
-[![[doc/video_screenshots/demomultisession.jpeg]]](http://www.youtube.com/watch?v=XrnyhaxPCro)
-
+<a href="http://www.youtube.com/watch?v=XrnyhaxPCro" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/demomultisession.jpeg"
+ alt="video" title="video"/></a>
  

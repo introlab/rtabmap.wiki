@@ -10,9 +10,11 @@ Tutorial about mapping an environment using a hand-held Kinect.
 
 ***
 
-[[[doc/video_screenshots/desktop.jpeg]]](http://www.youtube.com/watch?v=Nm2ggyAW4rw)
+<a href="http://www.youtube.com/watch?v=Nm2ggyAW4rw" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/desktop.jpeg"
+ alt="video" title="video"/></a>
 
-[[[doc/video_screenshots/speedup.jpeg]]](http://www.youtube.com/watch?v=Bh8WZsU4YC8)
+<a href="http://www.youtube.com/watch?v=Bh8WZsU4YC8" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/speedup.jpeg"
+ alt="video" title="video"/></a>
 
 <a name="mapping"/>
 ## Mapping
@@ -75,7 +77,8 @@ $ rtabmap
 
  * Here a video example showing what happens on odometry reset and map merging.
 
-  [![[doc/video_screenshots/redscreens.jpeg]]](http://www.youtube.com/watch?v=xbKVhZQFKgA)
+  <a href="http://www.youtube.com/watch?v=xbKVhZQFKgA" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/redscreens.jpeg"
+ alt="video" title="video"/></a>
 
 <a name="restart"/>
 ### Restart/New mapping session

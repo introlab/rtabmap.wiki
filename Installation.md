@@ -170,7 +170,7 @@ Example for NMake (Visual Studio 2010)
   * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
  2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
  3. Install [OpenCV 2.4+](http://opencv.org)
- 4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) for a Git interface
+ 4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) or [GitHub for Windows](https://windows.github.com/) for a Git interface
  5. Install [zlib](http://www.zlib.net/)
   * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
   * Note if you build zlib from source: 

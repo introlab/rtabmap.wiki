@@ -16,7 +16,7 @@ Here a mapping between parameters in the paper and those in the code:
 | `T_similarity=20%` | `Mem/RehearsalSimilarity=0.2` |
 | `T_recent=20%` | `Mem/RecentWmRatio=0.2` |
 | SURF dimension = 64 | `SURF/Extended=false` |
-| SURF `T_maxFeatures=400` || `Kp/WordsPerImage=400` |
+| SURF `T_maxFeatures=400` | `Kp/WordsPerImage=400` |
 | SURF `T_bad=0.25` | `Kp/BadSignRatio=false` |
 
 Variable thresholds depending on the datasets:

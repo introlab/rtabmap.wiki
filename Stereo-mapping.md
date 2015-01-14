@@ -19,6 +19,6 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
    | GFTT maximum corners | GFTT/MaxCorners | 500 |
    | Source detection rate | | 20 Hz |
 
- * Download this database [stereo_20Hz.db](https://drive.google.com/open?id=0B46akLGdg-uaTGczdXIta0hrblU&authuser=0) containing 1034 stereo images at 20 Hz. 
+ * Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) containing 1034 stereo images at 20 Hz. 
  * Select this database as source: "Menu Detection -> Select source -> Database..."
  * Press start! When the mapping is finished, you should have something like the screenshot above.

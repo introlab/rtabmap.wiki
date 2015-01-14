@@ -5,6 +5,11 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
   
   <a href="https://github.com/introlab/rtabmap/wiki/Kinect-mapping"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/KinectMapping/5.png" alt="RGB-D Kinect mapping" width="400">
 
+### Hand-held Stereo Mapping
+ * This tutorial shows how to use RTAB-Map to map an environment using a hand-held Stereo camera.
+  
+  <a href="https://github.com/introlab/rtabmap/wiki/Stereo-mapping"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.png" alt="Stereo mapping" width="400">
+
 ### Change RTAB-Map's parameters
  * This example shows how to change most used RTAB-Map's parameters.
   <a href="https://github.com/introlab/rtabmap/wiki/Change-parameters"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/ChangeParameters/panel_1.png" alt="Parameters" width="400">

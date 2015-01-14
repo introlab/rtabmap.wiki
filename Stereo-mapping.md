@@ -11,13 +11,13 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
  * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
   * Here are the main parameters changed from the defaults:
 
-    | Parameter | Value |
-   | --- | --- |
-   | Odometry inlier distance | 0.1 m |
-   | Odometry minimum inliers | 10 |
-   | Odometry max depth | 10 m |
-   | GFTT maximum features | 500 |
-   | Source detection rate | 20 Hz |
+    | Parameter (GUI) | Parameter (code) | Value |
+   | --- | --- | --- |
+   | Odometry inlier distance | Odom/InlierDistance | 0.1 m |
+   | Odometry minimum inliers | Odom/MinInliers | 10 |
+   | Odometry max depth | Odom/MaxDepth | 10 m |
+   | GFTT maximum corners | GFTT/MaxCorners | 500 |
+   | Source detection rate | | 20 Hz |
 
  * Download this database [stereo20Hz.db](https://docs.google.com/uc?export=download&confirm=kweM&id=0B46akLGdg-uaR1dWQ2kwYVphZGc) containing stereo images at 20 Hz. 
  * Select this database as source: "Menu Detection -> Select source -> Database..."

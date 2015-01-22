@@ -21,7 +21,7 @@ Files:
  
 
 In your 'CMakeLists.txt':
- ```
+ ```cmake
 cmake_minimum_required(VERSION 2.8)
 PROJECT( MyProject )
 
@@ -49,7 +49,7 @@ Note that OpenCV and RTABMap dependencies should be found automatically by cmake
 
 ### Code
 The 'main.cpp':
- ```
+ ```cpp
 #include "rtabmap/core/Rtabmap.h"
 #include "rtabmap/core/Camera.h"
 #include <opencv2/core/core.hpp>
@@ -164,20 +164,20 @@ Note that an exhaustive list of parameters can be found in [Parameters.h](https:
 ## Build and run
 In your directory:
  
- ```
+ ```bash
  $ cmake .
  $ make
  $ ./example "PATH_TO_A_DIRECTORY_OF_IMAGES"
 ```
 For image samples to test, download [this](https://github.com/introlab/rtabmap/raw/master/bin/data/samples.zip)... so you can do:
  
- ```
+ ```bash
  ./example samples
 ```
 
 ## Output
 You should see something like this:
- ```
+ ```bash
 $ ./example samples
 
 Processing images... from directory "samples"
@@ -272,7 +272,7 @@ Saving Long-Term Memory to "LTM.db"...
 
 Print the graph generated using Graphiz:
  
- ```
+ ```bash
 $ neato -Tpdf Graph.dot -o out.pdf
 ```
 

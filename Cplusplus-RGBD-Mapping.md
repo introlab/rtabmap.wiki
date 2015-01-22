@@ -21,7 +21,7 @@ Files:
  * [MapBuilder.h](https://github.com/introlab/rtabmap/blob/master/examples/RGBDMapping/MapBuilder.h)
 
 In your 'CMakeLists.txt':
- ```
+ ```cmake
 cmake_minimum_required(VERSION 2.8)
 PROJECT( MyProject )
 
@@ -57,7 +57,7 @@ TARGET_LINK_LIBRARIES(rgbd_example ${LIBRARIES})
 
 ### Code
 The 'main.cpp'
- ```
+ ```cpp
 #include "rtabmap/core/Rtabmap.h"
 #include "rtabmap/core/RtabmapThread.h"
 #include "rtabmap/core/CameraRGBD.h"
@@ -137,7 +137,7 @@ int main(int argc, char * argv[])
 ```
 
 The MapBuilder class (for visualization):
- ```
+ ```cpp
 #ifndef MAPBUILDER_H_
 #define MAPBUILDER_H_
 
@@ -349,7 +349,7 @@ private:
 
 ## Build and run
 In your directory:
- ```
+ ```bash
  $ cmake .
  $ make
  $ ./rgbd_example

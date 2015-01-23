@@ -120,6 +120,7 @@ $ rtabmap
   
   [[doc/Tutorials/KinectMapping/106.png]]
 
+ * If you just opened a database, you should do "Edit -> Download all clouds (update cache) **to enable the Export action**.
  * The "Export 3D clouds..." dialog will open with some options to export the clouds. By default, the clouds are regenerated with more points and are assembled together:
   
   [[doc/Tutorials/KinectMapping/107.png]]

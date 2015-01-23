@@ -116,11 +116,10 @@ $ rtabmap
  
 <a name="export"/>
 ## Export cloud
- * You can export the point clouds in PCD or PLY formats: "File -> Export 3D clouds (`*`.ply `*`.pcd)".
+ * You can export the point clouds in PCD or PLY formats: "File -> Export 3D clouds (`*`.ply `*`.pcd)". If you just opened a database, you should do "Edit -> Download all clouds (update cache) **to enable the Export action**.
   
   [[doc/Tutorials/KinectMapping/106.png]]
 
- * If you just opened a database, you should do "Edit -> Download all clouds (update cache) **to enable the Export action**.
  * The "Export 3D clouds..." dialog will open with some options to export the clouds. By default, the clouds are regenerated with more points and are assembled together:
   
   [[doc/Tutorials/KinectMapping/107.png]]

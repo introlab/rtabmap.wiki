@@ -357,4 +357,4 @@ In your directory:
  $ ./rgbd_example
 ```
 
-You should see a window with the 3D map constructing. If the background turns red, that means that odometry cannot be computed.
+You should see a window with the 3D map constructing. If the background turns red, that means that odometry cannot be computed: visit the **Lost Odometry** section on [this page](https://github.com/introlab/rtabmap/wiki/Kinect-mapping) for more information.

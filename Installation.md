@@ -166,7 +166,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 
 #### Source
 Example for NMake (Visual Studio 2010)
- 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "Execute as Administrator"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
+ 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
   * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
  2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
  3. Install [OpenCV 2.4+](http://opencv.org)

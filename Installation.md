@@ -106,10 +106,13 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
- * [RTABMap-0.6.5-Darwin.dmg](http://bit.ly/1mAjtyL) (56 MB)
- * Sensor setup:
-  * Kinect Xbox 360: Install OpenNI packages: [OpenNI-MacOSX-v1.5.4.0.pkg](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-v1.5.4.0.pkg) and [Sensor-MacOSX-v5.1.0.41.pkg](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-MacOSX-v5.1.0.41.pkg).
-  * XtionPRO Live: Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute 
+ * [RTABMap-0.8.3-Darwin.dmg](http://bit.ly/RTABMap083dmg) (60 MB)
+ * Kinect Xbox 360:
+  * Install libusb [libusb-1.0.18.pkg](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaMVp5Z05BZlVMeHc) or `sudo port install libusb +universal`
+  * Install [OpenNI](https://github.com/OpenNI/OpenNI) [OpenNI-Bin-Dev-MacOSX-v1.5.7.10.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaU1dLOFJ0Q280Qmc) `sudo ./install.sh`
+  * Install [Kinect Sensor] (https://github.com/avin2/SensorKinect) [Sensor-Bin-MacOSX-v5.1.2.1.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaajM0X1pQYzFVRzg).`sudo ./install.sh`
+ * XtionPRO Live: 
+  * Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute 
 
    ```
 $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules

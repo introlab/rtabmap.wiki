@@ -1,4 +1,4 @@
-We will process consecutively five input databases that contain data taken from a robot during five mapping sessions. Databases at 1 Hz (smaller size) and 10 Hz (high feedback) are provided of the same experiments with the respective RTAB-Map settings files. The databases were created from the ROS bags on [ROS](https://code.google.com/p/rtabmap/wiki/ROS#Multi-session_mapping) page by using [data_recorder](https://code.google.com/p/rtabmap/wiki/ROS#data_recorder) node.
+We will process consecutively five input databases that contain data taken from a robot during five mapping sessions. Databases at 1 Hz (smaller size) and 10 Hz (high feedback) are provided of the same experiments with the respective RTAB-Map settings files. The databases were created from the ROS bags on [ROS](http://wiki.ros.org/rtabmap_ros#Multi-session_mapping) page by using [data_recorder](http://wiki.ros.org/rtabmap_ros#data_recorder) node.
 
 [[doc/Tutorials/MultiSession/3.png]]
 

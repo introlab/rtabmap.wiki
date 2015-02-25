@@ -25,7 +25,7 @@ We will process consecutively five input databases that contain data taken from 
 
 For these experiments, some parameters are modified from the default ones. To simplify, a settings file is provided with the map data above. Open RTAB-Map, then go in Window -> Preferences -> General settings (GUI). Click on "Load settings (*.ini)" and select the settings file downloaded (multi-session1Hz.ini or multi-session10Hz.ini).
 
-There two differences between the two ini files:
+There are two differences between the two ini files:
  * 1 Hz, ensure processing all images
   * Rtabmap\DetectionRate=0
   * Rtabmap\ImageBufferSize=0

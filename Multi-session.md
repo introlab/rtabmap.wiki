@@ -27,11 +27,11 @@ For these experiments, some parameters are modified from the default ones. To si
 
 There are two differences between the two ini files:
  * 1 Hz, ensure processing all images
-  * Rtabmap\DetectionRate=0
-  * Rtabmap\ImageBufferSize=0
+  * Rtabmap/DetectionRate=0
+  * Rtabmap/ImageBufferSize=0
  * 10 Hz, only process 1 of 10 images (detection rate still at 1 Hz)
-  * Rtabmap\DetectionRate=1
-  * Rtabmap\ImageBufferSize=1
+  * Rtabmap/DetectionRate=1
+  * Rtabmap/ImageBufferSize=1
 
 ## Set database source
 While in the Preferences dialog, select "Source" on the left. Scroll down, check "Database source" and select the first database downloaded (map1_1Hz.db or map1_10Hz.db). Odometry was saved in databases so leave uncheck "Ignore odometry". Now scroll up to "Input rate". Set 1 Hz if you downloaded the 1 Hz databases or 10 Hz if you downloaded the 10 Hz databases. Press "Ok" to close the dialog.

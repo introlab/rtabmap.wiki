@@ -38,10 +38,9 @@ While in the Preferences dialog, select "Source" on the left. Scroll down, check
 
  [[doc/Tutorials/MultiSession/1.png]]
 
-## Clean output database and initialization 
- * Just to make sure to start with an empty database, do Edit -> "Delete memory" and then press "yes".
- * Do Edit->"Apply settings to detector", this will initialize the core mapping module.
- * For visualization, it is recommended to show the "3D Map", "Loop closure detection" and "Graph view" panels. To open these panels, select Window -> "Show view".
+## Initialization 
+ * Do File -> "New Database".
+ * For visualization, it is recommended to show the "3D Map", "Loop closure detection" and "Graph view" panels. To open these panels, select "Window" -> "Show view".
 
 ## Start mapping 
  * Press start! (or Edit->Start)
@@ -64,8 +63,7 @@ If you don't want to process all the data above and just see the results in RTAB
  * [5MappingSessions_OnlineConstraint700ms.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaYVpSZWpoSW1NTVE) (with online constraint to 700 ms, like in the example above)
  * [5MappingSessions_NoOnlineConstraint.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaRDVRZ2hHVEVIdlU) (without online constraint)
 
- * To load an output database, go in Preferences -> "RTAB-Map settings" and set the database path to the downloaded database and press "Ok".
- * Edit -> "Apply settings to detector", this will make the core to load the database.
+ * To load these databases, do File -> "Open database...".
  * Edit -> "Download all clouds (update cache)" and select "Global map optimized", this will download the global map with all point clouds data. You should see in "3D Map" view the map (you may need to scroll with the mouse to zoom out or turn the camera by clicking with the mouse in the view). If you want to see the occupancy grid map and the graph, open Window->"Show view" -> "Graph view". If it was not visible when downloading the map, you should re-download de graph (only the graph without the clouds) by clicking on Edit->"Download graph only". 
 
 Here a video comparing the two resulting databases (with and without online constraint):

@@ -14,10 +14,6 @@ This tutorial will show the power of GUI for online monitoring of the core proce
 
   [[doc/Tutorials/PlotStatistics/menu_pdf.png]]
 
- * Apply settings to the detector : Menu Edit -> "Apply settings to the detector".
-
-  [[doc/Tutorials/PlotStatistics/menu_apply.png]]
-
  * You should see some tabs appearing at the bottom of the Statistics panel. Expand the Timing tab. You should now see a main window like this (vertical layout is set in the GUI settings of the Preferences dialog).
 
   [[doc/Tutorials/PlotStatistics/main_begin.png]]

@@ -106,6 +106,7 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
+ * [RTABMap-0.8.5-Darwin.dmg](http://bit.ly/RTABMap085dmg) (60 MB)
  * [RTABMap-0.8.3-Darwin.dmg](http://bit.ly/RTABMap083dmg) (60 MB)
  * Kinect Xbox 360:
   * Install libusb: [libusb-1.0.18.pkg](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaMVp5Z05BZlVMeHc) or `sudo port install libusb +universal`
@@ -159,10 +160,10 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
  * ZIP
-  * [RTABMap-0.8.3-win64.zip](http://bit.ly/RTABMap083win64zip) (33 MB)
+  * [RTABMap-0.8.5-win64.zip](http://bit.ly/RTABMap085win64zip) (33 MB)
   * [RTABMap-0.7.2-win64.zip](http://bit.ly/RTABMap072win64zip) (33 MB)
  * Installer
-  * [RTABMap-0.8.3-win64.exe](http://bit.ly/RTABMap083win64exe) (24 MB)
+  * [RTABMap-0.8.5-win64.exe](http://bit.ly/RTABMap085win64exe2) (24 MB)
   * [RTABMap-0.7.2-win64.exe](http://bit.ly/RTABMap072win64exe) (24 MB)
  * Driver for Kinect XBox 360 / Kinect for Windows:
   * **Windows 8**: Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808) (Note for 0.8.3: **select OpenNI2 driver in RTAB-Map**: "Detection-> Select source -> RGB-D Camera -> Xtion PRO LIVE-> OpenNI2")

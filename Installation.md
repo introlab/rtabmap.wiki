@@ -97,7 +97,7 @@ If you want the latest changes after the git clone is done, you can update the c
   ```
   $ cd rtabmap
   $ git pull origin master
-  $ cd rtabmap/build
+  $ cd build
   $ cmake ..
   $ make -j4
   $ make install

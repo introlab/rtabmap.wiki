@@ -161,12 +161,14 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 #### Win64 Binaries
  * ZIP
   * [RTABMap-0.8.5-win64.zip](http://bit.ly/RTABMap085win64zip) (33 MB)
+  * [RTABMap-0.8.3-win64.zip](http://bit.ly/RTABMap083win64zip) (33 MB)
   * [RTABMap-0.7.2-win64.zip](http://bit.ly/RTABMap072win64zip) (33 MB)
  * Installer
   * [RTABMap-0.8.5-win64.exe](http://bit.ly/RTABMap085win64exe2) (24 MB)
+  * [RTABMap-0.8.3-win64.exe](http://bit.ly/RTABMap083win64exe) (24 MB)
   * [RTABMap-0.7.2-win64.exe](http://bit.ly/RTABMap072win64exe) (24 MB)
  * Driver for Kinect XBox 360 / Kinect for Windows:
-  * **Windows 8**: Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808) (Note for 0.8.3: **select OpenNI2 driver in RTAB-Map**: "Detection-> Select source -> RGB-D Camera -> Xtion PRO LIVE-> OpenNI2")
+  * **Windows 8**: Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808)
   * **Windows 7**: Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi)
  * Driver for XtionPRO Live: 
   * [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)

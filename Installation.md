@@ -258,8 +258,10 @@ $ nmake install
 	</ProductionNodes>
 </OpenNI>
 ```
+
 ### Image is mirrored
  * From version 0.8.5, you can check option "Mirroring" under the Source panel in the Preferences dialog.
+
 ### Low performance of ASUS Xtion with OpenNI2 on USB3
  * If the Xtion is not detected on USB3: try [updating the firmware](https://my.artec3d.com/kb/upgrading_asus_firmware) of the Xtion.
  * If the Xtion is connected on an USB3 and there is a very low acquisition performance, try [this](https://my.artec3d.com/kb/ps1080) by editing the `PS1080.ini` file located in OpenNI2 installation folder (if RTAB-Map is installed with binaries, the file is in `bin/OpenNI2/Drivers/PS1080.ini`). Uncomment lines:

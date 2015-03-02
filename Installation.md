@@ -159,9 +159,11 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
  * ZIP
+  * [RTABMap-0.8.5-win64.zip](http://bit.ly/RTABMap085win64zip2) (33 MB)
   * [RTABMap-0.8.3-win64.zip](http://bit.ly/RTABMap083win64zip) (33 MB)
   * [RTABMap-0.7.2-win64.zip](http://bit.ly/RTABMap072win64zip) (33 MB)
  * Installer
+  * [RTABMap-0.8.5-win64.exe](http://bit.ly/RTABMap085win64exe3) (24 MB)
   * [RTABMap-0.8.3-win64.exe](http://bit.ly/RTABMap083win64exe) (24 MB)
   * [RTABMap-0.7.2-win64.exe](http://bit.ly/RTABMap072win64exe) (24 MB)
  * Driver for Kinect XBox 360 / Kinect for Windows:

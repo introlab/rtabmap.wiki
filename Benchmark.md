@@ -1,3 +1,19 @@
+* [Introduction](https://github.com/introlab/rtabmap/wiki/Benchmark#introduction)
+* [Processing a dataset with rtabmap-console](https://github.com/introlab/rtabmap/wiki/Benchmark#processing-a-dataset-with-rtabmap-console)
+ * [Recision/Recall results with MATLAB](https://github.com/introlab/rtabmap/wiki/Benchmark#recisionrecall-results-with-matlab)
+* [Commands for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#commands-for-all-datasets)
+ * [New College](https://github.com/introlab/rtabmap/wiki/Benchmark#new-college)
+ * [City Centre](https://github.com/introlab/rtabmap/wiki/Benchmark#city-centre)
+ * [Lip6 Indoor](https://github.com/introlab/rtabmap/wiki/Benchmark#lip6-indoor)
+ * [Lip6 Outdoor](https://github.com/introlab/rtabmap/wiki/Benchmark#lip6-outdoor)
+ * [70 km](https://github.com/introlab/rtabmap/wiki/Benchmark#70-km)
+ * [New College Omni](https://github.com/introlab/rtabmap/wiki/Benchmark#new-college-omni)
+ * [Crowded Canteen](https://github.com/introlab/rtabmap/wiki/Benchmark#crowded-canteen)
+ * [Bicocca Indoor 2009-02-25b](https://github.com/introlab/rtabmap/wiki/Benchmark#bicocca-indoor-2009-02-25b)
+ * [Bovisa Outdoor 2008-10-04](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-outdoor-2008-10-04)
+ * [Bovisa Mixed 2008-10-06](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-mixed-2008-10-06)
+ * [UdeS 1Hz](https://github.com/introlab/rtabmap/wiki/Benchmark#udes-1hz)
+
 ## Introduction
 
 This page explains how to reproduce results (like Precision/Recall curve) shown in the paper "[Appearance-Based Loop Closure Detection for Online Large-Scale and Long-Term Operation](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/b/bc/TRO2013.pdf)". 
@@ -88,6 +104,7 @@ ignored = 0
  * [Dataset link](http://www.robots.ox.ac.uk/~mobile/IJRR_2008_Dataset)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/5/5a/NewCollege.png)
  * Note: You can use rtabmap-imagesJoiner tool to merge left and right images.
+
  ```
 $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 1000 -Rtabmap/TimeThr 1400  NewCollege
 ```
@@ -96,6 +113,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
  * [Dataset link](http://www.robots.ox.ac.uk/~mobile/IJRR_2008_Dataset)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/d/d5/CityCentre.png)
  * Note: You can use rtabmap-imagesJoiner tool to merge left and right images.
+
  ```
 $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 1000 -Rtabmap/TimeThr 1400  CityCentre
 ```
@@ -103,6 +121,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### Lip6 Indoor
  * [Dataset link](http://cogrob.ensta.fr/loopclosure.html)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/a/a5/Lip6Indoor.png)
+
  ```
 $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 10 -Rtabmap/TimeThr 700  Lip6Indoor
 ```
@@ -111,6 +130,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
  * [Dataset link](http://cogrob.ensta.fr/loopclosure.html)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/0/08/Lip6Outdoor.png)
  * Note: Keeping only even images and remove the last one.
+
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 10 -Rtabmap/TimeThr 1400  Lip6Outdoor
 ```
@@ -118,6 +138,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### 70 km
  * [Dataset link](http://www.robots.ox.ac.uk/~mobile)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/0/03/Eynsham70km.png)
+
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 1000 -Rtabmap/TimeThr 700  70km
 ```
@@ -125,6 +146,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### New College Omni
  * [Dataset link](http://www.robots.ox.ac.uk/NewCollegeData/)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/3/33/NewCollegeOmni.png)
+ 
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.35 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 1000 -Rtabmap/TimeThr 700  NewCollegeOmni
 ```
@@ -132,6 +154,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### Crowded Canteen
  * [Dataset link](http://haselab.info/pirf.html)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/c/c2/CrowdedCanteen.png)
+ 
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.35 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 75 -Rtabmap/TimeThr 350  CrowdedCanteen
 ```
@@ -139,6 +162,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### Bicocca Indoor 2009-02-25b
  * [Dataset link](http://www.rawseeds.org/home/category/benchmarking-toolkit/datasets/)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/4/43/BicoccaIndoor-2009-02-25b.png)
+ 
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 50 -Rtabmap/TimeThr 700  BicoccaIndoor-2009-02-25b
 ```
@@ -146,6 +170,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### Bovisa Outdoor 2008-10-04
  * [Dataset link](http://www.rawseeds.org/home/category/benchmarking-toolkit/datasets/)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/0/0d/BovisaOutdoor-2008-10-04.png)
+ 
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 50 -Rtabmap/TimeThr 700  BovisaOutdoor-2008-10-04
 ```
@@ -153,6 +178,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### Bovisa Mixed 2008-10-06
  * [Dataset link](http://www.rawseeds.org/home/category/benchmarking-toolkit/datasets/)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/e1/BovisaMixed-2008-10-06.png)
+ 
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 50 -Rtabmap/TimeThr 700  BovisaMixed-2008-10-06
 ```
@@ -160,6 +186,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 #### UdeS 1Hz
  * [Dataset link](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map#Data_sets)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/1/16/UdeS_1Hz.png)
+ 
  ```
 ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 150 -Rtabmap/TimeThr 700 UdeS_1Hz
 ```

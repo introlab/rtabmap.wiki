@@ -13,7 +13,7 @@
  * [Bovisa Outdoor 2008-10-04](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-outdoor-2008-10-04)
  * [Bovisa Mixed 2008-10-06](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-mixed-2008-10-06)
  * [UdeS 1Hz](https://github.com/introlab/rtabmap/wiki/Benchmark#udes-1hz)
-* [Videos for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#ground-truths-and-videos-for-all-datasets)
+* [Videos for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#videos-for-all-datasets)
 
 ## Introduction
 

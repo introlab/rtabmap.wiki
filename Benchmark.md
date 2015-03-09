@@ -122,7 +122,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
  * [Dataset link](http://cogrob.ensta.fr/loopclosure.html)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/a/a5/Lip6Indoor.png)
 
- ```
+```
 $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 10 -Rtabmap/TimeThr 700  Lip6Indoor
 ```
 

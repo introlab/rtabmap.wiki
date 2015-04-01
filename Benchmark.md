@@ -97,6 +97,7 @@ Recall max (Precision=100%) = 98.2301% (p=0.11422), accepted=222
 Recall max accepted (Precision=100%) = 98.2301% (p=0.11422), accepted=222
 ignored = 0
 ```
+Note that the lines beginning with "False positive!" may contain true positives if the ground truth is too narrow on the accepted loop closures. Sometimes, we have to manually add white pixels to the ground truth file if a loop closure is found with an image just next to the defined ground truth one. 
 
 [[doc/Tutorials/Benchmark/recall_lip6indoor.png]]
 

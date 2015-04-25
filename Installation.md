@@ -122,19 +122,27 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
  * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 #### Source
- 1. Install [CMake] (http://www.cmake.org/cmake/resources/software.html)
- 2. Install [Qt4 libraries] (http://qt.nokia.com/downloads/downloads#qt-lib)
- 3. Install [OpenCV2.4+](http://opencv.org)
- 4. Install [PCL 1.7 dependencies] (http://www.pointclouds.org/downloads/macosx.html) for Mac OS X:
-  * boost, 
-  * Eigen, 
-  * FLANN, 
-  * VTK with Qt support, 
-  * QHull, 
-  * OpenNI
- 5. Download PCL 1.7 [source] (https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.1):
+##### Dependencies
+ * [MacPorts](https://www.macports.org/):
+  
+   ```bash
+ $ sudo port install libpcl +qt4_mac
+```
 
-  ```
+ * Manually:
+  1. Install [CMake] (http://www.cmake.org/cmake/resources/software.html)
+  2. Install [Qt4 libraries] (http://qt.nokia.com/downloads/downloads#qt-lib)
+  3. Install [OpenCV2.4+](http://opencv.org)
+  4. Install [PCL 1.7 dependencies] (http://www.pointclouds.org/downloads/macosx.html) for Mac OS X:
+    * boost, 
+    * Eigen, 
+    * FLANN, 
+    * VTK with Qt support, 
+    * QHull, 
+    * OpenNI
+  5. Download PCL 1.7 [source] (https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.1):
+
+   ```
   $ cd pcl-1.7.X-src
   $ mkdir build
   $ cd build
@@ -142,7 +150,9 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   $ make -j4
   $ sudo make install
 ```
- 6. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
+
+##### Build RTAB-Map
+ 1. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
   ```
   $ git clone https://github.com/introlab/rtabmap.git rtabmap
@@ -151,8 +161,8 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   $ make
   $ make install
 ```
- 7. Execute the application (named "rtabmap").
- 8. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+ 2. Execute the application (named "rtabmap").
+ 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 
 

@@ -106,6 +106,7 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
+ * [RTABMap-0.8.9-Darwin.dmg](http://bit.ly/RTABMap089dmg) (55 MB)
  * [RTABMap-0.8.5-Darwin.dmg](http://bit.ly/RTABMap085dmg-3) (60 MB)
  * [RTABMap-0.8.3-Darwin.dmg](http://bit.ly/RTABMap083dmg) (60 MB)
  * Kinect Xbox 360:

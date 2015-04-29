@@ -106,7 +106,7 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
- * [RTABMap-0.8.9-Darwin.dmg](http://bit.ly/RTABMap089dmg) (55 MB)
+ * [RTABMap-0.8.10-Darwin.dmg](http://bit.ly/RTABMap0810dmg) (55 MB)
  * [RTABMap-0.8.5-Darwin.dmg](http://bit.ly/RTABMap085dmg-3) (60 MB)
  * [RTABMap-0.8.3-Darwin.dmg](http://bit.ly/RTABMap083dmg) (60 MB)
  * Kinect Xbox 360:
@@ -171,12 +171,12 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
  * ZIP
-  * [RTABMap-0.8.9-win64.zip](http://bit.ly/RTABMap089win64zip) (38 MB)
+  * [RTABMap-0.8.10-win64.zip](http://bit.ly/RTABMap0810win64zip) (38 MB)
   * [RTABMap-0.8.5-win64.zip](http://bit.ly/RTABMap085win64zip-3) (33 MB)
   * [RTABMap-0.8.3-win64.zip](http://bit.ly/RTABMap083win64zip) (33 MB)
   * [RTABMap-0.7.2-win64.zip](http://bit.ly/RTABMap072win64zip) (33 MB)
  * Installer
-  * [RTABMap-0.8.9-win64.exe](http://bit.ly/RTABMap089win64exe) (27 MB)
+  * [RTABMap-0.8.10-win64.exe](http://bit.ly/RTABMap0810win64exe) (27 MB)
   * [RTABMap-0.8.5-win64.exe](http://bit.ly/RTABMap085win64exe-3) (24 MB)
   * [RTABMap-0.8.3-win64.exe](http://bit.ly/RTABMap083win64exe) (24 MB)
   * [RTABMap-0.7.2-win64.exe](http://bit.ly/RTABMap072win64exe) (24 MB)

@@ -6,6 +6,9 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
 
 ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.png)
 
+<a href="http://www.youtube.com/watch?v=6Zxkcsj7CVQ" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/StereoMapping.jpg"
+ alt="video" title="video"/></a>
+
 ## Demo
 
  * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).

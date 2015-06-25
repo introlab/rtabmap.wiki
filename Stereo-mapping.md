@@ -16,7 +16,6 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
    | Odometry inlier distance | Odom/InlierDistance | 0.1 m |
    | Odometry minimum inliers | Odom/MinInliers | 10 |
    | Odometry max depth | Odom/MaxDepth | 10 m |
-   | GFTT maximum corners | GFTT/MaxCorners | 500 |
    | Source detection rate | | 20 Hz |
 
 ## Process a directory of stereo images

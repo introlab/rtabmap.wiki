@@ -8,7 +8,7 @@ This contest featured robots (equipped only with a Kinect) navigating autonomous
 
 
 ## The robot
-The robot was an Adept MobileRobots Pioneer 3 DX equipped with a Kinect sensor. The up-facing camera was only used by the scoring computer (detecting patterns on the ceiling to localize the robot). The RTAB-Map ROS setup was based on the "[Kinect + Odometry + Fake 2D laser from Kinect](https://code.google.com/p/rtabmap/wiki/SetupOnYourRobot#Kinect_+_Odometry_+_Fake_2D_laser_from_Kinect)" configuration. The "2D laser" was simulated using the Kinect and the [depthimage_to_laserscan](http://wiki.ros.org/depthimage_to_laserscan#depthimage_to_laserscan) ros-pkg. In this configuration, the robot is constrained to a plane (x,y and yaw).
+The robot was an Adept MobileRobots Pioneer 3 DX equipped with a Kinect sensor. The up-facing camera was only used by the scoring computer (detecting patterns on the ceiling to localize the robot). The RTAB-Map ROS setup was based on the "[Kinect + Odometry + Fake 2D laser from Kinect](http://wiki.ros.org/rtabmap_ros/Tutorials/SetupOnYourRobot#Kinect_.2B-_Odometry_.2B-_Fake_2D_laser_from_Kinect)" configuration. The "2D laser" was simulated using the Kinect and the [depthimage_to_laserscan](http://wiki.ros.org/depthimage_to_laserscan#depthimage_to_laserscan) ros-pkg. In this configuration, the robot is constrained to a plane (x,y and yaw).
 
 [[doc/IROS-Kinect-Challenge/robot.png]] Source: [IROS 2014](http://www.iros2014.org/program/kinect-robot-navigation-contest)
 

@@ -46,7 +46,7 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
 ## Process a side-by-side stereo video (with calibration example)
  **New in RTAB-Map 0.10.1**
  * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
- * Download these videos [stereo20Hz_chessboard33mm.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_chessboard33mm.avi) (5 MB) and [stereo20Hz_test.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_test.avi) (8 MB). The first one will be used for calibration.
+ * Download these videos [stereo20Hz_chessboard33mm.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_chessboard33mm.avi) (5 MB) and [stereo20Hz_test.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_test.avi) (8 MB). The first one will be used for calibration. I think you should have installed OpenCV with h264 codec support (e.g., OpenCV is built with FFMPEG+x264) to read these videos.
 
 #### Calibration (only need to do this once by camera setup) ####
  * Open "Preferences" menu and click "Source" tab. Select "Stereo" source type, set a name for the calibration name field (e.g. the camera name like "bumblebee"), select under Stereo group box the "Video Side-by-Side" driver, select `stereo20Hz_chessboard33mm.avi` video file and left unchecked "Rectify image" checkbox:

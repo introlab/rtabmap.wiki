@@ -1,10 +1,10 @@
 Tutorial about mapping an environment using a stereo camera. The RTAB-Map standalone application cannot use directly a stereo camera as input. However, it can process saved stereo images in a database or from a directory. It is what we will do here for this demonstration. 
 
  * [Parameters](#parameters)  
- * [Process a directory of stereo images](#yourfirstmap)  
- * [Process a database of stereo images](#lostodometry)
- * [Process a side-by-side stereo video (with calibration example)](#restart)
-  * [Calibration (only need to do this once by camera setup)](#open)
+ * [Process a directory of stereo images](#process-a-directory-of-stereo-images)  
+ * [Process a database of stereo images](#process-a-database-of-stereo-images)
+ * [Process a side-by-side stereo video (with calibration example)](#process-a-side-by-side-stereo-video-with-calibration-example)
+  * [Calibration (only need to do this once by camera setup)](#calibration-only-need-to-do-this-once-by-camera-setup)
   * [Mapping](#mapping)
 
 ***

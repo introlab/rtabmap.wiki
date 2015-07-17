@@ -53,7 +53,8 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video1.jpeg)
  * Click "Calibrate", you should see the Calibration dialog opening and already processing the calibration video:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video2.jpeg)
- * Wait until the button "Calibrate" is enabled, then click on it to start the calibration (**it may take a couple of minutes!**):
+ * If you use your own calibration video, move the chessboard as in this demonstration video (x axis, y axis, size and skew).
+ * Wait until the button "Calibrate" is enabled (don't forget to set the chessboard size, here is 0.033 m), then click on it to start the calibration (**it may take a couple of minutes!**):
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video3.jpeg)
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video4.jpeg)
  * When the calibration is done, click on "Export calibration (*.yaml)". Don't change the saving folder, which is the one used to look for calibration files:

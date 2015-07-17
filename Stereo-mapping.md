@@ -23,11 +23,35 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
  * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?export=download&confirm=F5_c&id=0B46akLGdg-uaMlVuZUs5S1F4eG8) (138 MB) containing 1034 stereo images at 20 Hz. 
  * Load the configuration file `stereo.ini` in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  * Copy the calibration files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` to RTAB-Map's calibration directory (default is `~/Documents/RTAB-Map/camera_info`). 
- * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left;/Users/mathieu/stereo20hz/right` to where you unzipped the archive.
+ * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left;/Users/mathieu/stereo20hz/right` to where you unzipped the archive (**note the two folders split with ';'**).
  * Press start! When the mapping is finished, you should have something like the screenshot above.
 
 ## Process a database of stereo images
-* Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
+ * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  * Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) (204 MB) containing 1034 stereo images at 20 Hz. 
  * Select this database as source: "Menu Detection -> Select source -> Database..."
  * Press start! When the mapping is finished, you should have something like the screenshot above.
+
+## Process a side-by-side stereo video (with calibration example)
+ **New in RTAB-Map 0.10.1**
+ * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
+ * Download these videos [stereo20Hz_chessboard33mm.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_chessboard33mm.avi) (5 MB) and [stereo20Hz_test.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_test.avi) (8 MB). The first one will be used for calibration.
+
+#### Calibration (only need to do this once by camera setup) ####
+ * Open "Preferences" menu and click "Source" tab. Select "Stereo" source type, set a name for the calibration name field (e.g. the camera name like "bumblebee"), select under Stereo group box the "Video Side-by-Side" driver, select `stereo20Hz_chessboard33mm.avi` video file and left unchecked "Rectify image" checkbox:
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video1.jpeg)
+ * Click "Calibrate", you should see the Calibration dialog opening and already processing the calibration video:
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video2.jpeg)
+ * Wait until the button "Calibrate" is enabled, then click on it to start the calibration (**it may take a couple of minutes!**):
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video3.jpeg)
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video4.jpeg)
+ * When the calibration is done, click on "Export calibration (*.yaml)". Don't change the saving folder, which is the one used to look for calibration files:
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video5.jpeg)
+ * Close the Calibration dialog. 
+
+#### Mapping ####
+ * Back to Preferences dialog under Source tab, select `stereo20Hz_test.avi` video file and check the "Rectify image" checkbox:
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video6.jpeg)
+ * Close the Preferences dialog.
+ * Press start! When the mapping is finished, you should have something like this:
+ ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video7.jpeg)

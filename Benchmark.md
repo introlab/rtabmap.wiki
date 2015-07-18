@@ -195,6 +195,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
  * [Dataset link](http://www.mrpt.org/malaga_dataset_2009)
  * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/e1/malaga2009_campus_2L.png)
  * Note: Left camera images are used. There are 5221 images at 7.5Hz in this dataset. I used 1 image on 8 to have ~1Hz, so 653 images are used here.
+
 `
 $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 1000 -Rtabmap/TimeThr 700 -createGT malaga2009_campus_2L
 `

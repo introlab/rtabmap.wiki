@@ -12,6 +12,7 @@
  * [Bicocca Indoor 2009-02-25b](https://github.com/introlab/rtabmap/wiki/Benchmark#bicocca-indoor-2009-02-25b)
  * [Bovisa Outdoor 2008-10-04](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-outdoor-2008-10-04)
  * [Bovisa Mixed 2008-10-06](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-mixed-2008-10-06)
+ * [malaga2009_campus_2L](https://github.com/introlab/rtabmap/wiki/Benchmark#malaga2009-campus-2l)
  * [UdeS 1Hz](https://github.com/introlab/rtabmap/wiki/Benchmark#udes-1hz)
 * [Videos for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#videos-for-all-datasets)
 
@@ -188,7 +189,16 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
  
 `
 $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 50 -Rtabmap/TimeThr 700  BovisaMixed-2008-10-06
+
+#### Malaga2009 Campus 2L
+ * [Dataset link](http://www.mrpt.org/malaga_dataset_2009)
+ * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/e1/malaga2009_campus_2L.png)
+ * Note: Left camera images are used. There are 5221 images at 7.5Hz in this dataset. I used 1 image on 8 to have ~1Hz, so 653 images are used here.
 `
+$ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeaders false -Rtabmap/PublishStats false -Mem/RehearsalIdUpdatedToNewOne true -Mem/BadSignaturesIgnored true -Rtabmap/LoopRatio 0.0 -Bayes/FullPredictionUpdate true -Kp/TfIdfLikelihoodUsed false -Mem/STMSize 30 -Mem/RehearsalSimilarity 0.2 -Mem/RecentWmRatio 0.2 -SURF/Extended false -Kp/WordsPerImage 400 -Kp/BadSignRatio 0.25 -SURF/HessianThreshold 1000 -Rtabmap/TimeThr 700 -createGT malaga2009_campus_2L
+`
+
+ * [Example rtabmap-console and MATLAB output](https://github.com/introlab/rtabmap/wiki/Example-Malaga2009-Campus-2L
 
 #### UdeS 1Hz
  * [Dataset link](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map#Data_sets)

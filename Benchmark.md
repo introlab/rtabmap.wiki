@@ -12,7 +12,7 @@
  * [Bicocca Indoor 2009-02-25b](https://github.com/introlab/rtabmap/wiki/Benchmark#bicocca-indoor-2009-02-25b)
  * [Bovisa Outdoor 2008-10-04](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-outdoor-2008-10-04)
  * [Bovisa Mixed 2008-10-06](https://github.com/introlab/rtabmap/wiki/Benchmark#bovisa-mixed-2008-10-06)
- * [malaga2009_campus_2L](https://github.com/introlab/rtabmap/wiki/Benchmark#malaga2009-campus-2l)
+ * [Malaga2009 Campus 2L](https://github.com/introlab/rtabmap/wiki/Benchmark#malaga2009-campus-2l)
  * [UdeS 1Hz](https://github.com/introlab/rtabmap/wiki/Benchmark#udes-1hz)
 * [Videos for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#videos-for-all-datasets)
 

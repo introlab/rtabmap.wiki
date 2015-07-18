@@ -193,7 +193,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 
 #### Malaga2009 Campus 2L
  * [Dataset link](http://www.mrpt.org/malaga_dataset_2009)
- * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/e1/malaga2009_campus_2L.png)
+ * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/d/d1/Malaga2009_campus_2L.png)
  * Note: Left camera images are used. There are 5221 images at 7.5Hz in this dataset. I used 1 image on 8 to have ~1Hz, so 653 images are used here.
 
 `

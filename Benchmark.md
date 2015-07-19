@@ -205,7 +205,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 
 #### Malaga2009 Parking 6L
  * [Dataset link](http://www.mrpt.org/malaga_dataset_2009)
- * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/d/d1/Malaga2009_parking_6L.png)
+ * [Ground truth](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/8/8c/Malaga2009_parking_6L.png)
  * Note: Left camera images are used. There are 3475 images at 7.5Hz in this dataset. I used 1 image of 8 to have ~1Hz, so 435 images are used here.
 
 `

@@ -106,7 +106,7 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
- * [Latest release here!](https://github.com/introlab/rtabmap/releases/latest)
+ * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
  * Old releases
   * [RTABMap-0.8.10-Darwin.dmg](https://github.com/introlab/rtabmap/releases/download/0.8.10/RTABMap-0.8.10-Darwin.dmg) (55 MB)
   * [RTABMap-0.8.5-Darwin.dmg](http://bit.ly/RTABMap085dmg-3) (60 MB)
@@ -172,7 +172,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 <a name="windows"/>
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
- * [Latest release here!](https://github.com/introlab/rtabmap/releases/latest)
+ * [Latest release here!](https://github.com/introlab/rtabmap/releases)
  * Old releases
   * ZIP
    * [RTABMap-0.8.10-win64.zip](https://github.com/introlab/rtabmap/releases/download/0.8.10/RTABMap-0.8.10-win64.zip) (38 MB)

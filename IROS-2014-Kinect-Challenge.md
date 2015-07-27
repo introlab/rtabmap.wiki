@@ -24,7 +24,7 @@ After the mapping, no wrong loop closures were found. However, the robot missed 
 
 | After first mapping | Used for navigation | Updated results (after the challenge) |
 | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw.png" alt="raw" width="200"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw_corrected.png" alt="raw_corrected" width="200"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/updated.png" alt="updated" width="200"/>  |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw.png" alt="raw" width="190"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw_corrected.png" alt="raw_corrected" width="190"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/updated.png" alt="updated" width="190"/>  |
 
 During the autonomous navigation phase, RTAB-Map was set in localization mode with the pre-built map. By detecting "loop closures" with the previous map, the robot is relocalized so it can efficiently plan its trajectories through the environment.
 
@@ -79,7 +79,7 @@ The following pictures show a comparison of the results with and without loop cl
 
 | 3D Cloud (download here: [cloud.ply](https://drive.google.com/open?id=0B46akLGdg-uaSHR4VmF4NXVKRE0&authuser=0)) | 3D Cloud + 2D Map (saved with [map_server](http://wiki.ros.org/map_server): [map.pgm](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.pgm) and [map.yaml](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.yaml) ) |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/cloud.png" alt="cloud" width="300"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/combined.png" alt="combined" width="300"/> |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/cloud.png" alt="cloud" width="290"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/combined.png" alt="combined" width="290"/> |
 
 ## Conclusion
 SV-ROS team has created a great solution for autonomous navigation and they won the IROS 2014 Kinect Navigation Contest. I'm glad that my algorithm RTAB-Map is part of it. It was really nice to meet all the guys of this team, they were very motivated, enthusiast and all their efforts were rewarded. This post has described technically the mapping approach used by the team and has shown some promising results using visual features for loop closure detection on a robot equipped only with a Kinect. 

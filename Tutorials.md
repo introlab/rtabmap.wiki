@@ -40,7 +40,7 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
   <a href="https://github.com/introlab/rtabmap/wiki/ICP"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/icp_error/icp.jpg" alt="ICP" width="400">
 
 
-### IROS Kinect Challenge
+### IROS 2014 Kinect Challenge
  * This is more a example case than a tutorial but it shows how RTAB-Map was configured to be part of the winner's solution of the contest.
 
   <a href="https://github.com/introlab/rtabmap/wiki/IROS-2014-Kinect-Challenge"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/combined.png" alt="IROS Kinect Challenge" width="400">

@@ -24,7 +24,7 @@ After the mapping, no wrong loop closures were found. However, the robot missed 
 
 | After first mapping | Used for navigation | Updated results (after the challenge) |
 | --- | --- | --- |
-| [[doc/IROS-Kinect-Challenge/raw.png]] | [[doc/IROS-Kinect-Challenge/raw_corrected.png]] | [[doc/IROS-Kinect-Challenge/updated.png]] |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw.png" alt="raw" width="200"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw_corrected.png" alt="raw_corrected" width="200"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/updated.png" alt="updated" width="200"/>  |
 
 During the autonomous navigation phase, RTAB-Map was set in localization mode with the pre-built map. By detecting "loop closures" with the previous map, the robot is relocalized so it can efficiently plan its trajectories through the environment.
 
@@ -73,9 +73,9 @@ The following pictures show a comparison of the results with and without loop cl
 
 |  | Odometry-only | With loop closures |
 | --- | --- | --- |
-| 2D Map | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map_raw.png" alt="top_map_raw" width="300"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map.png" alt="top_map" width="300"/> |
-| 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud_raw.png" alt="top_cloud_raw" width="300"/>  | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud.png" alt="top_cloud" width="300"/>  |
-| 2D Map + 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined_raw.png" alt="top_combined_raw" width="300"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined.png" alt="top_combined" width="300"/> |
+| 2D Map | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map_raw.png" alt="top_map_raw" width="200"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map.png" alt="top_map" width="200"/> |
+| 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud_raw.png" alt="top_cloud_raw" width="200"/>  | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud.png" alt="top_cloud" width="200"/>  |
+| 2D Map + 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined_raw.png" alt="top_combined_raw" width="200"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined.png" alt="top_combined" width="200"/> |
 
 | 3D Cloud (download here: [cloud.ply](https://drive.google.com/open?id=0B46akLGdg-uaSHR4VmF4NXVKRE0&authuser=0)) | 3D Cloud + 2D Map (saved with [map_server](http://wiki.ros.org/map_server): [map.pgm](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.pgm) and [map.yaml](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.yaml) ) |
 | --- | --- |

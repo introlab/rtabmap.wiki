@@ -73,13 +73,13 @@ The following pictures show a comparison of the results with and without loop cl
 
 |  | Odometry-only | With loop closures |
 | --- | --- | --- |
-| 2D Map | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map_raw.png" alt="top_map_raw" width="400"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map.png" alt="top_map" width="400"/> |
-| 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud_raw.png" alt="top_cloud_raw" width="400"/>  | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud.png" alt="top_cloud" width="400"/>  |
-| 2D Map + 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined_raw.png" alt="top_combined_raw" width="400"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined.png" alt="top_combined" width="400"/> |
+| 2D Map | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map_raw.png" alt="top_map_raw" width="300"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_map.png" alt="top_map" width="300"/> |
+| 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud_raw.png" alt="top_cloud_raw" width="300"/>  | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_cloud.png" alt="top_cloud" width="300"/>  |
+| 2D Map + 3D Cloud | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined_raw.png" alt="top_combined_raw" width="300"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/top_combined.png" alt="top_combined" width="300"/> |
 
 | 3D Cloud (download here: [cloud.ply](https://drive.google.com/open?id=0B46akLGdg-uaSHR4VmF4NXVKRE0&authuser=0)) | 3D Cloud + 2D Map (saved with [map_server](http://wiki.ros.org/map_server): [map.pgm](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.pgm) and [map.yaml](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/map.yaml) ) |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/cloud.png" alt="cloud" width="400"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/combined.png" alt="combined" width="400"/> |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/cloud.png" alt="cloud" width="300"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/combined.png" alt="combined" width="300"/> |
 
 ## Conclusion
 SV-ROS team has created a great solution for autonomous navigation and they won the IROS 2014 Kinect Navigation Contest. I'm glad that my algorithm RTAB-Map is part of it. It was really nice to meet all the guys of this team, they were very motivated, enthusiast and all their efforts were rewarded. This post has described technically the mapping approach used by the team and has shown some promising results using visual features for loop closure detection on a robot equipped only with a Kinect. 

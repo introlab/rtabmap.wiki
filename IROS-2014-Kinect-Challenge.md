@@ -17,14 +17,14 @@ The challenge was held in the exhibit room in the Palmer House Hotel. Since RTAB
 
 | Contest environment | Filtering visual features of the floor |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/palmerhouse.jpg" alt="Palmer House" width="640"> | [[doc/IROS-Kinect-Challenge/features.png]] |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/palmerhouse.jpg" alt="Palmer House" width="300"> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/features.png" alt="features" width="300"> |
 
 ## Results
 After the mapping, no wrong loop closures were found. However, the robot missed a loop closure on the bottom of the map (because the camera was not facing the same direction), causing a wall at the end of the hall. This is a case when exploring an unknown environment, it would be better to do occasionally a 360 to see more images at different angles to find more loop closures when revisiting an area "backward". However, using [rtabmap-databaseViewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) tool, a loop closure between locations before and after exploring the hall could be detected (by reprocessing data included in the database). The result is an aligned bottom corner. There's still a misalignment on the middle-top, but the map was good enough in the time we had to do the navigation part of the contest. Section [Updated Results](https://github.com/introlab/rtabmap/wiki/IROS-2014-Kinect-Challenge#updated-results) shows results with these remaining errors corrected. The loop closures are shown in red.
 
 | After first mapping | Used for navigation | Updated results (after the challenge) |
 | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw.png" alt="raw" width="190"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw_corrected.png" alt="raw_corrected" width="190"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/updated.png" alt="updated" width="190"/>  |
+| <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw.png" alt="raw" width="180"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/raw_corrected.png" alt="raw_corrected" width="180"/> | <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/updated.png" alt="updated" width="180"/>  |
 
 During the autonomous navigation phase, RTAB-Map was set in localization mode with the pre-built map. By detecting "loop closures" with the previous map, the robot is relocalized so it can efficiently plan its trajectories through the environment.
 

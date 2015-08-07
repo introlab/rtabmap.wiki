@@ -31,11 +31,27 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
 
 ## Process a directory of stereo images
  **New in RTAB-Map 0.10.0**
- * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (138 MB) containing 1034 stereo images at 20 Hz. 
+ * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (132 MB) containing 1034 stereo images at 20 Hz. 
  * Load the configuration file `stereo.ini` in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  * Copy the calibration files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` to RTAB-Map's calibration directory (default is `~/Documents/RTAB-Map/camera_info`). 
  * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left;/Users/mathieu/stereo20hz/right` to where you unzipped the archive (**note the two folders split with ';'**).
  * Press start! When the mapping is finished, you should have something like the screenshot above.
+
+### Process the directory of stereo images in ROS
+ * Clone the bag_tools package in your catkin workspace (to have access to [stereo_sequence_publisher.py](https://github.com/matlabbe/srv_tools/blob/indigo/bag_tools/scripts/bag_tools/stereo_sequence_publisher.py))
+
+ ```bash
+$ cd ~/catkin_ws
+$ git clone https://github.com/matlabbe/srv_tools.git src/srv_tool
+$ catkin_make
+```
+
+ * Then call the launch file contained in the ZIP file above:
+
+ ```bash
+$ cd stereo_20Hz
+$ roslaunch stereo_20Hz.launch
+```
 
 ## Process a database of stereo images
  * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).

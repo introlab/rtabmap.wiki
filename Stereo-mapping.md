@@ -1,4 +1,4 @@
-Tutorial about mapping an environment using saved stereo images in a database or from a directory. If you have a Bumblebee2 stereo camera, RTAB-Map can already use it (see Soruce menu). 
+Tutorial about mapping an environment using saved stereo images in a database, from a directory or a side-by-side video file. If you have a Bumblebee2 stereo camera, RTAB-Map can already use it (see Soruce menu). 
 
  * [Parameters](#parameters)  
  * [Process a directory of stereo images](#process-a-directory-of-stereo-images)  

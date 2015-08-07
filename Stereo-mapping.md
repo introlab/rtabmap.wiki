@@ -38,7 +38,7 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
  * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left;/Users/mathieu/stereo20hz/right` to where you unzipped the archive (**note the two folders split with ';'**).
  * Press start! When the mapping is finished, you should have something like the screenshot above.
 
-### Process a directory of stereo images in ROS
+#### Process a directory of stereo images in ROS
  * Clone this forked [bag_tools](https://github.com/matlabbe/srv_tools) package in your catkin workspace (this is a fork of the [original package](https://github.com/srv/srv_tools) with only this file [stereo_sequence_publisher.py](https://github.com/matlabbe/srv_tools/blob/indigo/bag_tools/scripts/bag_tools/stereo_sequence_publisher.py) added)
 
  ```bash

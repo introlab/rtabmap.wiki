@@ -2,6 +2,7 @@ Tutorial about mapping an environment using a stereo camera. The RTAB-Map standa
 
  * [Parameters](#parameters)  
  * [Process a directory of stereo images](#process-a-directory-of-stereo-images)  
+  * [Process a directory of stereo images in ROS](#process-a-directory-of-stereo-images-in-ros)
  * [Process a database of stereo images](#process-a-database-of-stereo-images)
  * [Process a side-by-side stereo video (with calibration example)](#process-a-side-by-side-stereo-video-with-calibration-example)
   * [Calibration (only need to do this once by camera setup)](#calibration-only-need-to-do-this-once-by-camera-setup)
@@ -37,7 +38,7 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
  * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left;/Users/mathieu/stereo20hz/right` to where you unzipped the archive (**note the two folders split with ';'**).
  * Press start! When the mapping is finished, you should have something like the screenshot above.
 
-### Process the directory of stereo images in ROS
+### Process a directory of stereo images in ROS
  * Clone the bag_tools package in your catkin workspace (to have access to [stereo_sequence_publisher.py](https://github.com/matlabbe/srv_tools/blob/indigo/bag_tools/scripts/bag_tools/stereo_sequence_publisher.py))
 
  ```bash

@@ -31,7 +31,7 @@ _To actually use a stereo camera with RTAB-Map, refer to [stereo configuration](
 
 ## Process a directory of stereo images
  **New in RTAB-Map 0.10.0**
- * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?export=download&confirm=F5_c&id=0B46akLGdg-uaMlVuZUs5S1F4eG8) (138 MB) containing 1034 stereo images at 20 Hz. 
+ * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (138 MB) containing 1034 stereo images at 20 Hz. 
  * Load the configuration file `stereo.ini` in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  * Copy the calibration files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` to RTAB-Map's calibration directory (default is `~/Documents/RTAB-Map/camera_info`). 
  * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left;/Users/mathieu/stereo20hz/right` to where you unzipped the archive (**note the two folders split with ';'**).

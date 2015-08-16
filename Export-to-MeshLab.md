@@ -14,7 +14,7 @@ The goal of this tutorial is to export a low resolution mesh and cameras to [Mes
 ![Post-processing progress](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/sba_progress.jpeg)
 ![Point cloud with SBA](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/with_sba.png)
 
-6. We will now export the cameras. To limit the number of cameras exported, open the Preferences menu and under 3D Rendering, set the node filtering parameters as this:
+6. We will now export the cameras. To limit the number of cameras exported, open the Preferences menu and under 3D Rendering, set the node filtering parameters as this and click "OK":
 ![Filtering cameras](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/filtering_cameras.jpeg)
 
 7. Click on File->"Export cameras in Bundler format (*.out)..."

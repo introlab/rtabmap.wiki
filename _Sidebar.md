@@ -8,6 +8,7 @@
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
  * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Kinect-mapping)
  * [Stereo mapping](https://github.com/introlab/rtabmap/wiki/Stereo-mapping)
+ * [Export to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-to-MeshLab)
  * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)
  * [Multi-session](https://github.com/introlab/rtabmap/wiki/Multi-session)
  * [Loop closure detection](https://github.com/introlab/rtabmap/wiki/Loop-closure-detection)

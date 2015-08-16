@@ -24,7 +24,7 @@ The goal of this tutorial is to export a low resolution mesh and cameras to [Mes
 10. Open Preferences dialog again under 3D Rendering panel and uncheck "Node filtering", then press "OK":
 ![No filtering](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/no_filtering.jpeg)
 
-11. Click on File->"Export 3D clouds...". Configure the Export 3D cloud dialog like this:
+11. Click on File->"Export 3D clouds...". Configure the Export 3D clouds dialog like this:
 ![Export mesh dialog](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/export_mesh_dialog.jpeg)
 
 12. Wait until the generation of the mesh is done and save it (`mesh.ply`) in the `bundler` directory created previously:

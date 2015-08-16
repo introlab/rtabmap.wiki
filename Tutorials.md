@@ -21,8 +21,8 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 
 ### Export to MeshLab
  * This tutorial shows how to export a low resolution mesh from RTAB-Map to MeshLab. In MeshLab, we can then apply high resolution textures on the mesh from the exported cameras.
-  
-[link](https://github.com/introlab/rtabmap/wiki/Export-to-MeshLab)
+
+<a href="https://github.com/introlab/rtabmap/wiki/Export-to-MeshLab"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/texture_tutorial.jpeg" alt="Texture tutorial" width="400">
 
 ### Appearance-based loop closure detection
  * This simple example shows how to process your own data set (images-only) with RTAB-Map.

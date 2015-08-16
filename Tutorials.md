@@ -10,6 +10,11 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
   
   <a href="https://github.com/introlab/rtabmap/wiki/Stereo-mapping"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.png" alt="Stereo mapping" width="400">
 
+### Export to MeshLab
+ * This tutorial shows how to export a low resolution mesh from RTAB-Map to MeshLab. In MeshLab, we can then apply high resolution textures on the mesh from the exported cameras.
+
+<a href="https://github.com/introlab/rtabmap/wiki/Export-to-MeshLab"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/texture_tutorial.jpeg" alt="Texture tutorial" width="400">
+
 ### Change RTAB-Map's parameters
  * This example shows how to change most used RTAB-Map's parameters.
   <a href="https://github.com/introlab/rtabmap/wiki/Change-parameters"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/ChangeParameters/panel_1.png" alt="Parameters" width="400">
@@ -18,11 +23,6 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
  * This tutorial shows a demonstration with real robot data for multi-session mapping. It is the data used in the paper "[Online Global Loop Closure Detection for Large-Scale Multi-Session Graph-Based SLAM](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/eb/Labbe14-IROS.pdf)".
 
   <a href="https://github.com/introlab/rtabmap/wiki/Multi-session"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/MultiSession/3.png" alt="Multi-session mapping" width="400">
-
-### Export to MeshLab
- * This tutorial shows how to export a low resolution mesh from RTAB-Map to MeshLab. In MeshLab, we can then apply high resolution textures on the mesh from the exported cameras.
-
-<a href="https://github.com/introlab/rtabmap/wiki/Export-to-MeshLab"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/texture_tutorial.jpeg" alt="Texture tutorial" width="400">
 
 ### Appearance-based loop closure detection
  * This simple example shows how to process your own data set (images-only) with RTAB-Map.

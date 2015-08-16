@@ -19,7 +19,7 @@ The goal of this tutorial is to export a low resolution mesh and cameras to [Mes
 
 7. Click on File->"Export cameras in Bundler format (*.out)..."
 8. Create a directory `bundler` and select it. The exported format is the one used by [Bundler](http://www.cs.cornell.edu/~snavely/bundler/) and [MeshLab](http://meshlab.sourceforge.net/) can import it.
-9. You will be asked to export the cloud/mesh, press "No" as we will export the mesh using more cameras in the next steps. Now you should have the "bundler" directory filled with `cameras.out`, `list.txt` and `images` directory.
+9. You will be asked to export the cloud/mesh, press "No" as we will export the mesh using more cameras in the next steps. Now you should have the `bundler` directory filled with `cameras.out`, `list.txt` and `images` directory.
 
 10. Open Preferences dialog again under 3D Rendering panel and uncheck "Node filtering", then press "OK":
 ![No filtering](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/no_filtering.jpeg)

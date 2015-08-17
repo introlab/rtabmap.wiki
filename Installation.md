@@ -204,13 +204,19 @@ Example for NMake (Visual Studio 2010)
   * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
   * Note if you build zlib from source: 
 
-   ```
+   ```bash
 $ cd zlib-1.2.8
 $ mkdir build
 $ cd build
-$ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-$ nmake
-$ nmake install
+
+(CMake 3)
+  $ cmake -G"Visual Studio 10 2010 Win64" ..
+  $ cmake --build . --config Release --target install
+
+(CMake 2)
+  $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
+  $ nmake
+  $ nmake install
 ```
  6. Install all VS 2010 [binary dependencies](http://pointclouds.org/downloads/windows.html) for PCL under MSVC 2010 column:
   * boost, 

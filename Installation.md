@@ -222,22 +222,30 @@ $ nmake install
   * OpenNI
  7. Download PCL 1.7.2 [source](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.2):
 
-  ```
+  ```bash
   $ cd pcl-1.7.2-src
   $ mkdir build
   $ cd build
+(CMake 2)
   $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
   $ nmake
   $ nmake install
+(CMake 3)
+  $ cmake -G"Visual Studio 10 2010 Win64" ..
+  $ cmake --build . --config Release --target install
 ```
   You would need to add the installed "bin" directory to the Path (see environment variable).
  8. Get RTAB-Map source and build :
   * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
-   ```
+   ```bash
+(CMake 2)
   $ cd rtabmap/build
   $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
   $ nmake
+(CMake 3)
+  $ cmake -G"Visual Studio 10 2010 Win64" ..
+  $ cmake --build . --config Release --target install
 ```
  9. Execute the application (named "RTABMap.exe").
  10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.

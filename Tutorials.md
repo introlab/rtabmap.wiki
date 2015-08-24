@@ -10,10 +10,10 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
   
   <a href="https://github.com/introlab/rtabmap/wiki/Stereo-mapping"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.png" alt="Stereo mapping" width="400">
 
-### Export to MeshLab
- * This tutorial shows how to export a low resolution mesh from RTAB-Map to [MeshLab](http://meshlab.sourceforge.net/). In [MeshLab](http://meshlab.sourceforge.net/), we can then apply high resolution textures on the mesh from the exported cameras.
+### Export Raster Layers to MeshLab
+ * This tutorial shows how to export a low resolution mesh from RTAB-Map to [MeshLab](http://meshlab.sourceforge.net/) with corresponding camera textures. In [MeshLab](http://meshlab.sourceforge.net/), we can then create a texture for the mesh from the exported cameras.
 
-<a href="https://github.com/introlab/rtabmap/wiki/Export-to-MeshLab"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/texture_tutorial.jpeg" alt="Texture tutorial" width="400">
+<a href="https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/texture_tutorial.jpeg" alt="Texture tutorial" width="400">
 
 ### Change RTAB-Map's parameters
  * This example shows how to change most used RTAB-Map's parameters.

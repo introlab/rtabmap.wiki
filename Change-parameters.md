@@ -1,5 +1,7 @@
 ## Introduction
 
+**EDIT** Newest versions of RTAB-Map have most of these parameters set by default. 
+
 I will show in this page how we can speed-up RTAB-Map for small environments and computers with less computing power. This example will also use only codes under the *BSD License*, so without SIFT or SURF here.
 
 The referred configuration can be downloaded here: [config.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/SpeedUp/config.ini). You must have at least RTAB-Map 0.7. You can load this configuration file in RTAB-Map with the Preferences->General settings (GUI)->"Load settings..." button or see the screenshots below to adjust the parameters manually. **Important**: This configuration may use different descriptors (size/type) from your actual configuration. If you have already created a database, you must delete it first (Edit -> Delete memory) to start with a clean database, or you will have an error like this:
@@ -73,7 +75,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
  1. Publishing visual words is only used to show features on the images in the GUI.
  2. Here we use GFTT+BRIEF visual dictionary. This binary descriptor can be used under the BSD License. Though less descriptive than SIFT/SURF, for small environnements it works ok. On large-scale environments, SURF/SIFT are preferred. **When changing the feature type, you must restart with a clean database** (Edit->Delete memory).
  3. Maximum depth is set to be under the Kinect maximum precision distance. 
- 4. The maximum words per image is set to 0 because [GFTT has already this parameter set below](https://github.com/introlab/rtabmap/wiki/Change-parameters#gftt). 
+ 4. ~~The maximum words per image is set to 0 because [GFTT has already this parameter set below](https://github.com/introlab/rtabmap/wiki/Change-parameters#gftt).~~ **EDIT** GFTT now uses this parameter to limit the number of extracted features. So set it to value set below (400).  
  5. NNDR (Nearest Neighbor Distance Ratio): Default 0.8.
  6. We use binary descriptors, so use Brute Force matching (kd-tree is only for float descriptors like SURF/SIFT).
 
@@ -86,7 +88,7 @@ I will show each panel from the Preferences dialog with the corresponding parame
 
 [[doc/Tutorials/SpeedUp/GFTT.png]]
 
- 1. Set maximum of 400 features to track. Increasing this number would increase processing time for odometry and visual dictionary update, though increasing quality of odometry and loop closures detected.
+ 1. ~~Set maximum of 400 features to track. Increasing this number would increase processing time for odometry and visual dictionary update, though increasing quality of odometry and loop closures detected.~~ **EDIT** Should be set now on the maximum words per image parameter above.
 
 <a name="rgbdslam"/>
 ### RGBD-SLAM

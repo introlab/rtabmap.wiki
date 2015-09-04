@@ -1,3 +1,12 @@
+ * [Introduction](#introduction)  
+ * [Configuration](#configuration)  
+  * [ROS](#ros)
+ * [Example](#example)
+  * [Without Vertigo](#without-vertigo)
+ * [Issues](#issues)
+ 
+***
+
 ## Introduction
 **RTAB-Map 0.10.6 required** (built with g2o or GTSAM)
 
@@ -37,8 +46,16 @@ The video above can be reproduced with this database: [robust_graph_optimization
  5. Click on RTAB-Map settings: set "Detection rate" to 0. The source database is already at 1 Hz, it is just to make sure that all images are processed.
  6. Click on Advanced (bottom left) to show up the RGB-D SLAM panel, then click on it. Set the panel as in the screenshot of the previous section (with g2o or GTSAM).
  7. Close the Preferences dialog.
+ 8. Show the Graph view: Menu Window->Show view->Graph view.
  8. Create a new database (File -> New database) and click "Start".
 
-You should then see mapping like the introduction video.
+You should then see mapping like the introduction video. **Note**: to actually see the black lines as in the video, you should set "Reject loop closures if optimization error is greater than this value (0=disabled)." to 0, then when back to the main window right-click on the Graph View -> "Set link color..." -> "Set outlier threshold..." and set value to 1 m.
 
-<screenshot>    
+### Without Vertigo
+An option can be also used with TORO (it works for the other algorithms too) to detect wrong loop closures and reject them. Under RGB-D SLAM panel in the Preferences dialog, there is this parameter (`RGBD/OptimizeMaxError`, default 1 m):
+ * "Reject loop closures if optimization error is greater than this value (0=disabled)."
+
+When large graph optimization errors are detected after a loop closure, this means that the last loop closure is a wrong loop closure. RTAB-Map can detect this with this parameter and remove the link from the graph directly. 
+
+## Issues
+ * The above example doesn't work when link's covariances are Identity. There are some [cases](https://www.tu-chemnitz.de/etit/proaut/mitarbeiter/rsrc/IROS12-switchableConstraints.pdf) where Vertigo cannot correctly ignore **all** wrong loop closures. Even one left can cause large errors in the map. With the combinaison of the parameter explained in the section [Without Vertigo](#without-vertigo), this can give less chance of accepting a wrong loop closure. 

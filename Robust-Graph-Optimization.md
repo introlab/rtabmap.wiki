@@ -58,4 +58,23 @@ An option can be also used with TORO (it works for the other algorithms too) to 
 When large graph optimization errors are detected after a loop closure, this means that the last loop closure is a wrong loop closure. RTAB-Map can detect this with this parameter and remove the link from the graph directly. 
 
 ## Issues
- * The above example doesn't work when link's covariances are Identity. There are some [cases](https://www.tu-chemnitz.de/etit/proaut/mitarbeiter/rsrc/IROS12-switchableConstraints.pdf) where Vertigo cannot correctly ignore **all** wrong loop closures. Even one left can cause large errors in the map. With the combinaison of the parameter explained in the section [Without Vertigo](#without-vertigo), this can give less chance of accepting a wrong loop closure. 
+The above example doesn't work when link's covariances are Identity. There are some [cases](https://www.tu-chemnitz.de/etit/proaut/mitarbeiter/rsrc/IROS12-switchableConstraints.pdf) where Vertigo cannot correctly ignore **all** wrong loop closures. Even one left can cause large errors in the map. With the combinaison of the parameter explained in the section [Without Vertigo](#without-vertigo), this can give less chance of accepting a wrong loop closure. 
+
+If someone has an approach that can solve this demo in any cases (with or without Identity covariance), contact me! Here the g2o outputs:
+ * g2o format not optimized:
+  * [without_vertigo_constraints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/without_vertigo_constraints.g2o)
+  * [without_vertigo_constraints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/without_vertigo_constraints_identity_cov.g2o)
+ * vertigo format not optimized:
+  * [with_vertigo_constaints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
+  * [with_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints_identity_cov.g2o)
+ * Correctly optimized version after using Vertigo (note that information matrices are not Identity):
+  * [correctly_optimized.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/correctly_optimized.g2o) 
+
+Examples using g2o_viewer on these files (note that only the third case works):
+```bash
+$ g2o_viewer without_vertigo_constraints.g2o
+$ g2o_viewer without_vertigo_constraints_identity_cov.g2o
+
+$ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints.g2o
+$ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints_identity_cov.g2o
+```

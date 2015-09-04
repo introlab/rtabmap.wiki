@@ -7,6 +7,7 @@ Even if RTAB-Map has a [good](https://introlab.3it.usherbrooke.ca/mediawiki-intr
  alt="video" title="video"/></a>
 
 [1] Latif Y, Cadena C and Neira J (2013) Robust loop closing over time for pose graph slam. Int. J. of Robotics Research 32(14): 1611—1626.
+
 [2] Sunderhauf N and Protzel P (2012) Towards a robust back-end for pose graph SLAM. In: Proc. IEEE Int. Conf. on Robotics and Automation. pp. 1254–1261.
 
 ## Configuration

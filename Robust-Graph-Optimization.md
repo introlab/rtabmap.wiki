@@ -39,6 +39,6 @@ The video above can be reproduced with this database: [robust_graph_optimization
  7. Close the Preferences dialog.
  8. Create a new database (File -> New database) and click "Start".
 
-You should then see mapping like the video above.
+You should then see mapping like the introduction video.
 
 <screenshot>    

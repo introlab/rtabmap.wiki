@@ -15,7 +15,7 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 
 <a href="https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/texture_tutorial.jpeg" alt="Texture tutorial" width="400">
 
-###
+### Robust Graph Optimization
 * This example shows how to activate robust graph optimization.
 <a href="https://github.com/introlab/rtabmap/wiki/Robust-Graph-Optimization"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/example.png" alt="Robust graph optimization" width="400">
 

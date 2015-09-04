@@ -59,3 +59,13 @@ When large graph optimization errors are detected after a loop closure, this mea
 
 ## Issues
  * The above example doesn't work when link's covariances are Identity. There are some [cases](https://www.tu-chemnitz.de/etit/proaut/mitarbeiter/rsrc/IROS12-switchableConstraints.pdf) where Vertigo cannot correctly ignore **all** wrong loop closures. Even one left can cause large errors in the map. With the combinaison of the parameter explained in the section [Without Vertigo](#without-vertigo), this can give less chance of accepting a wrong loop closure. 
+
+ * If someone has an approach that can solve this demo in any cases (with or without Identity covariance), contact me! Here the g2o outputs:
+  * g2o format not optimized:
+   * [with_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
+   * [without_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
+  * vertigo format not optimized:
+   * [with_vertigo_constaints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
+   * [without_vertigo_constaints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
+  * Correctly optimized version after using Vertigo (note that information matrices are not Identity):
+   * [correctly_optimized.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/correctly_optimized.g2o) 

@@ -1,3 +1,10 @@
+ * [Introduction](#introduction)  
+ * [Configuration](#configuration)  
+  * [ROS](#ros)
+ * [Example](#example)
+ * [Issues](#issues)
+***
+
 ## Introduction
 **RTAB-Map 0.10.6 required** (built with g2o or GTSAM)
 

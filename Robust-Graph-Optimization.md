@@ -78,3 +78,4 @@ $ g2o_viewer without_vertigo_constraints_identity_cov.g2o
 $ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints.g2o
 $ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints_identity_cov.g2o
 ```
+Screenshot of the correct one after optimization: [[doc/Tutorials/RobustGraphOptimization/g2o_viewer.png]]

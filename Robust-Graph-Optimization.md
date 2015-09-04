@@ -70,7 +70,7 @@ If someone has an approach that can solve this demo in any cases (with or withou
  * Correctly optimized version after using Vertigo (note that information matrices are not Identity):
   * [correctly_optimized.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/correctly_optimized.g2o) 
 
-Examples using g2o_viewer on these files:
+Examples using g2o_viewer on these files (note that only the third case works):
 ```bash
 $ g2o_viewer without_vertigo_constraints.g2o
 $ g2o_viewer without_vertigo_constraints_identity_cov.g2o
@@ -78,4 +78,3 @@ $ g2o_viewer without_vertigo_constraints_identity_cov.g2o
 $ g2o_viewer -typeslib ../lib/libvertigo-g2o.so with_vertigo_constaints.g2o
 $ g2o_viewer -typeslib ../lib/libvertigo-g2o.so with_vertigo_constaints_identity_cov.g2o
 ```
-Note that only the third case works.

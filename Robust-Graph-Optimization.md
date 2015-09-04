@@ -62,10 +62,10 @@ The above example doesn't work when link's covariances are Identity. There are s
 
 If someone has an approach that can solve this demo in any cases (with or without Identity covariance), contact me! Here the g2o outputs:
  * g2o format not optimized:
-  * [with_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
-  * [without_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
+  * [without_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/without_vertigo_constaints_identity_cov.g2o)
+  * [without_vertigo_constaints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/without_vertigo_constaints.g2o)
  * vertigo format not optimized:
+  * [with_vertigo_constaints_identity_cov.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints_identity_cov.g2o)
   * [with_vertigo_constaints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
-  * [without_vertigo_constaints.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/with_vertigo_constaints.g2o)
  * Correctly optimized version after using Vertigo (note that information matrices are not Identity):
   * [correctly_optimized.g2o](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/correctly_optimized.g2o) 

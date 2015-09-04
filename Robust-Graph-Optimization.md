@@ -75,6 +75,6 @@ Examples using g2o_viewer on these files (note that only the third case works):
 $ g2o_viewer without_vertigo_constraints.g2o
 $ g2o_viewer without_vertigo_constraints_identity_cov.g2o
 
-$ g2o_viewer -typeslib ../lib/libvertigo-g2o.so with_vertigo_constaints.g2o
-$ g2o_viewer -typeslib ../lib/libvertigo-g2o.so with_vertigo_constaints_identity_cov.g2o
+$ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints.g2o
+$ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints_identity_cov.g2o
 ```

@@ -1,6 +1,6 @@
  * [Introduction](#introduction)  
  * [Details](#details)
-  * [Project configuration (example with CMake)](#project-consiguration-example-with-cmake)
+  * [Project configuration (example with CMake)](#project-configuration-example-with-cmake)
   * [Code](#code)
  * [Build and run](#build-and-run)
  * [Example without events](#example-without-events)

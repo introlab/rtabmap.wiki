@@ -3,7 +3,7 @@
   * [Project configuration (example with CMake)](#project-configuration-example-with-cmake)
   * [Code](#code)
  * [Build and run](#build-and-run)
- * [Example without events](#example-without-events)
+ * [Example without threads and events](#example-without-threads-and-events)
 
 ***
 
@@ -369,7 +369,7 @@ In your directory:
 You should see a window with the 3D map constructing. If the background turns red, that means that odometry cannot be computed: visit the **Lost Odometry** section on [this page](https://github.com/introlab/rtabmap/wiki/Kinect-mapping) for more information.
 
 
-## Example without threads ans events
+## Example without threads and events
 The previous approach based on threads and events is preferred. However, if you want to see step-by-step how images are processed in the different modules, it would be easier to remove threading stuff. So I provide an example in which I don't use any threads and events. The code is [here](https://github.com/introlab/rtabmap/tree/master/examples/NoEventsExample) and the dataset used can be downloaded [here](https://github.com/introlab/rtabmap/wiki/Stereo-mapping#process-a-directory-of-stereo-images) in the stereo tutorial. It is also built when RTAB-Map is built from source, the name is rtabmap-noEventsExample.
 
 Example (with unzipped [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) images):

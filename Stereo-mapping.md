@@ -43,7 +43,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
 
  ```bash
 $ cd ~/catkin_ws
-$ git clone https://github.com/matlabbe/srv_tools.git src/srv_tool
+$ git clone https://github.com/srv/srv_tools src/srv_tool
 $ catkin_make
 ```
 

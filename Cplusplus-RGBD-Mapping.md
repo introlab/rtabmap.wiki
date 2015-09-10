@@ -5,8 +5,6 @@
  * [Build and run](#build-and-run)
  * [Example without threads and events](#example-without-threads-and-events)
 
-***
-
 ## Introduction
 
 This tutorial will show an example of usage of the RTAB-Map library in C++ for RGB-D mapping.

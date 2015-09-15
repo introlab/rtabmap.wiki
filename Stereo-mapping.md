@@ -46,7 +46,7 @@ $ cd ~/catkin_ws
 $ git clone https://github.com/srv/srv_tools src/srv_tool
 $ catkin_make
 ```
- * You have to modify the calibration files (*.yaml) of the directory as python cannot parse the "%YAML:1.0" header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` from `%YAML:1.0` to `#%YAML:1.0`.
+ * You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` from `%YAML:1.0` to `#%YAML:1.0`.
   
  * Then call the launch file contained in the ZIP file above:
 

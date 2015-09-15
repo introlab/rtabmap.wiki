@@ -32,7 +32,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
 
 ## Process a directory of stereo images
  **New in RTAB-Map 0.10.0**
- * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (132 MB) containing 1034 stereo images at 20 Hz. 
+ * Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (132 MB) containing 1034 stereo images at 20 Hz. (**Updated 15/09/15**)
  * Load the configuration file `stereo.ini` in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  * Copy the calibration files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` to RTAB-Map's calibration directory (default is `~/Documents/RTAB-Map/camera_info`). 
  * Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left` and `/Users/mathieu/stereo20hz/right` to where you unzipped the archive.
@@ -46,7 +46,8 @@ $ cd ~/catkin_ws
 $ git clone https://github.com/srv/srv_tools src/srv_tool
 $ catkin_make
 ```
-
+ * You have to modify the calibration files (*.yaml) of the directory as python cannot parse the "%YAML:1.0" header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` from `%YAML:1.0` to `#%YAML:1.0`.
+  
  * Then call the launch file contained in the ZIP file above:
 
  ```bash
@@ -57,7 +58,8 @@ $ roslaunch stereo_20Hz.launch
 ## Process a database of stereo images
  * Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  * Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) (204 MB) containing 1034 stereo images at 20 Hz. 
- * Select this database as source: "Menu Detection -> Select source -> Database..."
+ * Create a new database File -> "New database...".
+ * Select the downloaded database as source: "Menu Detection -> Select source -> More options...", select database as source type, then scroll down to set he database path (just under Database group). Check "Ignore odometry..." and uncheck "Use database stamps as input rate."
  * Press start! When the mapping is finished, you should have something like the screenshot above.
 
 ## Process a side-by-side stereo video (with calibration example)

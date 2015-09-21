@@ -6,7 +6,7 @@ We will process consecutively five input databases that contain data taken from 
 
 ## Downloads
 ### 1 Hz
- (**Updated 2015/09/21**: synchronized laser scans and images with odometry)
+ **Updated 2015/09/21**: Synchronized laser scans and images with odometry.
  * [map1_1Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaTkYtOHFibHcyOXc)
  * [map2_1Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaMkFaN0Vuei1WNW8)
  * [map3_1Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uacnotLXBPZzFzVlU)

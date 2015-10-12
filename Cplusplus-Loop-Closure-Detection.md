@@ -51,112 +51,151 @@ Note that OpenCV and RTABMap dependencies should be found automatically by cmake
 The 'main.cpp':
  ```cpp
 #include "rtabmap/core/Rtabmap.h"
-#include "rtabmap/core/Camera.h"
+#include "rtabmap/core/CameraRGB.h"
 #include <opencv2/core/core.hpp>
+#include "rtabmap/utilite/UFile.h"
 #include <stdio.h>
 
 void showUsage()
 {
-        printf("\nUsage:\n"
-                        "rtabmap-example \"path\"\n"
-                        "  path   Path to a directory of images\n ");
-        exit(1);
+	printf("\nUsage:\n"
+			"rtabmap-bow_mapping [options] \"path\"\n"
+			"  path       Path to a directory of images\n "
+			"  Options:"
+			"     -l   localization mode: use already built RTAB-Map database to localize\n ");
+	exit(1);
 }
 
 int main(int argc, char * argv[])
 {
-        if(argc < 2)
-        {
-                showUsage();
-        }
-        std::string path = argv[1];
+	//ULogger::setType(ULogger::kTypeConsole);
+	//ULogger::setLevel(ULogger::kDebug);
 
-        // rtabmap::Camera is simply a convenience wrapper of OpenCV cv::VideoCapture and cv::imread
-        rtabmap::CameraImages camera(path);
-        if(!camera.init())
-        {
-                printf("Camera init failed, using path \"%s\"\n", path.c_str());
-                exit(1);
-        }
+	std::string path;
+	bool localizationMode = false;
 
-        // Create RTAB-Map
-        rtabmap::Rtabmap rtabmap;
+	if(argc < 2)
+	{
+		showUsage();
+	}
 
-        // Set the time threshold
-        rtabmap.setTimeThreshold(700.0f); // Time threshold : 700 ms, 0 ms means no limit
+	for(int i=1; i<argc-1; ++i)
+	{
+		if(strcmp(argv[i], "-l") == 0)
+		{
+			localizationMode = true;
+		}
+		else
+		{
+			printf("Unrecognized option \"%s\"\n", argv[i]);
+			showUsage();
+		}
+	}
 
-        // To set other parameters, the Parameters interface must be used (Parameters.h).
-        // Example here to change the loop closure threshold (default 0.15).
-        // Lower the threshold, more loop closures are detected but there is more chance of false positives.
-        rtabmap::ParametersMap parameters;
-        parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kRtabmapLoopThr(), "0.11"));
+	path = argv[argc-1];
 
-        // The time threshold set above is also a parameter, one could have set it the same way:
-        //   parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kRtabmapTimeThr(), "700"));
-        // Or SURF hessian treshold:
-        //   parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kSURFHessianThreshold(), "150"));
+	// rtabmap::Camera is simply a convenience wrapper of OpenCV cv::VideoCapture and cv::imread
+	rtabmap::CameraImages camera(path);
+	if(!camera.init())
+	{
+		printf("Camera init failed, using path \"%s\"\n", path.c_str());
+		exit(1);
+	}
 
-        // Appearance-based only, disable RGB-D mode
-	parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kRGBDEnabled(), "false")); 
+	// Create RTAB-Map
+	rtabmap::Rtabmap rtabmap;
 
-        // Initialize rtabmap: load/create database...
-        rtabmap.init(parameters);
+	// Set the time threshold
+	rtabmap.setTimeThreshold(700.0f); // Time threshold : 700 ms, 0 ms means no limit
 
-        // Process each image of the directory...
-        printf("\nProcessing images... from directory \"%s\"\n", path.c_str());
+	// To set other parameters, the Parameters interface must be used (Parameters.h).
+	// Example here to change the loop closure threshold (default 0.15).
+	// Lower the threshold, more loop closures are detected but there is more chance of false positives.
+	rtabmap::ParametersMap parameters;
+	parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kRtabmapLoopThr(), "0.11"));
 
-        int countLoopDetected=0;
-        int i=0;
-        cv::Mat img = camera.takeImage();
-        while(!img.empty())
-        {
-                // Process image : Main loop of RTAB-Map
-                rtabmap.process(img);
+	// The time threshold set above is also a parameter, one could have set it the same way:
+	//   parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kRtabmapTimeThr(), "700"));
+	// Or SURF hessian treshold:
+	//   parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kSURFHessianThreshold(), "150"));
 
-                // Check if a loop closure is detected and print some info
-                if(rtabmap.getLoopClosureId())
-                {
-                        ++countLoopDetected;
-                }
-                ++i;
-                if(rtabmap.getLoopClosureId())
-                {
-                        printf(" #%d ptime(%fs) STM(%d) WM(%d) hyp(%d) value(%.2f) *LOOP %d->%d*\n",
-                                        i,
-                                        rtabmap.getLastProcessTime(),
-                                        rtabmap.getSTM().size(), // short-term memory
-                                        rtabmap.getWM().size(), // working memory
-                                        rtabmap.getLoopClosureId(),
-                                        rtabmap.getLcHypValue(),
-                                        rtabmap.getLastLocationId(),
-                                        rtabmap.getLoopClosureId());
-                }
-                else
-                {
-                        printf(" #%d ptime(%fs) STM(%d) WM(%d) hyp(%d) value(%.2f)\n",
-                                        i,
-                                        rtabmap.getLastProcessTime(),
-                                        rtabmap.getSTM().size(), // short-term memory
-                                        rtabmap.getWM().size(), // working memory
-                                        rtabmap.getRetrievedId(), // highest loop closure hypothesis
-                                        rtabmap.getLcHypValue());
-                }
+	// Appearance-based only, disable RGB-D mode
+	parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kRGBDEnabled(), "false"));
 
-                //Get next image
-                img = camera.takeImage();
-        }
+	std::string databasePath = rtabmap::Parameters::defaultRtabmapWorkingDirectory()+"/"+rtabmap::Parameters::getDefaultDatabaseName();
+	if(localizationMode)
+	{
+		parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kMemIncrementalMemory(), "false"));
+		parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kKpIncrementalDictionary(), "false"));
+		parameters.insert(rtabmap::ParametersPair(rtabmap::Parameters::kMemSTMSize(), "1"));
+	}
+	else
+	{
+		// delete previous database if there's one...
+		UFile::erase(databasePath);
+	}
 
-        printf("Processing images completed. Loop closures found = %d\n", countLoopDetected);
+	// Initialize rtabmap: delete/create database...
+	rtabmap.init(parameters, databasePath);
 
-        // Generate a graph for visualization with Graphiz
-	rtabmap.generateGraph("Graph.dot");
+	// Process each image of the directory...
+	printf("\nProcessing images... from directory \"%s\"\n", path.c_str());
+
+	int countLoopDetected=0;
+	int i=0;
+	rtabmap::SensorData data = camera.takeImage();
+	int nextIndex = rtabmap.getLastLocationId()+1;
+	while(!data.imageRaw().empty())
+	{
+		// Process image : Main loop of RTAB-Map
+		rtabmap.process(data.imageRaw(), nextIndex);
+
+		// Check if a loop closure is detected and print some info
+		if(rtabmap.getLoopClosureId())
+		{
+			++countLoopDetected;
+		}
+		++i;
+		if(rtabmap.getLoopClosureId())
+		{
+			printf(" #%d ptime(%fs) STM(%d) WM(%d) hyp(%d) value(%.2f) *LOOP %d->%d*\n",
+					i,
+					rtabmap.getLastProcessTime(),
+					(int)rtabmap.getSTM().size(), // short-term memory
+					(int)rtabmap.getWM().size(), // working memory
+					rtabmap.getLoopClosureId(),
+					rtabmap.getLoopClosureValue(),
+					nextIndex,
+					rtabmap.getLoopClosureId());
+		}
+		else
+		{
+			printf(" #%d ptime(%fs) STM(%d) WM(%d) hyp(%d) value(%.2f)\n",
+					i,
+					rtabmap.getLastProcessTime(),
+					(int)rtabmap.getSTM().size(), // short-term memory
+					(int)rtabmap.getWM().size(), // working memory
+					rtabmap.getHighestHypothesisId(), // highest loop closure hypothesis
+					rtabmap.getLoopClosureValue());
+		}
+
+		++nextIndex;
+
+		//Get next image
+		data = camera.takeImage();
+	}
+
+	printf("Processing images completed. Loop closures found = %d\n", countLoopDetected);
+
+	// Generate a graph for visualization with Graphiz
+	rtabmap.generateDOTGraph("Graph.dot");
 	printf("Generated graph \"Graph.dot\", viewable with Graphiz using \"neato -Tpdf Graph.dot -o out.pdf\"\n");
 
-        // Cleanup... save database and logs
-        printf("Saving Long-Term Memory to \"LTM.db\"...\n");
-        rtabmap.close();
+	// Cleanup... save database and logs
+	printf("Saving Long-Term Memory to \"rtabmap.db\"...\n");
+	rtabmap.close();
 
-        return 0;
+	return 0;
 }
 ```
 Note that an exhaustive list of parameters can be found in [Parameters.h](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h). 

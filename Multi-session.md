@@ -1,4 +1,4 @@
-We will process consecutively five input databases that contain data taken from a robot during five mapping sessions. Databases at 1 Hz (smaller size) and 10 Hz (high feedback) are provided of the same experiments with the respective RTAB-Map settings files. The databases were created from the ROS bags on [ROS](http://wiki.ros.org/rtabmap_ros#Multi-session_mapping) page by using [data_recorder](http://wiki.ros.org/rtabmap_ros#data_recorder) node.
+We will process consecutively five input databases that contain data taken from a robot during five mapping sessions. Databases at 1 Hz (smaller size) are provided with the respective RTAB-Map settings file. The databases were created from the ROS bags on [ROS](http://wiki.ros.org/rtabmap_ros#Multi-session_mapping) page by using [data_recorder](http://wiki.ros.org/rtabmap_ros#data_recorder) node.
 
 [[doc/Tutorials/MultiSession/3.png]]
 
@@ -14,28 +14,12 @@ We will process consecutively five input databases that contain data taken from 
  * [map5_1Hz.db.zip](https://docs.google.com/uc?id=0B46akLGdg-uaclNTRU1HeGsxQlU)
  * [multi-session1Hz.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/MultiSession/multi-session1Hz.ini)
 
-### 10 Hz 
- * [map1_10Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaejU4OGZ0ZXVaZUk)
- * [map2_10Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaMlVnbG1BandxbTA)
- * [map3_10Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaQXNXVlRXMVJ6Q1k)
- * [map4_10Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaRTlBbE9vOHZWeUk)
- * [map5_10Hz.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaRmdwcWc0SkNNSzg)
- * [multi-session10Hz.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/MultiSession/multi-session10Hz.ini)
-
 ## Load settings
 
-For these experiments, some parameters are modified from the default ones. To simplify, a settings file is provided with the map data above. Open RTAB-Map, then go in Window -> Preferences -> General settings (GUI). Click on "Load settings (*.ini)" and select the settings file downloaded (multi-session1Hz.ini or multi-session10Hz.ini).
-
-There are two differences between the two ini files:
- * 1 Hz, ensure processing all images
-  * Rtabmap/DetectionRate=0
-  * Rtabmap/ImageBufferSize=0
- * 10 Hz, only process 1 of 10 images (detection rate still at 1 Hz)
-  * Rtabmap/DetectionRate=1
-  * Rtabmap/ImageBufferSize=1
+For these experiments, some parameters are modified from the default ones. To simplify, a settings file is provided with the map data above. Open RTAB-Map, then go in Window -> Preferences -> General settings (GUI). Click on "Load settings (*.ini)" and select the settings file downloaded (multi-session1Hz.ini).
 
 ## Set database source
-While in the Preferences dialog, select "Source" on the left. Scroll down, check "Database source" and select the first database downloaded (map1_1Hz.db or map1_10Hz.db). Odometry was saved in databases so leave uncheck "Ignore odometry". Now scroll up to "Input rate". Set 1 Hz if you downloaded the 1 Hz databases or 10 Hz if you downloaded the 10 Hz databases. Press "Ok" to close the dialog.
+While in the Preferences dialog, select "Source" on the left. Scroll down, check "Database source" and select the first database downloaded (map1_1Hz.db). Odometry was saved in databases so leave uncheck "Ignore odometry". Now scroll up to "Input rate" and set 1 Hz. Press "Ok" to close the dialog.
 
  [[doc/Tutorials/MultiSession/1.png]]
 
@@ -45,7 +29,7 @@ While in the Preferences dialog, select "Source" on the left. Scroll down, check
 
 ## Start mapping 
  * Press start! (or Edit->Start)
- * When the mapping of the first map is done, the process should stop itself. Now process the second map. Select Detection->"Select source"->"Database...", and chose the second database (map2_1Hz.db or map2_10Hz.db). Redo this step after map 2 is finished, then for maps 3, 4 and 5. You should see something like this (note this video is not the actual first database):
+ * When the mapping of the first map is done, the process should stop itself. Now process the second map. Select Detection->"Select source"->"Database...", and chose the second database (map2_1Hz.db). Redo this step after map 2 is finished, then for maps 3, 4 and 5. You should see something like this (note this video is not the actual first database):
 
   <a href="http://www.youtube.com/watch?v=c0qrEd5rR7M" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/demorobotmapping.jpeg"
  alt="video" title="video"/></a>

@@ -7,7 +7,7 @@ Tutorial about mapping an environment using a hand-held Kinect.
   * [Open a previous mapping session](#open)
  * [Export cloud](#export)
  * [Export TORO graph](#exporttoro)
- * [Replay a database](#replayadatabase)
+ * [Replay a database](#replay-a-database)
 
 ***
 

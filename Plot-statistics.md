@@ -67,3 +67,19 @@ This tutorial will show the power of GUI for online monitoring of the core proce
  * One last thing is about the "A posteriori PDF" panel opened at the beginning. If the detection has run for enough time, you should see a curve with some dots. A dot represents a location in the Working Memory. The dot "-1" represents the "No loop closure" hypothesis. You can select a dot (only in graphics view mode... see right-click menu) to show up the related image corresponding to this loop closure hypothesis.
   
   [[doc/Tutorials/PlotStatistics/pdf.png]]
+
+### Copy curve data to the clipboard
+
+* Right-click on the related legend item, then select "Copy curve data to the clipboard":
+
+  [[doc/Tutorials/PlotStatistics/clipboard.png]]
+
+  Pasting here (first line is x-axis and second line is y-axis): 
+   ```bash
+... 12 13 14 15 16 17 18 ...
+... 234.833 263.742 250.608 281.034 267.032 271.951 262.003 ...
+```
+
+* To make sure to copy all acquired data, you should enable "Keep all data": 
+
+ [[doc/Tutorials/PlotStatistics/keepalldata.png]]

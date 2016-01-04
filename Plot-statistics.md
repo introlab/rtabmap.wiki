@@ -1,3 +1,9 @@
+ * [Introduction](#introduction)  
+ * [Details](#details)  
+  * [Copy curve data to clipboard](#copy-curve-data-to-the-clipboard)  
+
+***
+
 ## Introduction
 
 This tutorial will show the power of GUI for online monitoring of the core process. The idea is that all statistics from the RTAB-Map algorithm are sent after every iteration to the GUI. These statistics can be plotted/viewed in different ways.

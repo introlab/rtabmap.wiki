@@ -11,32 +11,19 @@ Link: http://www.robots.ox.ac.uk/NewCollegeData/index.php
 
 ```bash
 $ rectify.exe Images/ Bumblebee-8090375-BiLUT-512x384.lut
-:: Getting listing of images from directory Images/...done!
-:: Reading bilinear lookup table from file (Bumblebee-8090375-BiLUT-512x384.lut)...done!
-:: Undistorting and rectifying 104960 images in Images/
-    0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...done!
+$ uALogParser.exe NewCollege_3_11_2008__FinalLog.alog GPS --fields time,N,E,X,Y,Sats -o GPS
 ```
 
-```bash
-$ uALogParser.exe NewCollege_3_11_2008__FinalLog.alog GPS --fields time,N,E,X,Y,Sats -o GPS
-
-
-*** ALOG PARSER ***
-
-
-Read 830000 lines
-
-* All done *
-        entries found : 11755
-        lines read    : 830871
-   Vector size is [11755]x[6]
-   Col 1                is  GPS.time
-   Col 2                is  GPS.N
-   Col 3                is  GPS.E
-   Col 4                is  GPS.X
-   Col 5                is  GPS.Y
-   Col 6                is  GPS.Sats
-Writing text file "GPS.txt"
+Camera parameters:
+```
+20 Hz
+Image width	512 pixels
+Image height	384 pixels
+Focal length	389.956085 pixels
+Image center x	254.903519 pixels
+Image center y	201.899490 pixels
+Camera baseline	0.120005 m
+Camera internal time delay 0.05 s
 ```
 
 # Malaga dataset 2009 with 6D ground truth

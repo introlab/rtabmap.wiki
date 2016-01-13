@@ -11,6 +11,10 @@ Link: http://www.robots.ox.ac.uk/NewCollegeData/index.php
 
 ```bash
 $ rectify.exe Images/ Bumblebee-8090375-BiLUT-512x384.lut
+:: Getting listing of images from directory Images/...done!
+:: Reading bilinear lookup table from file (Bumblebee-8090375-BiLUT-512x384.lut)...done!
+:: Undistorting and rectifying 104960 images in Images/
+    0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...done!
 ```
 
 ```bash

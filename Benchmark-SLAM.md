@@ -24,7 +24,7 @@ Image center x	254.903519 pixels
 Image center y	201.899490 pixels
 Camera baseline	0.120005 m
 Camera internal time delay 0.05 s
-Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 -1.3439 0 -1.5708]
+Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 -1.7977 0 -1.5708]
 ```
 
 # Malaga dataset 2009 with 6D ground truth

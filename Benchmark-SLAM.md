@@ -9,6 +9,32 @@ Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
 # The New College Vision and Laser Data Set
 Link: http://www.robots.ox.ac.uk/NewCollegeData/index.php
 
+```bash
+$ rectify.exe Images/ Bumblebee-8090375-BiLUT-512x384.lut
+```
+
+```bash
+$ uALogParser.exe NewCollege_3_11_2008__FinalLog.alog GPS --fields time,N,E,X,Y,Sats -o GPS
+
+
+*** ALOG PARSER ***
+
+
+Read 830000 lines
+
+* All done *
+        entries found : 11755
+        lines read    : 830871
+   Vector size is [11755]x[6]
+   Col 1                is  GPS.time
+   Col 2                is  GPS.N
+   Col 3                is  GPS.E
+   Col 4                is  GPS.X
+   Col 5                is  GPS.Y
+   Col 6                is  GPS.Sats
+Writing text file "GPS.txt"
+```
+
 # Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 

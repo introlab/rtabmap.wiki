@@ -13,7 +13,7 @@ Image center y	239.5 pixels
 Depth scale		5
 ```
 
-#### Example
+#### Parameters
 ```ini
 [Camera]
 calibrationName=rgbdslam
@@ -33,13 +33,8 @@ Link: http://www.cvlibs.net/datasets/kitti/
 #### Camera calibration
 Extract [KITTI_calibrations.zip](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/BenchmarkSLAM/KITTI_calibrations.zip) in `~/Documents/RTAB-Map/camera_info`.
 
-#### Example
-```bash
-$ open ~/.rtabmap/rtabmap.ini
-```
-
-Camera parameters:
- ```ini
+#### Parameters
+```ini
 [Camera]
 calibrationName=KITTI_07
 type=1
@@ -55,10 +50,7 @@ Images\gt_path=~/Downloads/KITTI/devkit/cpp/data/odometry/poses/07.txt
 Images\gt_format=2
 Images\scan_downsample_step=10
 Images\scan_voxel_size=0.3
-```
 
-Core parameters:
-```ini
 [Core]
 Rtabmap\CreateIntermediateNodes=true
 Rtabmap\ImageBufferSize=0

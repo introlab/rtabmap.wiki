@@ -4,9 +4,10 @@ under construction...
 Link: http://www.cvlibs.net/datasets/kitti/
 
 ### Camera calibration files
+Extract in `~/Documents/RTAB-Map/camera_info`.
 [KITTI_calibrations.zip](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/BenchmarkSLAM/KITTI_calibrations.zip)
 
-### Example for dataset 07:
+### Example for dataset 07
 ```
 $ open ~/.rtabmap/rtabmap.ini
 ```

@@ -3,6 +3,63 @@ under construction...
 # KITTI Dataset
 Link: http://www.cvlibs.net/datasets/kitti/
 
+### Camera calibration files
+[KITTI_calibrations.zip](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/BenchmarkSLAM/KITTI_calibrations.zip)
+
+### Example for dataset 07:
+```
+$ open ~/.rtabmap/rtabmap.ini
+```
+
+Camera parameters:
+ ```
+[Camera]
+calibrationName=KITTI_07
+type=1
+localTransform=0 0 1 -1 0 0 0 -1 0
+stereo\driver=2
+StereoImages\path_left=~/Downloads/KITTI/dataset/sequences/07/image_0
+StereoImages\path_right=~/Downloads/KITTI/dataset/sequences/07/image_1
+stereo\depthGenerated=false
+Images\stamps=~/Downloads/KITTI/dataset/sequences/07/times.txt
+Images\path_scans=~/Downloads/KITTI/dataset/sequences/07/velodyne
+Images\scan_transform=-0.27 0 0.08 0 0 0
+Images\scan_max_pts=130000
+Images\gt_path=~/Downloads/KITTI/devkit/cpp/data/odometry/poses/07.txt
+Images\gt_format=2
+Images\scan_downsample_step=10
+Images\scan_voxel_size=0.3
+```
+
+Core parameters:
+```
+[Core]
+Rtabmap\CreateIntermediateNodes=true
+Rtabmap\ImageBufferSize=0
+
+Odom\Strategy=1
+Odom\ImageBufferSize=0
+
+GFTT\MinDistance=10
+GFTT\QualityLevel=0.002
+
+Icp\CorrespondenceRatio=0.1
+Icp\Iterations=10
+Icp\MaxCorrespondenceDistance=0.3
+Icp\MaxTranslation=0
+Icp\PointToPlane=true
+Icp\VoxelSize=0
+Icp\Epsilon=0.01
+
+Reg\Strategy=2
+
+Vis\EstimationType=1
+Vis\PnPFlags=0
+Vis\PnPReprojError=1
+Vis\CorFlowWinSize=15
+Vis\CorType=1
+```
+
 # RGBD-SLAM Dataset 
 Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
 

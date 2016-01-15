@@ -1,12 +1,39 @@
 under construction...
 
+# RGBD-SLAM Dataset 
+Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
+
+#### Camera calibration
+```
+Image width		640 pixels
+Image height	480 pixels
+Focal length	525 pixels
+Image center x	319.5 pixels
+Image center y	239.5 pixels
+Depth scale		5
+```
+
+#### Example
+```ini
+[Camera]
+calibrationName=rgbdslam
+type=0
+rgbd\driver=6
+RGBDImages\path_rgb=~/Downloads/rgbd_dataset_freiburg3_long_office_household/rgb_sync
+RGBDImages\path_depth=~/Downloads/rgbd_dataset_freiburg3_long_office_household/depth_sync
+RGBDImages\scale=5
+Images\filenames_as_stamps=true
+Images\gt_path=~/Downloads/rgbd_dataset_freiburg3_long_office_household/groundtruth.txt
+Images\gt_format=1
+```
+
 # KITTI Dataset
 Link: http://www.cvlibs.net/datasets/kitti/
 
-### Camera calibration files
+#### Camera calibration
 Extract [KITTI_calibrations.zip](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/BenchmarkSLAM/KITTI_calibrations.zip) in `~/Documents/RTAB-Map/camera_info`.
 
-### Example for dataset 07
+#### Example
 ```bash
 $ open ~/.rtabmap/rtabmap.ini
 ```
@@ -16,7 +43,6 @@ Camera parameters:
 [Camera]
 calibrationName=KITTI_07
 type=1
-localTransform=0 0 1 -1 0 0 0 -1 0
 stereo\driver=2
 StereoImages\path_left=~/Downloads/KITTI/dataset/sequences/07/image_0
 StereoImages\path_right=~/Downloads/KITTI/dataset/sequences/07/image_1
@@ -60,9 +86,6 @@ Vis\CorFlowWinSize=15
 Vis\CorType=1
 ```
 Note that `Reg\Strategy` can be set to 1 or 2 if the Velodyne path is set.
-
-# RGBD-SLAM Dataset 
-Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
 
 # The New College Vision and Laser Data Set
 Link: http://www.robots.ox.ac.uk/NewCollegeData/index.php

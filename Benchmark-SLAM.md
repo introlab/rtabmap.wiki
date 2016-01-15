@@ -51,7 +51,7 @@ Icp\PointToPlane=true
 Icp\VoxelSize=0
 Icp\Epsilon=0.01
 
-Reg\Strategy=2
+Reg\Strategy=0
 
 Vis\EstimationType=1
 Vis\PnPFlags=0
@@ -59,6 +59,7 @@ Vis\PnPReprojError=1
 Vis\CorFlowWinSize=15
 Vis\CorType=1
 ```
+Note that `Reg\Strategy` can be set to 1 or 2 if the velodyne scans path is set.
 
 # RGBD-SLAM Dataset 
 Link: http://vision.in.tum.de/data/datasets/rgbd-dataset

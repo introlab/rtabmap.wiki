@@ -7,12 +7,12 @@ Link: http://www.cvlibs.net/datasets/kitti/
 Extract [KITTI_calibrations.zip](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/BenchmarkSLAM/KITTI_calibrations.zip) in `~/Documents/RTAB-Map/camera_info`.
 
 ### Example for dataset 07
-```
+```bash
 $ open ~/.rtabmap/rtabmap.ini
 ```
 
 Camera parameters:
- ```
+ ```ini
 [Camera]
 calibrationName=KITTI_07
 type=1
@@ -32,7 +32,7 @@ Images\scan_voxel_size=0.3
 ```
 
 Core parameters:
-```
+```ini
 [Core]
 Rtabmap\CreateIntermediateNodes=true
 Rtabmap\ImageBufferSize=0
@@ -59,7 +59,7 @@ Vis\PnPReprojError=1
 Vis\CorFlowWinSize=15
 Vis\CorType=1
 ```
-Note that `Reg\Strategy` can be set to 1 or 2 if the velodyne scans path is set.
+Note that `Reg\Strategy` can be set to 1 or 2 if the Velodyne path is set.
 
 # RGBD-SLAM Dataset 
 Link: http://vision.in.tum.de/data/datasets/rgbd-dataset

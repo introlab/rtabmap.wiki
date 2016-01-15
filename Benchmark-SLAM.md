@@ -11,7 +11,7 @@ Link: http://www.robots.ox.ac.uk/NewCollegeData/index.php
 
 ```bash
 $ rectify.exe Images/ Bumblebee-8090375-BiLUT-512x384.lut
-$ uALogParser.exe NewCollege_3_11_2008__FinalLog.alog GPS --fields time,N,E,X,Y,Sats -o GPS
+$ uALogParser.exe NewCollege_3_11_2008__FinalLog.alog GPS --fields time,X,Y -o GPS
 ```
 
 Camera parameters:

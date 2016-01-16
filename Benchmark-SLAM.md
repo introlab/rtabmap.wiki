@@ -126,7 +126,7 @@ distort_params  = -0.353754 0.162014 1.643379e-03 3.655471e-04  // k1 k2 p1 p2
 // Calibration parameters (right camera)
 dc1394_frame_width	= 1024
 dc1394_frame_height	= 768
-calib_params    = 911.3657 909.3910 519.3951 409.0285           // fx fy cx cy
+calib_params    = 911.3657 909.3910 519.3951 409.0285  -781.1315 // fx fy cx cy Tx
 distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 ```
 

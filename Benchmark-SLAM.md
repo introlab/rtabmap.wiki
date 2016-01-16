@@ -103,6 +103,36 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 # Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 
+#### Camera calibration
+From `malaga2009_parking_6L`:
+```ini
+// Pose of the left camera on the robot:
+pose_x			= 2.2157; position on the robot (meters)
+pose_y			= 0.4303 // pose_y right = -0.4268 -> baseline = 0.4303 - (-0.4268) = -0.8571 m
+pose_z			= 0.0219
+pose_yaw		= -88.43	; Angles in degrees
+pose_pitch		= -2.99
+pose_roll		= -87.23
+// xyz rpy: [2.2157 0.4303 0.0219 -1.5224 -0.05218 -1.54339] 
+
+// Calibration parameters (left camera)
+dc1394_frame_width	= 1024
+dc1394_frame_height	= 768
+calib_params    = 923.5295 922.2418 507.2222 383.5822           // fx fy cx cy
+distort_params  = -0.353754 0.162014 1.643379e-03 3.655471e-04  // k1 k2 p1 p2
+
+// Calibration parameters (right camera)
+dc1394_frame_width	= 1024
+dc1394_frame_height	= 768
+calib_params    = 911.3657 909.3910 519.3951 409.0285  -791.5571          // fx fy cx cy (Tx from baseline computed above and left fx = 923.5295 * -0.8571)
+distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
+```
+
+#### Parameters
+```ini
+
+```
+
 # The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset
 

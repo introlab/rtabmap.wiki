@@ -133,8 +133,8 @@ distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 # The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset
 
-# UQ St Lucia
-Link: https://wiki.qut.edu.au/display/cyphy/UQ+St+Lucia
+# UQ St Lucia Stereo Vehicular Dataset
+http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html
 
 # Karlsruhe Dataset
 Link: http://www.cvlibs.net/datasets/karlsruhe_sequences/

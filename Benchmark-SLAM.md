@@ -130,6 +130,8 @@ calib_params    = 911.3657 909.3910 519.3951 409.0285  -781.1315 // fx fy cx cy 
 distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 ```
 
+Use `GT_path_vehicle_interp.txt` as ground truth.
+
 # The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset
 

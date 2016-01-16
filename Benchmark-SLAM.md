@@ -104,7 +104,7 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 Link: http://www.mrpt.org/malaga_dataset_2009
 
 #### Camera calibration
-From `malaga2009_parking_6L`:
+From `malaga_datasets_grabber.ini`:
 ```ini
 // Pose of the left camera on the robot:
 pose_x			= 2.2157; position on the robot (meters)
@@ -124,14 +124,10 @@ distort_params  = -0.353754 0.162014 1.643379e-03 3.655471e-04  // k1 k2 p1 p2
 // Calibration parameters (right camera)
 dc1394_frame_width	= 1024
 dc1394_frame_height	= 768
-calib_params    = 911.3657 909.3910 519.3951 409.0285  -791.5571          // fx fy cx cy (Tx from baseline computed above and left fx = 923.5295 * -0.8571)
+calib_params    = 911.3657 909.3910 519.3951 409.0285           // fx fy cx cy
 distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 ```
-
-#### Parameters
-```ini
-
-```
+**Note**: The left and right rectified images are not aligned on y-axis, they cannot be used as stereo in RTAB-Map.
 
 # The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset

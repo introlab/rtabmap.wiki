@@ -103,6 +103,8 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 # Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 
+**Important**: The left and right rectified images are not aligned on y-axis, they cannot be used as is in RTAB-Map.
+
 #### Camera calibration
 From `malaga_datasets_grabber.ini`:
 ```ini
@@ -127,7 +129,6 @@ dc1394_frame_height	= 768
 calib_params    = 911.3657 909.3910 519.3951 409.0285           // fx fy cx cy
 distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 ```
-**Note**: The left and right rectified images are not aligned on y-axis, they cannot be used as stereo in RTAB-Map.
 
 # The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset

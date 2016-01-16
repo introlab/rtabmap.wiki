@@ -103,7 +103,7 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 # Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 
-**Important**: The left and right rectified images don't have their optical center aligned on y-axis, which is required by RTAB-Map. The cameras should be also facing exactly the same direction, and on the same baseline (pose in y and z should be identical with no rotation between the cameras).
+**Important**: The left and right rectified images don't have their optical center aligned on y-axis, which is required by RTAB-Map. The cameras also don't face exactly the same direction and they are not fixed on the same baseline (pose in y and z should be identical with no rotation between the cameras). To be used in RTAB-Map, the images should be rectified again with the previous requirements.
 
 #### Camera calibration
 From `malaga_datasets_grabber.ini`:

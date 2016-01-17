@@ -102,7 +102,7 @@ Vis\CorType=1
 ```
 Note that `Reg\Strategy` can be set to 1 or 2 if the Velodyne path is set.
 
-# The New College Vision and Laser Data Set
+## The New College Vision and Laser Data Set
 Link: http://www.robots.ox.ac.uk/NewCollegeData/index.php
 
 ```bash

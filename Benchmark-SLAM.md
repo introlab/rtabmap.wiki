@@ -2,10 +2,18 @@ under construction...
 
 * [RGB-D Datasets]
  * [RGBD-SLAM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgbd-slam-dataset)
- * [City Centre](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#city-centre)
- * [Lip6 Indoor](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#lip6-indoor)
-
-# RGB-D datasets
+ * [RGB-D Dataset 7-Scenes](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgb-d-dataset-7-scenes)
+ * [Tracking a Depth Camera: Parameter Exploration for Fast ICP](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#tracking-a-depth-camera-parameter-exploration-for-fast-icp)
+* [Stereo Datasets]
+ * [KITTI Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#kitti-dataset)
+ * [The Málaga Stereo and Laser Urban Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-malaga-stereo-and-laser-urban-data-set)
+ * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)
+ * [Karlsruhe Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#karlsruhe-dataset)
+ * [Canadian Planetary Emulation Terrain 3D Mapping Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#canadian-planetary-emulation-terrain-3d-mapping-dataset)
+ * [Devon Island Rover Navigation Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#devon-island-rover-navigation-dataset)
+ * [Gravel Pit Lidar-Intensity Imagery Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#gravel-pit-lidar-intensity-imagery-dataset)
+ * [ICL-NUIM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#ICL-NUIM Dataset)
+ * [Malaga dataset 2009 with 6D ground truth](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#malaga-dataset-2009-with-6d-ground-truth)
 
 ## RGBD-SLAM Dataset 
 Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
@@ -33,13 +41,11 @@ Images\filenames_as_stamps=true
 Images\gt_path=~/Downloads/rgbd_dataset_freiburg3_long_office_household/groundtruth.txt
 Images\gt_format=1
 ```
-
 ## RGB-D Dataset 7-Scenes
 Link: http://research.microsoft.com/en-us/projects/7-scenes/
+
 ## Tracking a Depth Camera: Parameter Exploration for Fast ICP
 Link: http://projects.asl.ethz.ch/datasets/doku.php?id=kinect:iros2011kinect
-
-
 
 # Stereo Datasets
 ## KITTI Dataset
@@ -117,6 +123,37 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 
 
 
+
+## The Málaga Stereo and Laser Urban Data Set
+Link: http://www.mrpt.org/MalagaUrbanDataset
+
+```bash 
+Split images in two directories:
+$ cd malaga-urban-dataset-extract-01_rectified_800x600_Images/
+$ mkdir left right
+$ mv *_left.jpg left/.
+$ mv *_right.jpg right/.
+```
+
+## UQ St Lucia Stereo Vehicular Dataset
+http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html
+
+## Karlsruhe Dataset
+Link: http://www.cvlibs.net/datasets/karlsruhe_sequences/
+
+# Canadian Planetary Emulation Terrain 3D Mapping Dataset
+Link: http://asrl.utias.utoronto.ca/datasets/3dmap/
+
+# Devon Island Rover Navigation Dataset
+Link: http://asrl.utias.utoronto.ca/datasets/devon-island-rover-navigation/
+
+## Gravel Pit Lidar-Intensity Imagery Dataset
+Link: http://asrl.utias.utoronto.ca/datasets/abl-sudbury/
+
+## ICL-NUIM Dataset
+Link: http://www.doc.ic.ac.uk/%7Eahanda/VaFRIC/iclnuim.html
+
+
 ## Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 
@@ -148,32 +185,3 @@ distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 ```
 
 Use `GT_path_vehicle_interp.txt` as ground truth.
-
-## The Málaga Stereo and Laser Urban Data Set
-Link: http://www.mrpt.org/MalagaUrbanDataset
-
-```bash 
-Split images in two directories:
-$ cd malaga-urban-dataset-extract-01_rectified_800x600_Images/
-$ mkdir left right
-$ mv *_left.jpg left/.
-$ mv *_right.jpg right/.
-```
-
-## UQ St Lucia Stereo Vehicular Dataset
-http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html
-
-## Karlsruhe Dataset
-Link: http://www.cvlibs.net/datasets/karlsruhe_sequences/
-
-# Canadian Planetary Emulation Terrain 3D Mapping Dataset
-Link: http://asrl.utias.utoronto.ca/datasets/3dmap/
-
-# Devon Island Rover Navigation Dataset
-Link: http://asrl.utias.utoronto.ca/datasets/devon-island-rover-navigation/
-
-## Gravel Pit Lidar-Intensity Imagery Dataset
-Link: http://asrl.utias.utoronto.ca/datasets/abl-sudbury/
-
-## ICL-NUIM Dataset
-Link: http://www.doc.ic.ac.uk/%7Eahanda/VaFRIC/iclnuim.html

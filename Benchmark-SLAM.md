@@ -103,7 +103,7 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 # Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 
-**Important**: The left and right rectified images don't have their optical center aligned on y-axis, which is required by RTAB-Map. The cameras also don't face exactly the same direction and they are not fixed on the same baseline (pose in y and z should be identical with no rotation between the cameras). To be used in RTAB-Map, the images should be rectified again with the previous requirements.
+**Important**: The left and right rectified images don't have their optical center aligned on y-axis, which is required by RTAB-Map. The cameras also don't face exactly the same direction and they are not fixed on the same baseline (pose in y and z should be identical with no rotation between the cameras). To be used in RTAB-Map, the images should be rectified again with the previous requirements. Another problem is that images are not synchronized (left and right images are not taken exactly at the same time).
 
 #### Camera calibration
 From `malaga_datasets_grabber.ini`:
@@ -134,6 +134,14 @@ Use `GT_path_vehicle_interp.txt` as ground truth.
 
 # The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset
+
+```bash 
+Split images in two directories:
+$ cd malaga-urban-dataset-extract-01_rectified_800x600_Images/
+$ mkdir left right
+$ mv *_left.jpg left/.
+$ mv *_right.jpg right/.
+```
 
 # UQ St Lucia Stereo Vehicular Dataset
 http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html

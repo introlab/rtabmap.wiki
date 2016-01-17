@@ -143,10 +143,10 @@ http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html
 ## Karlsruhe Dataset
 Link: http://www.cvlibs.net/datasets/karlsruhe_sequences/
 
-# Canadian Planetary Emulation Terrain 3D Mapping Dataset
+## Canadian Planetary Emulation Terrain 3D Mapping Dataset
 Link: http://asrl.utias.utoronto.ca/datasets/3dmap/
 
-# Devon Island Rover Navigation Dataset
+## Devon Island Rover Navigation Dataset
 Link: http://asrl.utias.utoronto.ca/datasets/devon-island-rover-navigation/
 
 ## Gravel Pit Lidar-Intensity Imagery Dataset

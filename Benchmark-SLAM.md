@@ -110,7 +110,7 @@ $ rectify.exe Images/ Bumblebee-8090375-BiLUT-512x384.lut
 $ uALogParser.exe NewCollege_3_11_2008__FinalLog.alog GPS --fields time,X,Y -o GPS
 ```
 
-Camera parameters:
+Camera parameters
 ```
 20 Hz
 Image width	512 pixels
@@ -124,8 +124,6 @@ Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 
 ```
 
 
-
-
 ## The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset
 
@@ -135,6 +133,23 @@ $ cd malaga-urban-dataset-extract-01_rectified_800x600_Images/
 $ mkdir left right
 $ mv *_left.jpg left/.
 $ mv *_right.jpg right/.
+```
+
+#### Camera calibration
+```ini
+cx=404.00760
+cy=309.05989
+fx=621.18428
+fy=621.18428
+baseline=0.119471
+
+Pose = 
+```
+
+
+#### Parameters
+```ini
+
 ```
 
 ## UQ St Lucia Stereo Vehicular Dataset

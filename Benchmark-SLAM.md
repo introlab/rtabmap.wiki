@@ -1,6 +1,13 @@
 under construction...
 
-# RGBD-SLAM Dataset 
+* [RGB-D Datasets]
+ * [RGBD-SLAM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgbd-slam-dataset)
+ * [City Centre](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#city-centre)
+ * [Lip6 Indoor](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#lip6-indoor)
+
+# RGB-D datasets
+
+## RGBD-SLAM Dataset 
 Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
 
 #### Camera calibration
@@ -27,7 +34,15 @@ Images\gt_path=~/Downloads/rgbd_dataset_freiburg3_long_office_household/groundtr
 Images\gt_format=1
 ```
 
-# KITTI Dataset
+## RGB-D Dataset 7-Scenes
+Link: http://research.microsoft.com/en-us/projects/7-scenes/
+## Tracking a Depth Camera: Parameter Exploration for Fast ICP
+Link: http://projects.asl.ethz.ch/datasets/doku.php?id=kinect:iros2011kinect
+
+
+
+# Stereo Datasets
+## KITTI Dataset
 Link: http://www.cvlibs.net/datasets/kitti/
 
 #### Camera calibration
@@ -100,7 +115,9 @@ Camera internal time delay 0.05 s
 Camera transform with optical rotation (xyz roll,pitch,yaw) [-0.062 0.205 0.837 -1.7977 0 -1.5708]
 ```
 
-# Malaga dataset 2009 with 6D ground truth
+
+
+## Malaga dataset 2009 with 6D ground truth
 Link: http://www.mrpt.org/malaga_dataset_2009
 
 **Important**: The left and right rectified images don't have their optical center aligned on y-axis, which is required by RTAB-Map. The cameras also don't face exactly the same direction and they are not fixed on the same baseline (pose in y and z should be identical with no rotation between the cameras). To be used in RTAB-Map, the images should be rectified again with the previous requirements. Another problem is that images are not synchronized (left and right images are not taken exactly at the same time).
@@ -132,7 +149,7 @@ distort_params  = -0.339539 0.140431 2.969822e-04 -1.405876e-04  // k1 k2 p1 p2
 
 Use `GT_path_vehicle_interp.txt` as ground truth.
 
-# The Málaga Stereo and Laser Urban Data Set
+## The Málaga Stereo and Laser Urban Data Set
 Link: http://www.mrpt.org/MalagaUrbanDataset
 
 ```bash 
@@ -143,10 +160,10 @@ $ mv *_left.jpg left/.
 $ mv *_right.jpg right/.
 ```
 
-# UQ St Lucia Stereo Vehicular Dataset
+## UQ St Lucia Stereo Vehicular Dataset
 http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html
 
-# Karlsruhe Dataset
+## Karlsruhe Dataset
 Link: http://www.cvlibs.net/datasets/karlsruhe_sequences/
 
 # Canadian Planetary Emulation Terrain 3D Mapping Dataset
@@ -155,14 +172,8 @@ Link: http://asrl.utias.utoronto.ca/datasets/3dmap/
 # Devon Island Rover Navigation Dataset
 Link: http://asrl.utias.utoronto.ca/datasets/devon-island-rover-navigation/
 
-# Gravel Pit Lidar-Intensity Imagery Dataset
+## Gravel Pit Lidar-Intensity Imagery Dataset
 Link: http://asrl.utias.utoronto.ca/datasets/abl-sudbury/
 
-# ICL-NUIM Dataset
+## ICL-NUIM Dataset
 Link: http://www.doc.ic.ac.uk/%7Eahanda/VaFRIC/iclnuim.html
-
-# Tracking a Depth Camera: Parameter Exploration for Fast ICP
-Link: http://projects.asl.ethz.ch/datasets/doku.php?id=kinect:iros2011kinect
-
-# RGB-D Dataset 7-Scenes
-Link: http://research.microsoft.com/en-us/projects/7-scenes/

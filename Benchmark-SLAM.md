@@ -1,10 +1,10 @@
 under construction...
 
-* [RGB-D Datasets]
+* [RGB-D Datasets](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgb-d-datasets)
  * [RGBD-SLAM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgbd-slam-dataset)
  * [RGB-D Dataset 7-Scenes](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgb-d-dataset-7-scenes)
  * [Tracking a Depth Camera: Parameter Exploration for Fast ICP](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#tracking-a-depth-camera-parameter-exploration-for-fast-icp)
-* [Stereo Datasets]
+* [Stereo Datasets](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#stereo-datasets)
  * [KITTI Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#kitti-dataset)
  * [The Málaga Stereo and Laser Urban Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-malaga-stereo-and-laser-urban-data-set)
  * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)

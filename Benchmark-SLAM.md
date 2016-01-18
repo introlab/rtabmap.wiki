@@ -171,7 +171,7 @@ Extract timestamps from `101215_153851_MultiCamera0.log` file. For example, if w
 
 Use `101215_153851_Ins0.log` as ground truth file.
 
-## Indoor Level 7 S-Block Dataset
+## UQ Indoor Level 7 S-Block Dataset
 https://wiki.qut.edu.au/display/cyphy/Indoor+Level+7+S-Block+Dataset
 
 ## Karlsruhe Dataset

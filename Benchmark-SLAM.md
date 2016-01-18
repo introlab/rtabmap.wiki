@@ -8,6 +8,7 @@ under construction...
  * [KITTI Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#kitti-dataset)
  * [The Málaga Stereo and Laser Urban Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-m%C3%A1laga-stereo-and-laser-urban-data-set)
  * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)
+ * [UQ Indoor Level 7 S-Block Datase](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-indoor-level-7-s-block-dataset)
  * [Karlsruhe Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#karlsruhe-dataset)
  * [Canadian Planetary Emulation Terrain 3D Mapping Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#canadian-planetary-emulation-terrain-3d-mapping-dataset)
  * [Devon Island Rover Navigation Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#devon-island-rover-navigation-dataset)

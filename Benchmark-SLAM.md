@@ -166,6 +166,13 @@ Images\gt_format=6
 ## UQ St Lucia Stereo Vehicular Dataset
 http://asrl.utias.utoronto.ca/~mdw/uqstluciadataset.html
 
+Extract timestamps from `101215_153851_MultiCamera0.log` file. For example, if we process images `cam0_image01500.png` to `cam0_image01600.png`, copy time stamps (###.####) from 1500 to 1600 (same number of lines) to a file `stlucia_stamps.txt`. 
+
+Use `101215_153851_Ins0.log` as ground truth file.
+
+## Indoor Level 7 S-Block Dataset
+https://wiki.qut.edu.au/display/cyphy/Indoor+Level+7+S-Block+Dataset
+
 ## Karlsruhe Dataset
 Link: http://www.cvlibs.net/datasets/karlsruhe_sequences/
 

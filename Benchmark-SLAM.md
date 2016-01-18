@@ -172,7 +172,7 @@ Extract timestamps from `101215_153851_MultiCamera0.log` file. For example, if w
 Use `101215_153851_Ins0.log` as ground truth file.
 
 ```
-Camera
+Camera (1024x768)
 Focal Length X,Y (pixels)
 Principle Point (x,y) (pixels)
 Distortions (K1,K2,P1,P2,K3)
@@ -185,13 +185,16 @@ Right
 506.63554, 390.70481
 -0.32512, 0.17124, 0.00003, 0.00003, 0.00000
 
-Extrinsics:
+Extrinsics (X left, Y up, Z forward):
 Translation, t (x, y, z, in mm) : -750.66669, -3.85768, 3.09594
 Euler rotations (format RxRyRz) (radians) : -0.00515, -0.00531, -0.00134
 Rotation matrix
 0.999985020769994, 0.001356661749366, -0.005302612991045
 -0.001329315763428, 0.999985817981778, 0.005157204176297
 0.005309534370930, -0.005150078078314, 0.999972642396056
+
+Transform: X right, Y down, Z forward, roll, pitch, yaw
+750.66669, 3.85768, 3.09594 0.00515 0.00531 -0.00134
 
 ```
 

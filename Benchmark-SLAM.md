@@ -151,7 +151,16 @@ Pose with optical rotation:
 
 #### Parameters
 ```ini
-
+[Camera]
+calibrationName=malaga_urban
+type=1
+localTransform=0 0.1426 0.9898 0.785 -1 0 0 0 0 -0.9898 0.1426 0.273
+stereo\driver=2
+StereoImages\path_left=~/Downloads/malaga-urban-dataset-extract-01/malaga-urban-dataset-extract-01_rectified_800x600_Images/left
+StereoImages\path_right=~/Downloads/malaga-urban-dataset-extract-01/malaga-urban-dataset-extract-01_rectified_800x600_Images/right
+Images\filenames_as_stamps=true
+Images\gt_path=~/Downloads/malaga-urban-dataset-extract-01/malaga-urban-dataset-extract-01_all-sensors_GPS.txt
+Images\gt_format=6
 ```
 
 ## UQ St Lucia Stereo Vehicular Dataset

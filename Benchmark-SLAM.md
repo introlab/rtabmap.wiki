@@ -6,6 +6,7 @@ under construction...
  * [Tracking a Depth Camera: Parameter Exploration for Fast ICP](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#tracking-a-depth-camera-parameter-exploration-for-fast-icp)
 * [Stereo Datasets](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#stereo-datasets)
  * [KITTI Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#kitti-dataset)
+ * [The New College Vision and Laser Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-new-college-vision-and-laser-data-set)
  * [The Málaga Stereo and Laser Urban Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-m%C3%A1laga-stereo-and-laser-urban-data-set)
  * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)
  * [UQ Indoor Level 7 S-Block Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-indoor-level-7-s-block-dataset)

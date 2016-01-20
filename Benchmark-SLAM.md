@@ -220,11 +220,22 @@ projection_matrix:
 
 Ground truth: use Karlsruhe format. The ground truth file (`insdata.txt`) must have the same number of lines than the images.
 
-## Canadian Planetary Emulation Terrain 3D Mapping Dataset
-Link: http://asrl.utias.utoronto.ca/datasets/3dmap/
-
 ## Devon Island Rover Navigation Dataset
 Link: http://asrl.utias.utoronto.ca/datasets/devon-island-rover-navigation/
+
+```
+Camera calibration, Rectified, 1280x960
+Baseline:	0.239977002
+Focal Length:	968.999694824
+ImageCenter (row, col):	463.537109375 635.139038086
+Resolution (rows, cols):	960 1280
+
+Camera calibration, Rectified, 512x384
+Baseline:	0.239977002
+Focal Length:	387.599884033
+ImageCenter (row, col):	185.114852905 253.755615234
+Resolution (rows, cols):	384 512
+```
 
 ## Gravel Pit Lidar-Intensity Imagery Dataset
 Link: http://asrl.utias.utoronto.ca/datasets/abl-sudbury/

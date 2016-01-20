@@ -11,7 +11,6 @@ under construction...
  * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)
  * [UQ Indoor Level 7 S-Block Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-indoor-level-7-s-block-dataset)
  * [Karlsruhe Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#karlsruhe-dataset)
- * [Canadian Planetary Emulation Terrain 3D Mapping Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#canadian-planetary-emulation-terrain-3d-mapping-dataset)
  * [Devon Island Rover Navigation Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#devon-island-rover-navigation-dataset)
  * [Gravel Pit Lidar-Intensity Imagery Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#gravel-pit-lidar-intensity-imagery-dataset)
  * [ICL-NUIM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#ICL-NUIM Dataset)

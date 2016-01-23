@@ -96,7 +96,7 @@ If ROS is installed, dependencies should already be satisfied.
   $ cd rtabmap/build
   $ cmake ..
   $ make -j4
-  $ make install
+  $ sudo make install
 ```
  3. Execute the application (named "rtabmap").
  4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.

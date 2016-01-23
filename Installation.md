@@ -56,7 +56,7 @@ If ROS is installed, dependencies should already be satisfied.
  1. System dependencies
   
   ```
-  $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libopencv-dev 
+  $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libopencv-dev
 ```
   * To install `libpcl-1.7-all`, you may need to add ROS repositories by doing steps 1.2, 1.3 and 1.4 of this [page](http://wiki.ros.org/hydro/Installation/Ubuntu) (on step 1.3, use _trusty_ instead of _raring_ if you are on Ubuntu 14.04):
    * Ubuntu 14.04 LTS Trusty
@@ -64,6 +64,13 @@ If ROS is installed, dependencies should already be satisfied.
     ```
   $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
   $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+  $ sudo apt-get update
+```
+
+  Alternatively ( without ROS Repository ).
+  If pcl-1.7-all errors with not found simply add the PCL repository for access to the binaries:
+   ```
+  $ sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
   $ sudo apt-get update
 ```
    * Ubuntu 12.04 LTS Precise

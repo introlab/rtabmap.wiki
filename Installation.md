@@ -109,7 +109,7 @@ If you want the latest changes after the git clone is done, you can update the c
   $ cd build
   $ cmake ..
   $ make -j4
-  $ make install
+  $ sudo make install
 ```
 
 <a name="macosx"/>

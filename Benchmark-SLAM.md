@@ -25,7 +25,7 @@ Link: http://vision.in.tum.de/data/datasets/rgbd-dataset
 ```
 Image width		640 pixels
 Image height	480 pixels
-Focal length	525 pixels
+Focal length	525
 Image center x	319.5 pixels
 Image center y	239.5 pixels
 Depth scale		5
@@ -52,7 +52,7 @@ Link: http://research.microsoft.com/en-us/projects/7-scenes/
 ```
 Image width		640 pixels
 Image height	480 pixels
-Focal length	585 pixels
+Focal length	585
 Image center x	319.5 pixels
 Image center y	239.5 pixels
 Depth scale		1

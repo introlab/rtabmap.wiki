@@ -44,8 +44,33 @@ Images\filenames_as_stamps=true
 Images\gt_path=~/Downloads/rgbd_dataset_freiburg3_long_office_household/groundtruth.txt
 Images\gt_format=1
 ```
+
 ## RGB-D Dataset 7-Scenes
 Link: http://research.microsoft.com/en-us/projects/7-scenes/
+
+#### Camera calibration
+```
+Image width		640 pixels
+Image height	480 pixels
+Focal length	585 pixels
+Image center x	319.5 pixels
+Image center y	239.5 pixels
+Depth scale		1
+```
+
+#### Parameters
+```ini
+[Camera]
+calibrationName=7scenes
+type=0
+rgbd\driver=6
+RGBDImages\path_rgb=~/Downloads/fire/seq-01/rgb
+RGBDImages\path_depth=~/Downloads/fire/seq-01/depth
+RGBDImages\scale=5
+Images\filenames_as_stamps=false
+Images\gt_path=~/Downloads/fire/seq-01/poses
+Images\gt_format=9
+```
 
 ## Tracking a Depth Camera: Parameter Exploration for Fast ICP
 Link: http://projects.asl.ethz.ch/datasets/doku.php?id=kinect:iros2011kinect

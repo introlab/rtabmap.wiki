@@ -69,7 +69,7 @@ Icp\VoxelSize=0
 ## RGB-D Dataset 7-Scenes
 Link: http://research.microsoft.com/en-us/projects/7-scenes/
 
-**Note**: The depth images are not registered with the RGB images. Use ICP-only registration approach.
+**Note**: The depth images are not registered with the RGB images. Use ICP registration approach.
 
 #### Camera calibration
 ```

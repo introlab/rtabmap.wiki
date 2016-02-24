@@ -149,6 +149,7 @@ Vis\PnPReprojError=1
 Vis\CorFlowWinSize=15
 Vis\CorType=1
 ```
+Note that PnP refine with OpenCV 3 is not super stable, set `Vis/PnPRefineIterations` to 0.
 Note that `Reg\Strategy` can be set to 1 or 2 if the Velodyne path is set.
 
 ## The New College Vision and Laser Data Set

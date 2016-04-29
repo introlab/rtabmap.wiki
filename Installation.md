@@ -5,7 +5,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
  * [ROS Version](#ros)  
  * [Standalone](#standalone)  
   * [Ubuntu](#ubuntu)
-  * [RaspberryPi](#raspberrypi)
+  * [Raspberry Pi](#raspberrypi)
   * [Mac OS X](#macosx)
   * [Windows](#windows)
   * [Sensor Issues](#issues)

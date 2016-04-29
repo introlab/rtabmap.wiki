@@ -117,7 +117,7 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="raspberrypi"/>
 ### Raspberry Pi <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" height="20"/>
 
-The installation steps are similar to Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu):
+The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu):
 
 
  1. System dependencies

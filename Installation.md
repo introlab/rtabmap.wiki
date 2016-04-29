@@ -117,9 +117,36 @@ If you want the latest changes after the git clone is done, you can update the c
 <a name="raspberrypi"/>
 ### Raspberry Pi <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" height="20"/>
 
-* Follow the same instructions as for [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu) above.
-* Issues:
-  * Note that RPi default swap size (100 MB) may be too small for compilation. You can [increase the size](https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=46472) by setting `CONF_SWAPFILE=1000` of this file "/etc/dphys-swapfile". 
+The installation steps are similar to Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu):
+
+
+ 1. System dependencies
+  
+  ```
+  $ sudo apt-get install libpcl-dev libopencv-dev cmake libfreenect-dev libopenni2-dev libsqlite3-dev libqt4-dev
+```
+ 
+  * If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module**:
+   ```
+  $ cd opencv
+  $ mkdir build
+  $ cd build
+  $ cmake -DCMAKE_BUILD_TYPE=Release ..
+  $ make 
+  $ sudo make install
+```
+ 2. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
+
+  ```
+  $ git clone https://github.com/introlab/rtabmap.git rtabmap
+  $ cd rtabmap/build
+  $ cmake ..
+  $ make 
+  $ sudo make install
+```
+   * Note that RPi default swap size (100 MB) may be too small for compilation. You can [increase the size](https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=46472) by setting `CONF_SWAPFILE=1000` of this file `/etc/dphys-swapfile`. 
+
+ 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="macosx"/>
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 

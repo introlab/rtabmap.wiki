@@ -29,28 +29,9 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for ins
 ### Ubuntu <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
 
 #### If ROS is already installed
-If ROS is installed, dependencies should already be satisfied.
-
- 1. System dependencies
-  * Indigo:
-   ```
-   $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libfreenect-dev libopencv-dev 
-```
-  * Hydro:
-   ```
-   $ sudo apt-get install libsqlite3-dev libpcl-1.7-all ros-hydro-libfreenect ros-hydro-opencv2
-```
- 2. Download RTAB-Map source:  [Git](https://github.com/introlab/rtabmap)
-  
-  ```
-  $ git clone https://github.com/introlab/rtabmap.git rtabmap
-  $ cd rtabmap/build
-  $ cmake ..
-  $ make -j4
-  $ make install
-```
- 3. Execute the application (named "rtabmap").
- 4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+If ROS is installed, dependencies should already be satisfied. You can follow instructions on [rtabmap_ros](https://github.com/introlab/rtabmap_ros#installation).
+ 1. For the standalone, execute the application (`$ rtabmap`).
+ 2. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 #### If ROS is not installed
 

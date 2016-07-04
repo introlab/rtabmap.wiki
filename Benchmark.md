@@ -27,7 +27,7 @@ To to so, we use the tool called "rtabmap-console". The datasets used can be dow
 
 Let's take for example the Lip6Indoor dataset. For other datasets, look at [this section](https://github.com/introlab/rtabmap/wiki/Benchmark#commands-for-all-datasets) below. Download the [indoor dataset](http://cogrob.ensta-paristech.fr/assets/Lip6IndoorDataSet.tar.gz) on the [ENSTA](http://cogrob.ensta-paristech.fr/loopclosure.html) page. Since RTAB-Map's default parameters changed over time for RGB-D mapping/scanning, we must specify some loop closure parameters manually. A exhaustive list of all parameters can be found in "[Parameters.h](https://github.com/introlab/rtabmap/blob/master/corelib/include/rtabmap/core/Parameters.h)".
 
-Here a mapping between parameters in the paper and those in the code:
+Here is a mapping between parameters in the paper and those in the code:
 
 | Paper | C++ Code |
 | ----- | -------- |
@@ -51,7 +51,7 @@ The other parameters set:
  * `Rtabmap/PublishStats=false`: it is only useful in GUI mode.
  * `Mem/RehearsalIdUpdatedToNewOne=true`: When merging images, keep the latest ID. The ground truths are based on the latest ID for locations merged together during _Weight Update_. 
  * `Mem/BadSignaturesIgnored=true`: In the paper, we ignore bad signatures.
- * `Rtabmap/LoopRatio=0.0`: The loop ratio is used to reject dropping hypotheses, which means that we are moving to another area. In the paper it was not used, loop closures were accepted in the area of the ground truth even if the images are very different.
+ * `Rtabmap/LoopRatio=0.0`: The loop ratio is used to reject decreasing hypotheses, which means that we are moving to another area. In the paper it was not used, loop closures were accepted in the area of the ground truth even if the images are very different.
  * `Bayes/FullPredictionUpdate=true`: In the papers, the Bayes prediction was regenerated at each frame.
  * `Kp/TfIdfLikelihoodUsed=false`: In the papers, tf-idf weighting wasn't used.
  * `Mem/TransferSortingByWeightId=true`: (**Version>=0.8.6**) In the papers, locations selected for Transfer were sorted by weight/ID, not by weight/Age/ID.

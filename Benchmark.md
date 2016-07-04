@@ -51,7 +51,7 @@ The other parameters set:
  * `Rtabmap/PublishStats=false`: it is only useful in GUI mode.
  * `Mem/RehearsalIdUpdatedToNewOne=true`: When merging images, keep the latest ID. The ground truths are based on the latest ID for locations merged together during _Weight Update_. 
  * `Mem/BadSignaturesIgnored=true`: In the paper, we ignore bad signatures.
- * `Rtabmap/LoopRatio=0.0`: The loop ratio is used to rejected dropping hypotheses, which means that we are moving to another area. In the paper it was not used, loop closures were accepted in the area of the ground truth even if the images are very different.
+ * `Rtabmap/LoopRatio=0.0`: The loop ratio is used to reject dropping hypotheses, which means that we are moving to another area. In the paper it was not used, loop closures were accepted in the area of the ground truth even if the images are very different.
  * `Bayes/FullPredictionUpdate=true`: In the papers, the Bayes prediction was regenerated at each frame.
  * `Kp/TfIdfLikelihoodUsed=false`: In the papers, tf-idf weighting wasn't used.
  * `Mem/TransferSortingByWeightId=true`: (**Version>=0.8.6**) In the papers, locations selected for Transfer were sorted by weight/ID, not by weight/Age/ID.

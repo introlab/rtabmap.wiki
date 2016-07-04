@@ -21,7 +21,7 @@
 
 This page explains how to reproduce results (like Precision/Recall curve) shown in the paper "[Appearance-Based Loop Closure Detection for Online Large-Scale and Long-Term Operation](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/b/bc/TRO2013.pdf)". 
 
-To to that, we use the tool called "rtabmap-console" created when building RTAB-Map from source. The datasets used can be downloaded following the links on [RTAB-Map's page on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php?title=RTAB-Map&setlang=en) as well as the ground truths used. For datasets with right/left images like NewCollege and CityCentre, the tool "rtabmap-imagesJoiner" can be used to merge left and right images into single image. **RTAB-Map should be installed with NON-FREE support (SURF and SIFT)!**
+To to so, we use the tool called "rtabmap-console" created when building RTAB-Map from source. The datasets used can be downloaded following the links on [RTAB-Map's page on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php?title=RTAB-Map&setlang=en) as well as the ground truths used. For datasets with right/left images like NewCollege and CityCentre, the tool "rtabmap-imagesJoiner" can be used to merge left and right images into single image. **RTAB-Map should be installed with NON-FREE support (SURF and SIFT)!**
 
 ## Processing a dataset with rtabmap-console
 

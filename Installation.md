@@ -334,7 +334,7 @@ USB interface=2 (line 28)
 Input format=1 (line 50)
 Input format=5 (line 117)
 ```
-
+On Windows, you can also just uncomment `Input format=1`.
 
 <a name="uninstall"/>
 ## Uninstall

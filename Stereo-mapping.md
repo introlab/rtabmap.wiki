@@ -70,7 +70,7 @@ $ roslaunch stereo_20Hz.launch
 #### Calibration (only need to do this once by camera setup) ####
  * Open "Preferences" menu and click "Source" tab. Select "Stereo" source type, set a name for the calibration name field (e.g. the camera name like "bumblebee"), select under Stereo group box the "Video Side-by-Side" driver, select `stereo20Hz_chessboard33mm.avi` video file and left unchecked "Rectify image" checkbox:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video1.jpeg)
- * Make sure the input rate is set to 20 Hz or lower. Click "Calibrate", you should see the Calibration dialog opening and already processing the calibration video:
+ * Make sure the input rate is set to 20 Hz like the video. Click "Calibrate", you should see the Calibration dialog opening and already processing the calibration video:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video2.jpeg)
  * If you use your own calibration video, move the chessboard as in this demonstration video (x axis, y axis, size and skew).
  * Wait until the button "Calibrate" is enabled (don't forget to set the chessboard size, here is 0.033 m), then click on it to start the calibration (**it may take a couple of minutes!**):
@@ -84,5 +84,5 @@ $ roslaunch stereo_20Hz.launch
  * Back to Preferences dialog under Source tab, select `stereo20Hz_test.avi` video file and check the "Rectify image" checkbox:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video6.jpeg)
  * Close the Preferences dialog.
- * Press start! When the mapping is finished, you should have something like this:
+ * Click on "New database", then press "Start"! When the mapping is finished, you should have something like this:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video7.jpeg)

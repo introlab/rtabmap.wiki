@@ -1,6 +1,6 @@
 **RTAB-Map >=0.11.10 required**
 
-This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](http://www.alexteichman.com/octo/clams/) approach integrated in RTAB-Map for convenience. **We assume that the RGB-D sensor has relatively accurate depth under 4 meters to get good visual odometry. If not, this approach will not work!**
+This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](http://www.alexteichman.com/octo/clams/) approach (integrated in RTAB-Map for convenience). **We assume that the RGB-D sensor has relatively accurate depth under 4 meters to get good visual odometry. If not, this approach will not work!**
 
 1. Start a new map in RTAB-Map. Create the map following the tips in the [Recording](http://www.alexteichman.com/octo/clams/) section of CLAMS. Here is an example using this sample database: [clams_example.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/clams_example.db). In this database, the camera is always seeing objects under 3-4 meters to get good odometry while looking the far wall. Rotating the camera is important to get training samples (at multiple depths up to 10 meters) for all pixels in the image.
 

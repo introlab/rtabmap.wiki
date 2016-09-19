@@ -8,7 +8,7 @@ This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](ht
  alt="video" title="video"/></a>
 
 2. Make sure the trajectory/map is looking okay before continuing to next step. If not, return to step 1. Do "Edit->View high-res point clouds...", then set parameters as in the first screenshot below (same parameters that will be used for depth calibration). You may also want to do "Tools->Post-processing..." to get a more accurate map.
- [[doc/Tutorials/CLAMS/a1.jpeg]]
+ [[doc/Tutorials/CLAMS/a1.jpg]]
  [[doc/Tutorials/CLAMS/a2.jpeg]]
  [[doc/Tutorials/CLAMS/a3.jpeg]]
  [[doc/Tutorials/CLAMS/a4.jpeg]]

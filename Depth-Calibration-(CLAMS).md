@@ -4,7 +4,7 @@ This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](ht
 
 1. Start a new map in RTAB-Map. Create the map following the tips in the [Recording](http://www.alexteichman.com/octo/clams/) section of CLAMS. Here is an example using this sample database: [clams_example.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/clams_example.db).
 
-<a href="https://youtu.be/cjDFDPpLnRc" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/clams.jpg"
+<a href="https://youtu.be/cjDFDPpLnRc" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/clams.jpeg"
  alt="video" title="video"/></a>
 
 2. Make sure the trajectory/map is looking okay before continuing to next step. If not, return to step 1. Do "Edit->View high-res point clouds...", then set parameters as in the first screenshot below (same parameters that will be used for depth calibration). You may also want to do "Tools->Post-processing..." to get a more accurate map.

@@ -17,7 +17,13 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 
 ### Robust Graph Optimization
 * This example shows how to activate robust graph optimization.
+
 <a href="https://github.com/introlab/rtabmap/wiki/Robust-Graph-Optimization"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/example.png" alt="Robust graph optimization" width="400">
+
+### Depth Calibration
+* This example shows how calibrate the depth images to reduce distorsion at longer range.
+
+<a href="https://github.com/introlab/rtabmap/wiki/Depth-Calibration-(CLAMS)"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/distortion_model.png" alt="Distorsion model" height="600">
 
 ### Change RTAB-Map's parameters
  * This example shows how to change most used RTAB-Map's parameters.

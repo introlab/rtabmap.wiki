@@ -1,0 +1,28 @@
+**RTAB-Map >=0.11.10 required**
+
+This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](http://www.alexteichman.com/octo/clams/) approach integrated in RTAB-Map for convenience.
+
+1. Start a new map in RTAB-Map. Create the map following the tips in the [Recording](http://www.alexteichman.com/octo/clams/) section of CLAMS. Here is an example using this sample database: [clams_example.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/clams_example.db).
+
+<a href="https://youtu.be/cjDFDPpLnRc" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/clams.jpg"
+ alt="video" title="video"/></a>
+
+2. Make sure the trajectory/map is looking okay before continuing to next step. If not, return to step 1. Do "Edit->View high-res point clouds...", then set parameters as in the first screenshot below (same parameters that will be used for depth calibration). You may also want to do "Tools->Post-processing..." to get a more accurate map.
+ [[doc/Tutorials/CLAMS/a1.jpeg]]
+ [[doc/Tutorials/CLAMS/a2.jpeg]]
+ [[doc/Tutorials/CLAMS/a3.jpeg]]
+ [[doc/Tutorials/CLAMS/a4.jpeg]]
+
+3. Open depth calibration dialog: "File->Depth calibration...", and click "Calibrate".
+ [[doc/Tutorials/CLAMS/d.jpeg]]
+
+4. At the end of the process, you will be asking to save the distortion model and an overview of the calibration will be shown as below. Five samples of the distorsion model taken at 2,4,6,8 and 10 meters. On left, the white pixels show that enough training samples were taken while black pixels show missing training examples. So in this example, we are missing some long-range information at the bottom left.
+ [[doc/Tutorials/CLAMS/distortion_model.png]]
+
+5. You can apply the resulting distortion model when regenerating the map:
+ [[doc/Tutorials/CLAMS/b.jpeg]]
+
+6. To use the distortion model on runtime, set it in Source panel of Preferences dialog.
+ [[doc/Tutorials/CLAMS/c.jpeg]]
+  
+   

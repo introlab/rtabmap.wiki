@@ -10,6 +10,7 @@
  * [Stereo mapping](https://github.com/introlab/rtabmap/wiki/Stereo-mapping)
  * [Export to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab)
  * [Robust Graph Optimization](https://github.com/introlab/rtabmap/wiki/Robust-Graph-Optimization)
+ * [Depth Calibration](https://github.com/introlab/rtabmap/wiki/Depth-Calibration-(CLAMS))
  * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)
  * [Multi-session](https://github.com/introlab/rtabmap/wiki/Multi-session)
  * [Loop closure detection](https://github.com/introlab/rtabmap/wiki/Loop-closure-detection)

@@ -20,9 +20,9 @@ This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](ht
  [[doc/Tutorials/CLAMS/distortion_model.png]]
 
 5. You can apply the resulting distortion model when regenerating the map:
- [[doc/Tutorials/CLAMS/b.jpeg]]
+ [[doc/Tutorials/CLAMS/b.jpg]]
 
 6. To use the distortion model on runtime, set it in Source panel of Preferences dialog.
- [[doc/Tutorials/CLAMS/c.jpeg]]
+ [[doc/Tutorials/CLAMS/c.jpg]]
   
    

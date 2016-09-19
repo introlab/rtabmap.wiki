@@ -1,8 +1,16 @@
+ * [Introduction](#introduction)  
+ * [Depth Calibration](#depth_calibration)  
+ * [Advanced](#advanced)
+
+***
+
+## Introduction
+
 **RTAB-Map >=0.11.10 required**
 
 This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](http://www.alexteichman.com/octo/clams/) approach (integrated in RTAB-Map for convenience). **We assume that the RGB-D sensor has relatively accurate depth under 4 meters to get good visual odometry. If not, this approach will not work!**
 
-# Depth Calibration
+## Depth Calibration
 
 1. Start a new map in RTAB-Map. Create the map following the tips in the [Recording](http://www.alexteichman.com/octo/clams/) section of CLAMS. Here is an example using this sample database: [clams_example.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/clams_example.db). In this database, the camera is always seeing objects under 3-4 meters to get good odometry while looking the far wall. Rotating the camera is important to get training samples (at multiple depths up to 10 meters) for all pixels in the image.
 
@@ -27,7 +35,7 @@ This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](ht
 6. To use the distortion model on runtime, set it in Source panel of Preferences dialog.
  [[doc/Tutorials/CLAMS/c.jpg]]
   
-# Advanced
+## Advanced
 
 * If you want to use multiple mapping sessions for the calibration, as recommended on CLAMS website, leave unchecked "Reset previous model." in the "Depth Calibration" dialog. After one calibration, you can close your current database, open another one and go back to "Depth Calibration" dialog. You will see at the bottom of the dialog how many training samples are already in the model. Clicking on "Calibrate" will add training samples to current model.
 

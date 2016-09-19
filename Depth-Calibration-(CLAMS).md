@@ -29,7 +29,7 @@ This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](ht
   
 # Advanced
 
-* If you want to use multiple mapping sessions for the calibration, as done in CLAMS website, leave unchecked "Reset previous model." in the "Depth Calibration" dialog. After one calibration, you can close your current database, open another one and go back to "Depth Calibration" dialog. You will see at the bottom of the dialog how many training samples are already in the model.
+* If you want to use multiple mapping sessions for the calibration, as recommended on CLAMS website, leave unchecked "Reset previous model." in the "Depth Calibration" dialog. After one calibration, you can close your current database, open another one and go back to "Depth Calibration" dialog. You will see at the bottom of the dialog how many training samples are already in the model.
 
 * To see the actual 3D map and point of views used for calibration, set the level of the logger in "Preferences dialog->Logging" to Debug. You will also see a comparison of the depth images used and the corresponding ground truth depth images generated from the 3D map.
  [[doc/Tutorials/CLAMS/f.jpeg]]

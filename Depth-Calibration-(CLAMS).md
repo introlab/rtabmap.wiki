@@ -14,7 +14,7 @@ This tutorial shows how to calibrate the depth of RGB-D sensors using [CLAMS](ht
  [[doc/Tutorials/CLAMS/a4.jpeg]]
 
 3. Open depth calibration dialog: "File->Depth calibration...", and click "Calibrate".
- [[doc/Tutorials/CLAMS/d.jpeg]]
+ [[doc/Tutorials/CLAMS/d.jpg]]
 
 4. At the end of the process, you will be asking to save the distortion model and an overview of the calibration will be shown as below. Five samples of the distorsion model taken at 2,4,6,8 and 10 meters. On left, the white pixels show that enough training samples were taken while black pixels show missing training examples. So in this example, we are missing some long-range information at the bottom left.
  [[doc/Tutorials/CLAMS/distortion_model.png]]

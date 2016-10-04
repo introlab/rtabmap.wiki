@@ -23,7 +23,7 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 ### Depth Calibration
 * This example shows how calibrate the depth images to reduce distorsion at longer range.
 
-<a href="https://github.com/introlab/rtabmap/wiki/Depth-Calibration-(CLAMS)"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/distortion_model.png" alt="Distorsion model" height="600">
+<a href="https://github.com/introlab/rtabmap/wiki/Depth-Calibration"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CLAMS/distortion_model.png" alt="Distorsion model" height="600">
 
 ### Change RTAB-Map's parameters
  * This example shows how to change most used RTAB-Map's parameters.

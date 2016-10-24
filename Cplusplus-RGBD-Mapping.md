@@ -30,54 +30,75 @@ Files:
 In your `CMakeLists.txt`:
  ```cmake
 cmake_minimum_required(VERSION 2.8)
-PROJECT( MyProject )
 
-FIND_PACKAGE(RTABMap REQUIRED)
-FIND_PACKAGE(OpenCV REQUIRED)
-FIND_PACKAGE(PCL 1.7 REQUIRED)
+IF(DEFINED PROJECT_NAME)
+   set(internal TRUE)
+ENDIF(DEFINED PROJECT_NAME)
 
-# Use Qt4 or Qt5
-SET(MY_QT_VERSION 4 CACHE STRING "Which Qt version to use")
-IF("${MY_QT_VERSION}" STREQUAL "4")
-    FIND_PACKAGE(Qt4 COMPONENTS QtCore QtGui QtSvg)
-ELSE()
-    FIND_PACKAGE(Qt5 COMPONENTS Widgets Core Gui Svg)
-ENDIF()
+if(internal)
+	# inside rtabmap project (see below for external build)
+	SET(RTABMap_INCLUDE_DIRS 
+	    ${PROJECT_SOURCE_DIR}/utilite/include
+		${PROJECT_SOURCE_DIR}/corelib/include
+		${PROJECT_SOURCE_DIR}/guilib/include
+	)
+	SET(RTABMap_LIBRARIES 
+	    rtabmap_core
+		rtabmap_gui
+		rtabmap_utilite
+	)  
+else()
+	# external build
+	PROJECT( MyProject )
+	
+	FIND_PACKAGE(RTABMap REQUIRED)
+	FIND_PACKAGE(OpenCV REQUIRED)
+	FIND_PACKAGE(PCL 1.7 REQUIRED)
+	
+	# Find Qt5 first
+	FIND_PACKAGE(Qt5 COMPONENTS Widgets Core Gui Svg QUIET)
+    	IF(NOT Qt5_FOUND)
+       		FIND_PACKAGE(Qt4 COMPONENTS QtCore QtGui QtSvg)
+    	ENDIF(NOT Qt5_FOUND)
+endif()
 
-# include directories
+if(POLICY CMP0020)
+	cmake_policy(SET CMP0020 OLD)
+endif()
+
 SET(INCLUDE_DIRS
-    ${RTABMap_INCLUDE_DIRS}
+	${RTABMap_INCLUDE_DIRS}
     ${OpenCV_INCLUDE_DIRS}
     ${PCL_INCLUDE_DIRS}
 )
 
-IF("${MY_QT_VERSION}" STREQUAL "4")
+IF(QT4_FOUND)
     INCLUDE(${QT_USE_FILE})
-ENDIF()
+ENDIF(QT4_FOUND)
+
+SET(LIBRARIES
+	${RTABMap_LIBRARIES}
+	${OpenCV_LIBRARIES}
+	${QT_LIBRARIES} 
+	${PCL_LIBRARIES}
+)
 
 INCLUDE_DIRECTORIES(${INCLUDE_DIRS})
 
-# libraries
-SET(LIBRARIES
-    ${RTABMap_LIBRARIES}
-    ${OpenCV_LIBRARIES}
-    ${QT_LIBRARIES} 
-    ${PCL_LIBRARIES}
-)
-
-# Qt moc
-SET(qt_headers
-    MapBuilder.h
-)
-IF("${MY_QT_VERSION}" STREQUAL "4")
-    QT4_WRAP_CPP(moc_srcs ${qt_headers})
+IF(QT4_FOUND)
+    QT4_WRAP_CPP(moc_srcs MapBuilder.h)
 ELSE()
-    QT5_WRAP_CPP(moc_srcs ${qt_headers})
+    QT5_WRAP_CPP(moc_srcs MapBuilder.h)
 ENDIF()
 
-# app
-ADD_EXECUTABLE(rgbd_example main.cpp ${moc_srcs})
-TARGET_LINK_LIBRARIES(rgbd_example ${LIBRARIES})
+ADD_EXECUTABLE(rgbd_mapping main.cpp ${moc_srcs})
+  
+TARGET_LINK_LIBRARIES(rgbd_mapping ${LIBRARIES})
+
+if(internal)
+  SET_TARGET_PROPERTIES( rgbd_mapping 
+    PROPERTIES OUTPUT_NAME ${PROJECT_PREFIX}-rgbd_mapping)
+endif(internal)
 
 ```
 
@@ -88,6 +109,7 @@ The `main.cpp`
 #include "rtabmap/core/Rtabmap.h"
 #include "rtabmap/core/RtabmapThread.h"
 #include "rtabmap/core/CameraRGBD.h"
+#include "rtabmap/core/CameraStereo.h"
 #include "rtabmap/core/CameraThread.h"
 #include "rtabmap/core/OdometryThread.h"
 #include "rtabmap/core/Graph.h"
@@ -103,7 +125,7 @@ void showUsage()
 {
 	printf("\nUsage:\n"
 			"rtabmap-rgbd_mapping driver\n"
-			"  driver       Driver number to use: 0=OpenNI-PCL, 1=OpenNI2, 2=Freenect, 3=OpenNI-CV, 4=OpenNI-CV-ASUS\n\n");
+			"  driver       Driver number to use: 0=OpenNI-PCL, 1=OpenNI2, 2=Freenect, 3=OpenNI-CV, 4=OpenNI-CV-ASUS, 5=Freenect2, 6=ZED SDK, 7=RealSense\n\n");
 	exit(1);
 }
 
@@ -121,9 +143,9 @@ int main(int argc, char * argv[])
 	else
 	{
 		driver = atoi(argv[argc-1]);
-		if(driver < 0 || driver > 4)
+		if(driver < 0 || driver > 7)
 		{
-			UERROR("driver should be between 0 and 4.");
+			UERROR("driver should be between 0 and 7.");
 			showUsage();
 		}
 	}
@@ -142,7 +164,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with OpenNI2 support...");
 			exit(-1);
 		}
-		camera = new CameraOpenNI2("", 0, opticalRotation);
+		camera = new CameraOpenNI2("", CameraOpenNI2::kTypeColorDepth, 0, opticalRotation);
 	}
 	else if(driver == 2)
 	{
@@ -151,7 +173,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with Freenect support...");
 			exit(-1);
 		}
-		camera = new CameraFreenect(0, 0, opticalRotation);
+		camera = new CameraFreenect(0, CameraFreenect::kTypeColorDepth, 0, opticalRotation);
 	}
 	else if(driver == 3)
 	{
@@ -170,6 +192,33 @@ int main(int argc, char * argv[])
 			exit(-1);
 		}
 		camera = new CameraOpenNICV(true, 0, opticalRotation);
+	}
+	else if (driver == 5)
+	{
+		if (!CameraFreenect2::available())
+		{
+			UERROR("Not built with Freenect2 support...");
+			exit(-1);
+		}
+		camera = new CameraFreenect2(0, CameraFreenect2::kTypeColor2DepthSD, 0, opticalRotation);
+	}
+	else if (driver == 6)
+	{
+		if (!CameraStereoZed::available())
+		{
+			UERROR("Not built with ZED SDK support...");
+			exit(-1);
+		}
+		camera = new CameraStereoZed(0, 2, 1, 1, 100, false, 0, opticalRotation);
+	}
+	else if (driver == 7)
+	{
+		if (!CameraRealSense::available())
+		{
+			UERROR("Not built with RealSense support...");
+			exit(-1);
+		}
+		camera = new CameraRealSense(0, 0, 0, 0, opticalRotation);
 	}
 	else
 	{
@@ -247,7 +296,7 @@ int main(int argc, char * argv[])
 				node.sensorData(),
 				4,           // image decimation before creating the clouds
 				4.0f,        // maximum depth of the cloud
-				0.01f);      // Voxel grid filtering
+				0.01f);  // Voxel grid filtering
 		*cloud += *util3d::transformPointCloud(tmp, iter->second); // transform the point cloud to its pose
 	}
 	if(cloud->size())
@@ -386,7 +435,7 @@ protected slots:
 			if(odom.data().depthOrRightRaw().cols == odom.data().imageRaw().cols &&
 			   odom.data().depthOrRightRaw().rows == odom.data().imageRaw().rows &&
 			   !odom.data().depthOrRightRaw().empty() &&
-			   (odom.data().stereoCameraModel().isValid() || odom.data().cameraModels().size()))
+			   (odom.data().stereoCameraModel().isValidForProjection() || odom.data().cameraModels().size()))
 			{
 				pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud = util3d::cloudRGBFromSensorData(
 					odom.data(),
@@ -394,7 +443,7 @@ protected slots:
 					4.0f); // max depth
 				if(cloud->size())
 				{
-					if(!cloudViewer_->addOrUpdateCloud("cloudOdom", cloud, odometryCorrection_*pose))
+					if(!cloudViewer_->addCloud("cloudOdom", cloud, odometryCorrection_*pose))
 					{
 						UERROR("Adding cloudOdom to viewer failed!");
 					}
@@ -459,7 +508,7 @@ protected slots:
 						    4.0f); // max depth
 					if(cloud->size())
 					{
-						if(!cloudViewer_->addOrUpdateCloud(cloudName, cloud, iter->second))
+						if(!cloudViewer_->addCloud(cloudName, cloud, iter->second))
 						{
 							UERROR("Adding cloud %d to viewer failed!", iter->first);
 						}
@@ -495,7 +544,7 @@ protected slots:
 
 			// add graph
 			cloudViewer_->addOrUpdateGraph("graph", graph, Qt::gray);
-			cloudViewer_->addOrUpdateCloud("graph_nodes", graphNodes, Transform::getIdentity(), Qt::green);
+			cloudViewer_->addCloud("graph_nodes", graphNodes, Transform::getIdentity(), Qt::green);
 			cloudViewer_->setCloudPointSize("graph_nodes", 5);
 		}
 

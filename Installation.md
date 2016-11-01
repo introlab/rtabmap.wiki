@@ -200,17 +200,6 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 #### Win64 Binaries
  * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
- * Old releases
-  * ZIP
-   * ~~[RTABMap-0.8.10-win64.zip](https://github.com/introlab/rtabmap/releases/download/0.8.10/RTABMap-0.8.10-win64.zip) (38 MB)~~
-   * ~~[RTABMap-0.8.5-win64.zip](http://bit.ly/RTABMap085win64zip-3) (33 MB)~~
-   * ~~[RTABMap-0.8.3-win64.zip](http://bit.ly/RTABMap083win64zip) (33 MB)~~
-   * ~~[RTABMap-0.7.2-win64.zip](http://bit.ly/RTABMap072win64zip) (33 MB)~~
-  * Installer
-   * ~~[RTABMap-0.8.10-win64.exe](https://github.com/introlab/rtabmap/releases/download/0.8.10/RTABMap-0.8.10-win64.exe) (27 MB)~~
-   * ~~[RTABMap-0.8.5-win64.exe](http://bit.ly/RTABMap085win64exe-3) (24 MB)~~
-   * ~~[RTABMap-0.8.3-win64.exe](http://bit.ly/RTABMap083win64exe) (24 MB)~~
-   * ~~[RTABMap-0.7.2-win64.exe](http://bit.ly/RTABMap072win64exe) (24 MB)~~
  * Driver for Kinect XBox 360 / Kinect for Windows:
   * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.
   * B (Required if you compile from source): Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi), then select "OpenNI-PCL" driver in RTAB-Map.

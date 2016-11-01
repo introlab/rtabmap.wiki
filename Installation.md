@@ -216,6 +216,12 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
   * B (Required if you compile from source): Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi), then select "OpenNI-PCL" driver in RTAB-Map.
  * Driver for XtionPRO Live: 
   * [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)
+ * [Driver RealSense R200](https://software.intel.com/en-us/intel-realsense-sdk/download)
+ * [Driver ZED](https://www.stereolabs.com/developers/)
+ * **Installation errors:** 
+  * [Update OpenCL](https://streamcomputing.eu/blog/2015-03-16/how-to-install-opencl-on-windows/) if you have "`The procedure entry point clReleaseDevice cound not be located in the dynamic link library OpenCL.dll`"
+  * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-ca/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
+ * Driver for the Kinect v2: [UsbDK](https://github.com/daynix/UsbDk/releases) is now used. See [libfreenect2](https://github.com/OpenKinect/libfreenect2#windows--visual-studio) page for more info.
  * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 #### Source

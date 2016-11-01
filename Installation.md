@@ -134,10 +134,6 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
  * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
- * Old releases
-  * ~~[RTABMap-0.8.10-Darwin.dmg](https://github.com/introlab/rtabmap/releases/download/0.8.10/RTABMap-0.8.10-Darwin.dmg) (55 MB)~~
-  * ~~[RTABMap-0.8.5-Darwin.dmg](http://bit.ly/RTABMap085dmg-3) (60 MB)~~
-  * ~~[RTABMap-0.8.3-Darwin.dmg](http://bit.ly/RTABMap083dmg) (60 MB)~~
  * Kinect Xbox 360:
   * Install libusb: [libusb-1.0.18.pkg](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaMVp5Z05BZlVMeHc) or `sudo port install libusb +universal`
   * Install [OpenNI](https://github.com/OpenNI/OpenNI): [OpenNI-Bin-Dev-MacOSX-v1.5.7.10.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaU1dLOFJ0Q280Qmc) `sudo ./install.sh`

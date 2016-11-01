@@ -207,6 +207,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
  * **Installation errors:** 
   * [Update OpenCL](https://streamcomputing.eu/blog/2015-03-16/how-to-install-opencl-on-windows/) if you have "`The procedure entry point clReleaseDevice cound not be located in the dynamic link library OpenCL.dll`"
   * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-ca/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
+  * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
  * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 #### Source

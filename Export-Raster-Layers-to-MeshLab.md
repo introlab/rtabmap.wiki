@@ -51,7 +51,7 @@ The goal of this tutorial is to export a low resolution mesh and cameras to [Mes
 
 9. On latest MeshLab version, the texture is applied on the mesh directly when the generation is completed. If not, you should export the mesh (File->"Export Mesh As...") with the "texture" checkbox checked in the export dialog. 
 
-10. To correctly see the texture on the mesh, you should set Render->Color->"Per Face":
+10. To correctly see the texture on the mesh, you should set Render->Color->"Per Face" (you can also turn off the light):
 ![Color per face](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/color_face.jpeg)
 
 11. Here some results (without and with texture):

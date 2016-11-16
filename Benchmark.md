@@ -1,6 +1,7 @@
 * [Introduction](https://github.com/introlab/rtabmap/wiki/Benchmark#introduction)
 * [Processing a dataset with rtabmap-console](https://github.com/introlab/rtabmap/wiki/Benchmark#processing-a-dataset-with-rtabmap-console)
  * [Recision/Recall results with MATLAB](https://github.com/introlab/rtabmap/wiki/Benchmark#recisionrecall-results-with-matlab)
+* [Using RTAB-Map's GUI](https://github.com/introlab/rtabmap/wiki/Benchmark#using-rtabmap-gui)
 * [Commands for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#commands-for-all-datasets)
  * [New College](https://github.com/introlab/rtabmap/wiki/Benchmark#new-college)
  * [City Centre](https://github.com/introlab/rtabmap/wiki/Benchmark#city-centre)

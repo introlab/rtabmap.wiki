@@ -105,7 +105,7 @@ Note that the lines beginning with "False positive!" may contain true positives 
 
 [[doc/Tutorials/Benchmark/recall_lip6indoor.png]]
 
-## Using rtabmap GUI
+## Using RTAB-Map's GUI
 From 0.11.12, `rtabmap` can be also used with arguments for convenience. Just add these parameters:
 `$ rtabmap [...parameters below...] -RGBD/Enabled false -Rtabmap/DetectionRate 0 -Rtabmap/ImageBufferSize 0 -Rtabmap/PublishStats true`
 then open Preferences->Source, select "RGB" as source, set the input source rate, select Images under RGB group box and select the corresponding directory of images. 

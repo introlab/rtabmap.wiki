@@ -4,6 +4,7 @@ Welcome to the rtabmap wiki!
 * [Installation](https://github.com/introlab/rtabmap/wiki/Installation)
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 * [Tools](https://github.com/introlab/rtabmap/wiki/Tools)
+* [Frequently Asked Questions](https://github.com/introlab/rtabmap/wiki/FAQ)
 
 ## Home pages
  * [RTAB-Map RGB-D Mapping](http://introlab.github.io/rtabmap)

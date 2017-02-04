@@ -8,7 +8,4 @@
 
 - In the 'Detection' menu, what is the difference between mapping and localization modes?  How does this affect the way the applications works?
 
-- In the 'Edit' Menu, what exactly do the 'Download All Clouds (Update cache)' and 'Download graph only' options do.  When might i use these, and might i pick one over the other for some specific reason?
-
-
-
+- In the 'Edit' Menu, what exactly do the 'Download All Clouds (Update cache)' and 'Download graph only' options do?  When might I use these, and might I pick one over the other for some specific reason?

@@ -12,4 +12,4 @@
 
 - Is it possible to perform certain actions against a RTAB-MAP database file from the command line?  Specifically, Is it possible to export 3D Cloud(s), RGB Images & bundle file(s)?
 
-- What exactly is Sparse Bundle Adjustment (SPA). Where would I learn more about how the different options work and whether/when i should use it when processing captures.
+- What exactly is Sparse Bundle Adjustment (SPA)? Where would I learn more about how the different options work and whether/when i should use it when processing captures?

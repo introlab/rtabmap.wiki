@@ -9,3 +9,5 @@
 - In the 'Detection' menu, what is the difference between mapping and localization modes?  How does this affect the way the applications works?
 
 - In the 'Edit' Menu, what exactly do the 'Download All Clouds (Update cache)' and 'Download graph only' options do?  When might I use these, and might I pick one over the other for some specific reason?
+
+- Is it possible to perform certain actions against a RTAB-MAP database file from the command line?  Specifically, Is it possible to export 3D Cloud(s), RGB Images & bundle file(s)?

@@ -48,12 +48,13 @@ $ catkin_make
 ```
  2. You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` in the downloaded folder from `%YAML:1.0` to `#%YAML:1.0`.
   
- 3. Then call the launch file contained in the ZIP file above:
+ 3. Then call the launch file contained in the ZIP file above (**Updated 17/02/24**):
 
  ```bash
 $ cd stereo_20Hz
 $ roslaunch stereo_20Hz.launch
 ```
+   * On Ubuntu 16.04/Kinetic, if you get "`ImportError: No module named cv`" error, install `python-opencv` and do "`export PYTHONPATH=/usr/lib/python2.7/dist-packages:$PYTHONPATH`".
 
 ## Process a database of stereo images
  1. Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).

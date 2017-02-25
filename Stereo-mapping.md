@@ -48,7 +48,7 @@ $ catkin_make
 ```
  2. You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` in the downloaded folder from `%YAML:1.0` to `#%YAML:1.0`.
   
- 3. Then call the launch file contained in the ZIP file above (**Updated 17/02/24**):
+ 3. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) (**Updated 17/02/24**):
 
  ```bash
 $ cd stereo_20Hz

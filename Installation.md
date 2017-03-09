@@ -67,7 +67,7 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for ins
   $ sudo apt-get update
 ```
 
- 2. (Optional) If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** (build with https://github.com/opencv/opencv_contrib for OpenCV3):
+ 2. (Optional) If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** (build with [opencv_contrib](https://github.com/opencv/opencv_contrib) for OpenCV3):
    ```
   $ cd opencv
   $ mkdir build

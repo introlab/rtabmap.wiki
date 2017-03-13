@@ -36,3 +36,5 @@
 (ask question here and notify through an [issue](https://github.com/introlab/rtabmap/issues))
 
 
+8.  I have a map created on a tango where the pose estimation seems to have drifted in a way that essentially ruined the scan.  Is there a way to reprocess the map using a different odometry method to attempt a recovery of the drift?  
+

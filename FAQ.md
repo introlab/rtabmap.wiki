@@ -49,4 +49,5 @@
  
 ### Unanswered Questions: 
 (ask question here and notify through an [issue](https://github.com/introlab/rtabmap/issues))
+
 9. On the releases page, there is a build of RTAB-Map for windows with CUDA support.  Does that mean that some function of RTAB-Map will run faster with an NVIDIA graphics adapter?  If so, what functions of RTAB-MAP are accelerated?

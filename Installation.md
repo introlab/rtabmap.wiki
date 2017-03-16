@@ -199,6 +199,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 
 <a name="windows"/>
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
+
 #### Win64 Binaries
  * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
  * Driver for Kinect XBox 360 / Kinect for Windows:

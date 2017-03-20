@@ -3,7 +3,7 @@ This tool is useful to browse stuff saved in a RTAB-Map database. There is a sta
  ```
 $ rtabmap-databaseViewer 5MappingSessions_OnlineConstraint700ms.db
 ```
-You can browse images in the database. Explore also the right clicks over the views, more options available as well as in the menus.
+You can browse images in the database and add/remove loop closures. Explore also the right clicks over the views, more options available as well as in the menus.
 
 [[doc/Tools/database_viewer.png]]
 

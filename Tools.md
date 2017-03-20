@@ -1,5 +1,5 @@
 ## Database viewer
-This tool is useful to browse stuff saved in a RTAB-Map database. You can also generate 3D map, TORO graph, DOT graph and extract images from the database. For example with this database: [5MappingSessions_OnlineConstraint700ms.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaYVpSZWpoSW1NTVE)
+This tool is useful to browse stuff saved in a RTAB-Map database. There is a standalone app (`rtabmap-databaseViewer.exe`) or it can be opened from "Tools->Edit database..." in RTAB-Map. You can also generate 3D map, TORO graph, DOT graph and extract images from the database. For example with this database: [5MappingSessions_OnlineConstraint700ms.db.zip](https://drive.google.com/uc?id=0B46akLGdg-uaYVpSZWpoSW1NTVE)
  ```
 $ rtabmap-databaseViewer 5MappingSessions_OnlineConstraint700ms.db
 ```

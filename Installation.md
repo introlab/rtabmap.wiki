@@ -121,8 +121,8 @@ $ sudo make install
         $ docker pull introlab3it/rtabmap:latest
         ```
         * To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://gernotklingler.com/blog/howto-get-hardware-accelerated-opengl-support-docker/) for details. Replace `FROM ubuntu` by `FROM introlab3it/rtabmap`. 
-        1. Create `Dockerfile` (example on Ubuntu host machine):
-            * For NVIDIA driver:
+        1. Create a `Dockerfile` (example on Ubuntu host machine, choose GPU driver used on host machine):
+            * NVIDIA driver:
                 1. Download on [nvidia website](http://www.nvidia.com/object/unix.html) the same driver (e.g., NVIDIA-Linux-x86_64-375.39.run) than the one installed on the host computer
                 2. Rename it to NVIDIA_DRIVER.run
                 ```docker
@@ -137,7 +137,7 @@ $ sudo make install
                 RUN sh /tmp/NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
                 RUN rm /tmp/NVIDIA-DRIVER.run
                 ```
-            * For open source GPU driver:
+            * Open Source driver:
                 ```docker
                 FROM introlab3it/rtabmap
 
@@ -145,7 +145,7 @@ $ sudo make install
                 RUN apt-get install -y mesa-utils
                 RUN apt-get install -y xserver-xorg-video-all
                 ```
-        2. Create docker image:
+        2. Build image:
             ```bash
             $ docker build -t rtabmap3d .
             ```

@@ -28,7 +28,8 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
    | Odometry minimum inliers | Odom/MinInliers | 10 |
    | Odometry max depth | Odom/MaxDepth | 10 m |
    | Source detection rate | | 20 Hz |
-  To generate a 2D map from the stereo camera in the "Graph view", you should enable "Occupancy from 3D cloud projection on the ground" under Preferences->"3D Rendering" panel.
+
+* To generate a 2D map from the stereo camera in the "Graph view", you should enable "Occupancy from 3D cloud projection on the ground" under Preferences->"3D Rendering" panel.
 
 # Process a directory of stereo images
  **New in RTAB-Map 0.10.0**

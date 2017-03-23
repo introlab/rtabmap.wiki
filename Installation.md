@@ -119,11 +119,35 @@ $ sudo make install
     * RTAB-Map Desktop (ubuntu 16.04)
         ```bash
         $ docker pull introlab3it/rtabmap:latest
-        $ docker run --rm -it introlab3it/rtabmap
-        # Inside image:
-        $ rtabmap
         ```
-        * TODO: Try it with redirecting GUI to host computer. Also test if we can actually use a usb device (Kinect) from docker.
+        * To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://gernotklingler.com/blog/howto-get-hardware-accelerated-opengl-support-docker/) for details. Replace `FROM ubuntu` by `FROM introlab3it/rtabmap`. Example on Ubuntu host machine with NVidia driver:
+            1. Download on [nvidia website](http://www.nvidia.com/object/unix.html) the same driver (e.g., NVIDIA-Linux-x86_64-375.39.run) than the one installed on the host computer
+            2. Rename it to NVIDIA_DRIVER.run
+            3. Create this `Dockerfile`:
+                ```docker
+                FROM introlab3it/rtabmap
+
+                RUN apt-get update
+                RUN apt-get install -y mesa-utils
+
+                # install nvidia driver
+                RUN apt-get install -y binutils kmod
+                ADD NVIDIA-DRIVER.run /tmp/NVIDIA-DRIVER.run
+                RUN sh /tmp/NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
+                RUN rm /tmp/NVIDIA-DRIVER.run
+                ```
+            4. Create docker image:
+                ```bash
+                $ docker build -t rtabmap3d .
+                ```
+            5. Allow connections to X server
+               ```bash
+                $ xhost +
+                ```
+            6. Run rtabmap!
+               ```bash
+                $ docker run --privileged -e "DISPLAY=unix$DISPLAY" -v="/tmp/.X11-unix:/tmp/.X11-unix:rw"  -i -t --rm rtabmap3d rtabmap
+                ```
 
     * RTAB-Map Tango (APK)
         ```bash

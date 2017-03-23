@@ -1,12 +1,12 @@
 Tutorial about mapping an environment using saved stereo images in a database, from a directory or a side-by-side video file. If you have a Bumblebee2 stereo camera, RTAB-Map can already use it (see Source menu). 
 
- * [Parameters](#parameters)  
- * [Process a directory of stereo images](#process-a-directory-of-stereo-images)  
-  * [Process a directory of stereo images in ROS](#process-a-directory-of-stereo-images-in-ros)
- * [Process a database of stereo images](#process-a-database-of-stereo-images)
- * [Process a side-by-side stereo video (with calibration example)](#process-a-side-by-side-stereo-video-with-calibration-example)
-  * [Calibration (only need to do this once by camera setup)](#calibration-only-need-to-do-this-once-by-camera-setup)
-  * [Mapping](#mapping)
+* [Parameters](#parameters)  
+* [Process a directory of stereo images](#process-a-directory-of-stereo-images)  
+    * [Process a directory of stereo images in ROS](#process-a-directory-of-stereo-images-in-ros)
+* [Process a database of stereo images](#process-a-database-of-stereo-images)
+* [Process a side-by-side stereo video (with calibration example)](#process-a-side-by-side-stereo-video-with-calibration-example)
+    * [Calibration (only need to do this once by camera setup)](#calibration-only-need-to-do-this-once-by-camera-setup)
+    * [Mapping](#mapping)
 
 ***
 
@@ -19,7 +19,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
 <a href="http://www.youtube.com/watch?v=6Zxkcsj7CVQ" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/StereoMapping.jpg"
  alt="video" title="video"/></a>
 
-## Parameters
+# Parameters
 * Here are the main parameters changed from the defaults:
 
     | Parameter (GUI) | Parameter (code) | Value |
@@ -30,7 +30,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
    | Source detection rate | | 20 Hz |
   To generate a 2D map from the stereo camera in the "Graph view", you should enable "Occupancy from 3D cloud projection on the ground" under Preferences->"3D Rendering" panel.
 
-## Process a directory of stereo images
+# Process a directory of stereo images
  **New in RTAB-Map 0.10.0**
  1. Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (132 MB) containing 1034 stereo images at 20 Hz. (**Updated 15/09/15**)
  2. Load the configuration file `stereo.ini` in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
@@ -38,37 +38,37 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
  4. Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left` and `/Users/mathieu/stereo20hz/right` to where you unzipped the archive.
  5. Press start! When the mapping is finished, you should have something like the screenshot above.
 
-#### Process a directory of stereo images in ROS
- 1. Clone the [bag_tools](https://github.com/srv/srv_tool) package in your catkin workspace (the file [stereo_sequence_publisher.py](https://github.com/srv/srv_tools/blob/indigo/bag_tools/scripts/bag_tools/stereo_sequence_publisher.py) is required)
+## Process a directory of stereo images in ROS
+1. Clone the [bag_tools](https://github.com/srv/srv_tool) package in your catkin workspace (the file [stereo_sequence_publisher.py](https://github.com/srv/srv_tools/blob/indigo/bag_tools/scripts/bag_tools/stereo_sequence_publisher.py) is required)
 
- ```bash
-$ cd ~/catkin_ws
-$ git clone https://github.com/srv/srv_tools src/srv_tool
-$ catkin_make
-```
- 2. You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` in the downloaded folder from `%YAML:1.0` to `#%YAML:1.0`.
+    ```bash
+    $ cd ~/catkin_ws
+    $ git clone https://github.com/srv/srv_tools src/srv_tool
+    $ catkin_make
+    ```
+2. You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` in the downloaded folder from `%YAML:1.0` to `#%YAML:1.0`.
   
- 3. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) (**Updated 17/02/24**):
+3. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) (**Updated 17/02/24**):
 
- ```bash
-$ cd stereo_20Hz
-$ roslaunch stereo_20Hz.launch
-```
-   * On Ubuntu 16.04/Kinetic, if you get "`ImportError: No module named cv`" error, install `python-opencv` and do "`export PYTHONPATH=/usr/lib/python2.7/dist-packages:$PYTHONPATH`".
+    ```bash
+    $ cd stereo_20Hz
+    $ roslaunch stereo_20Hz.launch
+    ```
+    * On Ubuntu 16.04/Kinetic, if you get "`ImportError: No module named cv`" error, install `python-opencv` and do "`export PYTHONPATH=/usr/lib/python2.7/dist-packages:$PYTHONPATH`".
 
-## Process a database of stereo images
+# Process a database of stereo images
  1. Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  2. Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) (204 MB) containing 1034 stereo images at 20 Hz. 
  3. Create a new database File -> "New database...".
  4. Select the downloaded database as source: "Menu Detection -> Select source -> More options...", select database as source type, then scroll down to set he database path (just under Database group). Check "Ignore odometry..." and uncheck "Use database stamps as input rate."
  5. Press start! When the mapping is finished, you should have something like the screenshot above.
 
-## Process a side-by-side stereo video (with calibration example)
+# Process a side-by-side stereo video (with calibration example)
  **New in RTAB-Map 0.10.1**
  1. Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
  2. Download these videos [stereo20Hz_chessboard33mm.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_chessboard33mm.avi) (5 MB) and [stereo20Hz_test.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_test.avi) (8 MB). The first one will be used for calibration. I think you should have installed OpenCV with h264 codec support (e.g., OpenCV is built with FFMPEG+x264) to read these videos.
 
-#### Calibration (only need to do this once by camera setup) ####
+## Calibration (only need to do this once by camera setup)
  * Open "Preferences" menu and click "Source" tab. Select "Stereo" source type, set a name for the calibration name field (e.g. the camera name like "bumblebee"), select under Stereo group box the "Video Side-by-Side" driver, select `stereo20Hz_chessboard33mm.avi` video file and left unchecked "Rectify image" checkbox:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video1.jpeg)
  * Make sure the input rate is set to 20 Hz like the video. Click "Calibrate", you should see the Calibration dialog opening and already processing the calibration video:
@@ -81,7 +81,7 @@ $ roslaunch stereo_20Hz.launch
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video5.jpeg)
  * Close the Calibration dialog. 
 
-#### Mapping ####
+## Mapping
  * Back to Preferences dialog under Source tab, select `stereo20Hz_test.avi` video file and check the "Rectify image" checkbox:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video6.jpeg)
  * Close the Preferences dialog.

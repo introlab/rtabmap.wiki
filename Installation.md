@@ -80,6 +80,12 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for ins
     $ make -j4
     $ sudo make install
     ```
+    * (Optional) [cvsba](http://www.uco.es/investiga/grupos/ava/node/39): Follow installation instructions from [here](http://www.uco.es/investiga/grupos/ava/node/39). Their installation is not standard CMake, you need these extra steps so RTAB-Map can find it:
+        ```bash
+        $ mkdir /usr/local/lib/cmake/cvsba 
+        $ mv /usr/local/lib/cmake/Findcvsba.cmake /usr/local/lib/cmake/cvsba/cvsbaConfig.cmake
+        ```
+
 3. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
     ```

@@ -41,7 +41,8 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for ins
 1. System dependencies
     1. Ubuntu 16.04
         ```bash
-        $ sudo apt-get install libsqlite3-dev libpcl-dev libopencv-dev
+        $ sudo apt-get update
+        $ sudo apt-get install libsqlite3-dev libpcl-dev libopencv-dev git cmake libproj-dev libqt5svg5-dev
         ```
 
     2. Ubuntu 14.04

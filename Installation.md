@@ -20,288 +20,288 @@ This page shows how to install RTAB-Map on different systems. For previous relea
 
 <a name="ros"/>
 
-## ROS version <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
+# ROS version <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
 Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for installation instructions.
 
 <a name="standalone"/>
 
-## Standalone version
+# Standalone version
 
 <a name="ubuntu"/>
 
-### Ubuntu <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
+## Ubuntu <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
 
-#### If ROS is already installed
+### If ROS is already installed
  * If ROS is installed, dependencies should already be satisfied. You can follow instructions on [rtabmap_ros](https://github.com/introlab/rtabmap_ros#installation).
-   1. For the standalone, execute the application (`$ rtabmap`).
-   2. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+    1. For the standalone, execute the application (`$ rtabmap`).
+    2. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
-#### If ROS is not installed
+### If ROS is not installed
 
- 1. System dependencies
-  1. Ubuntu 16.04
-  
+1. System dependencies
+    1. Ubuntu 16.04
+        ```bash
+        $ sudo apt-get install libsqlite3-dev libpcl-dev libopencv-dev
+        ```
+
+    2. Ubuntu 14.04
+        ```bash
+        $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libopencv-dev
+        ```
+
+        * To install `libpcl-1.7-all`, you may need to add ROS repositories by doing steps 1.2, 1.3 and 1.4 of this [page](http://wiki.ros.org/hydro/Installation/Ubuntu) (on step 1.3, use _trusty_ instead of _raring_ if you are on Ubuntu 14.04):
+        ```bash
+        $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
+        $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+        $ sudo apt-get update
+        ```
+
+        * Alternatively ( without ROS Repository ).  If pcl-1.7-all errors with not found simply add the PCL repository for access to the binaries:
+        ```bash
+        $ sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
+        $ sudo apt-get update
+        ```
+
+    3. Ubuntu 12.04
+       ```bash
+       $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-latest.list'
+       $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+       $ sudo apt-get update
+       ```
+
+2. (Optional) If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** (build with [opencv_contrib](https://github.com/opencv/opencv_contrib) for OpenCV3):
+    ```bash
+    $ cd opencv
+    $ mkdir build
+    $ cd build
+    $ cmake -DCMAKE_BUILD_TYPE=Release ..
+    $ make -j4
+    $ sudo make install
     ```
-  $ sudo apt-get install libsqlite3-dev libpcl-dev libopencv-dev
-```
-
-  2. Ubuntu 14.04
+3. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
     ```
-  $ sudo apt-get install libsqlite3-dev libpcl-1.7-all libopencv-dev
-```
-     * To install `libpcl-1.7-all`, you may need to add ROS repositories by doing steps 1.2, 1.3 and 1.4 of this [page](http://wiki.ros.org/hydro/Installation/Ubuntu) (on step 1.3, use _trusty_ instead of _raring_ if you are on Ubuntu 14.04):
-     ```
-  $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
-  $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
-  $ sudo apt-get update
-```
-
-     * Alternatively ( without ROS Repository ).  If pcl-1.7-all errors with not found simply add the PCL repository for access to the binaries:
-     ```
-  $ sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
-  $ sudo apt-get update
-```
-  3. Ubuntu 12.04
-
+    $ git clone https://github.com/introlab/rtabmap.git rtabmap
+    $ cd rtabmap/build
+    $ cmake ..
+    $ make -j4
+    $ sudo make install
     ```
-  $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-latest.list'
-  $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
-  $ sudo apt-get update
-```
+4. Execute the application (named "rtabmap").
+    * If you receive `error while loading shared libraries: librtabmap_core.so.0.10` remember to run `ldconfig`!
+5. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
- 2. (Optional) If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** (build with [opencv_contrib](https://github.com/opencv/opencv_contrib) for OpenCV3):
-   ```
-  $ cd opencv
-  $ mkdir build
-  $ cd build
-  $ cmake -DCMAKE_BUILD_TYPE=Release ..
-  $ make -j4
-  $ sudo make install
-```
- 3. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
+### Update code
 
-  ```
-  $ git clone https://github.com/introlab/rtabmap.git rtabmap
-  $ cd rtabmap/build
-  $ cmake ..
-  $ make -j4
-  $ sudo make install
-```
- 3. Execute the application (named "rtabmap").
-   * If you receive `error while loading shared libraries: librtabmap_core.so.0.10` remember to run `ldconfig`!
- 4. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
-
-#### Update code
 If you want the latest changes after the git clone is done, you can update the code like this:
-  ```
-  $ cd rtabmap
-  $ git pull origin master
-  $ cd build
-  $ cmake ..
-  $ make -j4
-  $ sudo make install
+
+```bash
+$ cd rtabmap
+$ git pull origin master
+$ cd build
+$ cmake ..
+$ make -j4
+$ sudo make install
 ```
 
 <a name="raspberrypi"/>
-### Raspberry Pi <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" height="20"/>
+
+## Raspberry Pi <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" height="20"/>
 
 The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu):
 
 
- 1. System dependencies
+1. System dependencies
   
-  ```
-  $ sudo apt-get install libpcl-dev libopencv-dev cmake libfreenect-dev libopenni2-dev libsqlite3-dev libqt4-dev
-```
+    ```bash
+    $ sudo apt-get install libpcl-dev libopencv-dev cmake libfreenect-dev libopenni2-dev libsqlite3-dev libqt4-dev
+    ```
  
-  * If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module**:
-   ```
-  $ cd opencv
-  $ mkdir build
-  $ cd build
-  $ cmake -DCMAKE_BUILD_TYPE=Release ..
-  $ make 
-  $ sudo make install
-```
- 2. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
+    * If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module**:
+    ```bash
+    $ cd opencv
+    $ mkdir build
+    $ cd build
+    $ cmake -DCMAKE_BUILD_TYPE=Release ..
+    $ make 
+    $ sudo make install
+    ```
+2. Download RTAB-Map source:  get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
-  ```
-  $ git clone https://github.com/introlab/rtabmap.git rtabmap
-  $ cd rtabmap/build
-  $ cmake ..
-  $ make 
-  $ sudo make install
-```
-   * Note that RPi default swap size (100 MB) may be too small for compilation. You can [increase the size](https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=46472) by setting `CONF_SWAPFILE=1000` of this file `/etc/dphys-swapfile`. 
+    ```bash
+    $ git clone https://github.com/introlab/rtabmap.git rtabmap
+    $ cd rtabmap/build
+    $ cmake ..
+    $ make 
+    $ sudo make install
+    ```
+    * Note that RPi default swap size (100 MB) may be too small for compilation. You can [increase the size](https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=46472) by setting `CONF_SWAPFILE=1000` of this file `/etc/dphys-swapfile`. 
 
- 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
-  * **Do not expect high frame rate on Raspberry Pi**, you may have to move slowly the camera. For example on RPi3, we can have around **5-6 Hz odometry** frame rate [by tuning some parameters](http://official-rtab-map-forum.67519.x6.nabble.com/RGB-D-SLAM-example-on-ROS-and-Raspberry-Pi-3-td1250.html).
+3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+    * **Do not expect high frame rate on Raspberry Pi**, you may have to move slowly the camera. For example on RPi3, we can have around **5-6 Hz odometry** frame rate [by tuning some parameters](http://official-rtab-map-forum.67519.x6.nabble.com/RGB-D-SLAM-example-on-ROS-and-Raspberry-Pi-3-td1250.html).
 
 <a name="macosx"/>
 
-### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
-#### Binaries
- * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
- * Kinect Xbox 360:
-  * Install libusb: [libusb-1.0.18.pkg](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaMVp5Z05BZlVMeHc) or `sudo port install libusb +universal`
-  * Install [OpenNI](https://github.com/OpenNI/OpenNI): [OpenNI-Bin-Dev-MacOSX-v1.5.7.10.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaU1dLOFJ0Q280Qmc) `sudo ./install.sh`
-  * Install [Kinect Sensor] (https://github.com/avin2/SensorKinect): [Sensor-Bin-MacOSX-v5.1.2.1.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaajM0X1pQYzFVRzg).`sudo ./install.sh`
- * XtionPRO Live: 
-  * Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute 
+## Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
+### Binaries
+* [Latest releases here!](https://github.com/introlab/rtabmap/releases)
+    * Kinect Xbox 360:
+        * Install libusb: [libusb-1.0.18.pkg](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaMVp5Z05BZlVMeHc) or `sudo port install libusb +universal`
+        * Install [OpenNI](https://github.com/OpenNI/OpenNI): [OpenNI-Bin-Dev-MacOSX-v1.5.7.10.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaU1dLOFJ0Q280Qmc) `sudo ./install.sh`
+        * Install [Kinect Sensor](https://github.com/avin2/SensorKinect): [Sensor-Bin-MacOSX-v5.1.2.1.zip](https://drive.google.com/uc?export=download&id=0B46akLGdg-uaajM0X1pQYzFVRzg).`sudo ./install.sh`
+    * XtionPRO Live: 
+        * Install OpenNI2 [OpenNI-MacOSX-x64-2.2.0.33](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-MacOSX-x64-2.2.tar-3.bz2) or download this file [557-primesense-usb.rules](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/557-primesense-usb.rules) and execute:
+        ```bash
+        $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
+        ```
 
-   ```
-$ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
-```
+* [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
- * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
+### Source
+#### Dependencies
+* [MacPorts](https://www.macports.org/):
 
-#### Source
-##### Dependencies
- * [MacPorts](https://www.macports.org/):
-  
-   ```bash
- $ sudo port install libpcl +qt4_mac
-```
+    ```bash
+    $ sudo port install libpcl +qt4_mac
+    ```
 
- * Manually:
-  1. Install [CMake] (http://www.cmake.org/cmake/resources/software.html)
-  2. Install [Qt4 libraries] (http://qt.nokia.com/downloads/downloads#qt-lib)
-  3. Install [OpenCV2.4+](http://opencv.org)
-  4. Install [PCL 1.7 dependencies] (http://www.pointclouds.org/downloads/macosx.html) for Mac OS X:
-    * boost, 
-    * Eigen, 
-    * FLANN, 
-    * VTK with Qt support, 
-    * QHull, 
-    * OpenNI
-  5. Download PCL 1.7 [source] (https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.1):
+* Manually:
+    1. Install [CMake](http://www.cmake.org/cmake/resources/software.html)
+    2. Install [Qt4 libraries](http://qt.nokia.com/downloads/downloads#qt-lib)
+    3. Install [OpenCV2.4+](http://opencv.org)
+    4. Install [PCL 1.7 dependencies](http://www.pointclouds.org/downloads/macosx.html) for Mac OS X:
+        * boost, 
+        * Eigen, 
+        * FLANN, 
+        * VTK with Qt support, 
+        * QHull, 
+        * OpenNI
+    5. Download PCL 1.7 [source](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.1):
 
-   ```
-  $ cd pcl-1.7.X-src
-  $ mkdir build
-  $ cd build
-  $ cmake -DCMAKE_BUILD_TYPE=Release ..
-  $ make -j4
-  $ sudo make install
-```
+    ```bash
+    $ cd pcl-1.7.X-src
+    $ mkdir build
+    $ cd build
+    $ cmake -DCMAKE_BUILD_TYPE=Release ..
+    $ make -j4
+    $ sudo make install
+    ```
 
-##### Build RTAB-Map
- 1. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
-
-  ```
-  $ git clone https://github.com/introlab/rtabmap.git rtabmap
-  $ cd rtabmap/build
-  $ cmake ..
-  $ make
-  $ make install
-```
- 2. Execute the application (named "rtabmap").
- 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+#### Build RTAB-Map
+1. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
+    ```bash
+    $ git clone https://github.com/introlab/rtabmap.git rtabmap
+    $ cd rtabmap/build
+    $ cmake ..
+    $ make
+    $ make install
+    ```
+2. Execute the application (named "rtabmap").
+3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 
 
 <a name="windows"/>
 
-### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
+## Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 
-#### Win64 Binaries
- * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
- * Driver for Kinect XBox 360 / Kinect for Windows:
-  * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.
-  * B (Required if you compile from source): Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi), then select "OpenNI-PCL" driver in RTAB-Map.
- * Driver for XtionPRO Live: 
-  * [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)
- * [Driver RealSense R200](https://software.intel.com/en-us/intel-realsense-sdk/download)
- * [Driver ZED](https://www.stereolabs.com/developers/)
- * Driver for the Kinect v2: [UsbDK](https://github.com/daynix/UsbDk/releases) is now used. See [libfreenect2](https://github.com/OpenKinect/libfreenect2#windows--visual-studio) page for more info.
- * **Installation errors:** 
-  * [Update OpenCL](https://streamcomputing.eu/blog/2015-03-16/how-to-install-opencl-on-windows/) if you have "`The procedure entry point clReleaseDevice cound not be located in the dynamic link library OpenCL.dll`"
-  * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-ca/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
-  * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
- * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
+### Win64 Binaries
+* [Latest releases here!](https://github.com/introlab/rtabmap/releases)
+* Driver for Kinect XBox 360 / Kinect for Windows:
+    * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.
+    * B (Required if you compile from source): Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi), then select "OpenNI-PCL" driver in RTAB-Map.
+* Driver for XtionPRO Live: 
+    * [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)
+    * [Driver RealSense R200](https://software.intel.com/en-us/intel-realsense-sdk/download)
+    * [Driver ZED](https://www.stereolabs.com/developers/)
+    * Driver for the Kinect v2: [UsbDK](https://github.com/daynix/UsbDk/releases) is now used. See [libfreenect2](https://github.com/OpenKinect/libfreenect2#windows--visual-studio) page for more info.
+* **Installation errors:** 
+    * [Update OpenCL](https://streamcomputing.eu/blog/2015-03-16/how-to-install-opencl-on-windows/) if you have "`The procedure entry point clReleaseDevice cound not be located in the dynamic link library OpenCL.dll`"
+    * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-ca/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
+    * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
+* [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
-#### Source
+### Source
 Example for NMake (Visual Studio 2010)
- 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
-  * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
- 2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
- 3. Install [OpenCV 2.4+](http://opencv.org)
- 4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) or [GitHub for Windows](https://windows.github.com/) for a Git interface
- 5. Install [zlib](http://www.zlib.net/)
-  * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
-  * Note if you build zlib from source: 
+1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
+    * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
+2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
+3. Install [OpenCV 2.4+](http://opencv.org)
+4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) or [GitHub for Windows](https://windows.github.com/) for a Git interface
+5. Install [zlib](http://www.zlib.net/)
+    * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
+    * Note if you build zlib from source: 
+        ```bash
+        $ cd zlib-1.2.8
+        $ mkdir build
+        $ cd build
 
-   ```bash
-$ cd zlib-1.2.8
-$ mkdir build
-$ cd build
+        (CMake 3)
+        $ cmake -G"Visual Studio 10 2010 Win64" ..
+        $ cmake --build . --config Release --target install
 
-(CMake 3)
-  $ cmake -G"Visual Studio 10 2010 Win64" ..
-  $ cmake --build . --config Release --target install
+        (CMake 2)
+        $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
+        $ nmake
+        $ nmake install
+        ```
+6. Install all VS 2010 [binary dependencies](http://pointclouds.org/downloads/windows.html) for PCL under MSVC 2010 column:
+    * boost, 
+    * Eigen, 
+    * FLANN, 
+    * VTK with Qt support, 
+    * Qt,
+    * QHull, 
+    * OpenNI
+7. Download PCL 1.7.2 [source](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.2):
 
-(CMake 2)
-  $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-  $ nmake
-  $ nmake install
-```
- 6. Install all VS 2010 [binary dependencies](http://pointclouds.org/downloads/windows.html) for PCL under MSVC 2010 column:
-  * boost, 
-  * Eigen, 
-  * FLANN, 
-  * VTK with Qt support, 
-  * Qt,
-  * QHull, 
-  * OpenNI
- 7. Download PCL 1.7.2 [source](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.2):
+    ```bash
+    $ cd pcl-1.7.2-src
+    $ mkdir build
+    $ cd build
 
-  ```bash
-  $ cd pcl-1.7.2-src
-  $ mkdir build
-  $ cd build
+    (CMake 3)
+    $ cmake -G"Visual Studio 10 2010 Win64" ..
+    $ cmake --build . --config Release --target install
 
-(CMake 3)
-  $ cmake -G"Visual Studio 10 2010 Win64" ..
-  $ cmake --build . --config Release --target install
+    (CMake 2)
+    $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
+    $ nmake
+    $ nmake install
+    ```
+    You would need to add the installed "bin" directory to the Path (see environment variable).
 
-(CMake 2)
-  $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-  $ nmake
-  $ nmake install
-```
-  You would need to add the installed "bin" directory to the Path (see environment variable).
- 8. Get RTAB-Map source and build :
-  * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
+8. Get RTAB-Map source and build :
+    * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
-   ```bash
+    ```bash
 
-  $ cd rtabmap/build
+    $ cd rtabmap/build
 
-(CMake 3)
-  $ cmake -G"Visual Studio 10 2010 Win64" ..
-  $ cmake --build . --config Release --target install
+    (CMake 3)
+    $ cmake -G"Visual Studio 10 2010 Win64" ..
+    $ cmake --build . --config Release --target install
 
-(CMake 2)
-  $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-  $ nmake
-```
- 9. Execute the application (named "RTABMap.exe").
- 10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+    (CMake 2)
+    $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
+    $ nmake
+    ```
+9. Execute the application (named "RTABMap.exe").
+10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="issues"/>
 
-## Issues
+# Issues
 
-### Depth not registered to RGB
- * If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
+## Depth not registered to RGB
+* If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
 
   <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/install/macIssue.png" alt="" width="800">
 
- * On my machine, the SamplesConfig.xml is located here `/etc/openni/SamplesConfig.xml`, it should look like this (note GlobalMirror=False, RegistrationType and Registration are set) after modifications:
+* On my machine, the SamplesConfig.xml is located here `/etc/openni/SamplesConfig.xml`, it should look like this (note GlobalMirror=False, RegistrationType and Registration are set) after modifications:
 
-  ```
-<OpenNI>
+    ```
+    <OpenNI>
 	<Licenses>
 	</Licenses>
 	<Log writeToConsole="false" writeToFile="false">
@@ -323,43 +323,44 @@ $ cd build
 		</Node>
 		<Node type="Image" stopOnError="false" />
 	</ProductionNodes>
-</OpenNI>
-```
+    </OpenNI>
+    ```
 
 ### Image is mirrored
- * From version 0.8.5, you can check option "Mirroring" under the Source panel in the Preferences dialog.
+* From version 0.8.5, you can check option "Mirroring" under the Source panel in the Preferences dialog.
 
 ### Low performance of ASUS Xtion with OpenNI2 on USB3
- * If the Xtion is not detected on USB3: try [updating the firmware](https://my.artec3d.com/kb/upgrading_asus_firmware) of the Xtion.
- * If the Xtion is connected on an USB3 and there is a very low acquisition performance, try [this](https://my.artec3d.com/kb/ps1080) by editing the `PS1080.ini` file located in OpenNI2 installation folder (if RTAB-Map is installed with binaries, the file is in `bin/OpenNI2/Drivers/PS1080.ini`). Uncomment lines:
+* If the Xtion is not detected on USB3: try [updating the firmware](https://my.artec3d.com/kb/upgrading_asus_firmware) of the Xtion.
+* If the Xtion is connected on an USB3 and there is a very low acquisition performance, try [this](https://my.artec3d.com/kb/ps1080) by editing the `PS1080.ini` file located in OpenNI2 installation folder (if RTAB-Map is installed with binaries, the file is in `bin/OpenNI2/Drivers/PS1080.ini`). Uncomment lines:
 
-  ```
-USB interface=2 (line 28)
-Input format=1 (line 50)
-Input format=5 (line 117)
-```
-On Windows, you can also just uncomment `Input format=1`.
+    ```
+    USB interface=2 (line 28)
+    Input format=1 (line 50)
+    Input format=5 (line 117)
+    ```
+    On Windows, you can also just uncomment `Input format=1`.
 
 <a name="uninstall"/>
-## Uninstall
+
+# Uninstall
 
 <a name="uubuntu"/>
 
-### Ubuntu (or built from source)
- 1. Remove the RTAB-Map's source directory.
- 2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
- 3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
+## Ubuntu (or built from source)
+1. Remove the RTAB-Map's source directory.
+2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
+3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="umacosx"/>
 
-### Mac OS X (standalone)
- 1. Drag-and-drop the application in the trash.
- 2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
- 3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
+## Mac OS X (standalone)
+1. Drag-and-drop the application in the trash.
+2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
+3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="uwindows"/>
 
-### Windows (standalone)
- 1. Use the uninstaller provided.
- 2. Remove RTAB-Map's working directory in "User's directory/Documents/RTAB-Map".
- 3. Remove RTAB-Map's configuration file in "User's directory/.rtabmap/rtabmap.ini".
+## Windows (standalone)
+1. Use the uninstaller provided.
+2. Remove RTAB-Map's working directory in "User's directory/Documents/RTAB-Map".
+3. Remove RTAB-Map's configuration file in "User's directory/.rtabmap/rtabmap.ini".

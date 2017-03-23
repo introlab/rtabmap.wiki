@@ -4,28 +4,31 @@ This page shows how to install RTAB-Map on different systems. For previous relea
 
  * [ROS Version](#ros)  
  * [Standalone](#standalone)  
-  * [Ubuntu](#ubuntu)
-  * [Raspberry Pi](#raspberrypi)
-  * [Mac OS X](#macosx)
-  * [Windows](#windows)
-  * [Sensor Issues](#issues)
+     * [Ubuntu](#ubuntu)
+     * [Raspberry Pi](#raspberrypi)
+     * [Mac OS X](#macosx)
+     * [Windows](#windows)
+     * [Sensor Issues](#issues)
  * [Uninstall](#uninstall)
-  * [Ubuntu (or built from source)](#uubuntu)
-  * [Mac OS X (standalone)](#umacosx)
-  * [Windows (standalone)](#uwindows)
+     * [Ubuntu (or built from source)](#uubuntu)
+     * [Mac OS X (standalone)](#umacosx)
+     * [Windows (standalone)](#uwindows)
 
 <a href="https://github.com/introlab/rtabmap/wiki/Installation#ros"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" width="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#ubuntu"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#raspberrypi"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" width ="80"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#macosx"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" width ="100"/></a>  <a href="https://github.com/introlab/rtabmap/wiki/Installation#windows"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" width ="100"/></a> <a href="https://play.google.com/store/apps/details?id=com.introlab.rtabmap"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/tango.png" alt="Google Tango" width ="100"/></a>
 
 ***
 
 <a name="ros"/>
+
 ## ROS version <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ros.png" alt="ROS" height="20"/>
 Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros) for installation instructions.
 
 <a name="standalone"/>
+
 ## Standalone version
 
 <a name="ubuntu"/>
+
 ### Ubuntu <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ubuntu.png" alt="Ubuntu" height="20"/>
 
 #### If ROS is already installed
@@ -136,6 +139,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
   * **Do not expect high frame rate on Raspberry Pi**, you may have to move slowly the camera. For example on RPi3, we can have around **5-6 Hz odometry** frame rate [by tuning some parameters](http://official-rtab-map-forum.67519.x6.nabble.com/RGB-D-SLAM-example-on-ROS-and-Raspberry-Pi-3-td1250.html).
 
 <a name="macosx"/>
+
 ### Mac OS X <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/apple.png" alt="Mac OS X" height="20"/> 
 #### Binaries
  * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
@@ -198,6 +202,7 @@ $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
 
 
 <a name="windows"/>
+
 ### Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 
 #### Win64 Binaries
@@ -285,6 +290,7 @@ $ cd build
  10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="issues"/>
+
 ## Issues
 
 ### Depth not registered to RGB
@@ -338,18 +344,21 @@ On Windows, you can also just uncomment `Input format=1`.
 ## Uninstall
 
 <a name="uubuntu"/>
+
 ### Ubuntu (or built from source)
  1. Remove the RTAB-Map's source directory.
  2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
  3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="umacosx"/>
+
 ### Mac OS X (standalone)
  1. Drag-and-drop the application in the trash.
  2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
  3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="uwindows"/>
+
 ### Windows (standalone)
  1. Use the uninstaller provided.
  2. Remove RTAB-Map's working directory in "User's directory/Documents/RTAB-Map".

@@ -5,6 +5,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
  * [ROS Version](#ros)  
  * [Standalone](#standalone)  
      * [Ubuntu](#ubuntu)
+     * [Docker](#docker)
      * [Raspberry Pi](#raspberrypi)
      * [Mac OS X](#macosx)
      * [Windows](#windows)
@@ -104,6 +105,30 @@ $ cmake ..
 $ make -j4
 $ sudo make install
 ```
+
+<a name="docker"/>
+
+## Docker
+
+* RTAB-Map Desktop (ubuntu 16.04)
+    ```bash
+  $ docker pull introlab3it/rtabmap:latest
+  $ docker run --rm -it introlab3it/rtabmap
+  # Inside image:
+  $ rtabmap
+     ```
+
+    * TODO: Try it with redirecting GUI to host computer. Also test if we can actually use a usb device (Kinect) from docker.
+
+* RTAB-Map Tango
+    ```bash
+  $ docker pull introlab3it/rtabmap:tango
+  $ docker run --name=rtabmap-tango introlab3it/rtabmap:tango
+  $ docker cp rtabmap-tango:/root/rtabmap-tango/build/app/android/bin/RTABMap-debug.apk .
+  $ docker rm rtabmap-tango # cleanup container
+  $ adb install -r RTABMap-debug.apk
+     ```
+    * Note that if we can redirect USB to docker, we could do `adb install` directly from the folder inside docker (which has already adb installed) instead of copying to host.
 
 <a name="raspberrypi"/>
 

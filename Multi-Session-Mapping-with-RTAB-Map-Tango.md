@@ -1,0 +1,46 @@
+## Introduction
+This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Map Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap). The same approach would apply with databases taken with RTAB-Map Desktop and `rtabmap_ros`. 
+
+## Steps
+1. Scanning tips:
+    * Avoid scanning mirrors: try to scan the contour but not directly in it to avoid surfaces behind the mirror added to map (e.g., in the room behind the mirror). However, if you forget or it is hard to do because of the environment layout, it is still possible to manually remove them afterward (as shown in next steps).
+    * Merging anchors: to be able to merge automatically maps, loop closures should be detected between them. For example, try to start the new scan with the same point of view in front of a location mapped in previous scan. Use a location that have a lot of discriminative visual features under 4 meters, which we will refer as an "anchor location". For example, paintings or billboards on the walls are good anchors. A least one anchor should be revisited in new sessions to be able to merge them with a previous one. 
+        * A way to find good anchors after pausing a session is to activate `Localization Mode`, then try to localize on the map currently loaded. When loop closures are detected with a lot of inliers (>100), that location is a good anchor. You can then reset the map, uncheck `Localization Mode` and start a new map from this location. When starting the new map, wait 5 seconds looking the anchor location, so that you will be sure that when merging the databases in the next steps, a loop closure will be found (sometimes the detector needs a couple of consecutive images of the same location to increase the loop closure hypotheses).
+
+2. In this example, we scanned four databases using the scanning tips above. They can be downloaded here: MultiSessionTango.zip
+    * `chalet1.db` (314 MB)
+    * `chalet2.db` (68 MB)
+    * `chalet3.db` (84 MB)
+    * `chalet4.db` (35 MB)
+
+3. Get parameters from the mapping session. Open RTAB-Map Desktop and click on "File->Open database...". Answer "Yes" to use parameters from the database, click "Cancel" to not download map, then click "File->Close database" to close the database. Now we have RTAB-Map Desktop set with the same parameters used to map on Tango. You can do "ctrl-s" to save the current parameters.
+
+4. Remove any mirrors before re-processing the databases. At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror in the bathroom. Here is how we can manually remove it from the 3D map. Click on "Tools->Edit Database..." and select `chalet1.db`, then [Database Viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) should open. Open the 3D View panel (View->3D View) to help seeing the 3D points behind the mirror. Using the first slider, move to image with ID=10. 
+    * Right-click on the corresponding image, then select "Show depth". We can see that there are depth values on the mirror:
+    * Click on "Edit->Edit depth image...", this will open this dialog:
+    * We can left click and move the mouse to clear depth values on the mirror. To go faster and be more precise on the edges, right-click on some depth values in the mirror, then select "Remove Cluster". This will remove depth values linked to one clicked: (image1-rightclick, image2-result)
+    * Remove the remaining pixels with left click, then click Save to apply. Do the same for all images between 5 and 15 (where the mirror is visible), then close Database Viewer.
+
+5. Processing the databases. Open Preferences dialog and go to Source panel. Select `Database` for the "Source Type" and set input rate to 5 Hz. Go down to select the databases.
+    * Click on the "..." button to open the file dialog, then select the four databases and click ok:
+    * Click "Yes" to use odometry from database.
+    * click "Yes" to process all frames.
+    * Make sure that in the Database path line that they are in the correct order, if not just edit the line.
+    * Uncheck "Use database stamps as input rate." so that we use our 5 Hz previously set, otherwise the input rate will be the same as the acquisition (e.g., 1 Hz).
+
+6. In Preferences->3D rendering, make sure "Show 3D clouds" is selected under Map column, set decimation to 3 and set Noise filtering radius to 0.05 m with 2 min neighbors. The last parameter will filter spurious points in the generated clouds.
+
+7. Close Preferences, do "File->New Database..." and click Start.
+
+8. When mapping of the four databases is finished, press stop and you should see the four maps merged together. 
+    * (Optional) To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and SBA, then click "Ok". Wait until the process has finished.
+
+9. Create the mesh. Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save".
+
+10. Wait a couple of minutes then you will be able to save the OBJ.
+
+## Other examples
+The following examples are single session mapping, but have very similar workflow than shown in this tutorial to re-process the database. In these cases, the databases have been re-processed with different parameters to get more loop closures than with the default parameters.
+1. [Indoor/Office](http://official-rtab-map-forum.67519.x6.nabble.com/Adding-more-loop-detection-in-post-processing-td2643.html)
+
+2. [Outdoor/Forest](http://official-rtab-map-forum.67519.x6.nabble.com/Scan-app-gt-import-optimize-PC-gt-export-td2634.html)

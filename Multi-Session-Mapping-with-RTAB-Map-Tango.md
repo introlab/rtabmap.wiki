@@ -30,12 +30,12 @@ This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Ma
 
 6. In Preferences->3D rendering, make sure "Show 3D clouds" is selected under Map column, set decimation to 3 and set Noise filtering radius to 0.05 m with 2 min neighbors. The last parameter will filter spurious points in the generated clouds.
 
-7. Close Preferences, do "File->New Database..." and click Start.
+7. Close Preferences, do "File->New Database..." and click Start. You should see something like in this video:
 
 8. When mapping of the four databases is finished, press stop and you should see the four maps merged together. 
     * (Optional) To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and SBA, then click "Ok". Wait until the process has finished.
 
-9. Create the mesh. Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save".
+9. Create the mesh. Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save". If you prefer exporting the point cloud and create the mesh (and texturing) with another software, you can see the [Export Rasters Layer to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab) tutorial.
 
 10. Wait a couple of minutes then you will be able to save the OBJ.
 

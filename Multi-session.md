@@ -1,4 +1,4 @@
-We will process consecutively five input databases that contain data taken from a robot during five mapping sessions. Databases at 1 Hz (smaller size) are provided with the respective RTAB-Map settings file. The databases were created from the ROS bags on [ROS](http://wiki.ros.org/rtabmap_ros#Multi-session_mapping) page by using [data_recorder](http://wiki.ros.org/rtabmap_ros#data_recorder) node.
+We will process consecutively five input databases that contain data taken from a robot during five mapping sessions. Databases at 1 Hz (smaller size) are provided with the respective RTAB-Map settings file. The databases were created from the ROS bags on [ROS](http://wiki.ros.org/rtabmap_ros#Multi-session_mapping) page by using [data_recorder](http://wiki.ros.org/rtabmap_ros#data_recorder) node. See this paper for details: "[Online Global Loop Closure Detection for Large-Scale Multi-Session Graph-Based SLAM](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/eb/Labbe14-IROS.pdf)".
 
 [[doc/Tutorials/MultiSession/3.png]]
 

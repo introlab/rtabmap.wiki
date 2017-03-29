@@ -21,18 +21,18 @@ This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Ma
     * We can left click and move the mouse to clear depth values on the mirror. To go faster and be more precise on the edges, right-click on some depth values in the mirror, then select "Remove Cluster". This will remove depth values linked to one clicked: (image1-rightclick, image2-result)
     * Remove the remaining pixels with left click, then click Save to apply. Do the same for all images between 5 and 15 (where the mirror is visible), then close Database Viewer.
 
-5. Processing the databases. Open Preferences dialog and go to Source panel. Select `Database` for the "Source Type" and set input rate to 5 Hz. Go down to select the databases.
-    * Click on the "..." button to open the file dialog, then select the four databases and click ok:
+5. Processing the databases. Open Preferences dialog and go to Source panel. Select `Database` for the "Source Type" and set input rate to 5 Hz. Go down under "Database" section to select the databases.
+    * Click on the "..." button to open the file dialog, then select the four databases and click Open:
     * Click "Yes" to use odometry from database.
     * click "Yes" to process all frames.
-    * Make sure that in the Database path line that they are in the correct order, if not just edit the line.
-    * Uncheck "Use database stamps as input rate." so that we use our 5 Hz previously set, otherwise the input rate will be the same as the acquisition (e.g., 1 Hz).
+    * Make sure that in the Database path line that they are in the correct order (latest RTAB-Map version should be ordered), if not just edit the line.
+    * Uncheck "Use database stamps as input rate." so that we use our 5 Hz previously set (to process datasets faster than real-time), otherwise the input rate will be the same as the acquisition (e.g., 1 Hz).
 
-6. In Preferences->3D rendering, make sure "Show 3D clouds" is selected under Map column, set decimation to 3 and set Noise filtering radius to 0.05 m with 2 min neighbors. The last parameter will filter spurious points in the generated clouds.
+6. In Preferences->3D rendering, make sure "Show 3D clouds" is selected under Map column, set decimation to 3 and set Noise filtering radius to `0.05 m` with `2` minimum neighbors. The last parameter will filter spurious points in the generated clouds.
 
-7. Close Preferences, do "File->New Database..." and click Start. You should see something like in this video:
+7. Click "Ok" to close Preferences dialog, do "File->New Database..." and click Start. You should see something like in this video:
 
-8. When mapping of the four databases is finished, press stop and you should see the four maps merged together. 
+8. When mapping the four databases is finished, press stop and you should see the four maps merged together. 
     * (Optional) To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and SBA, then click "Ok". Wait until the process has finished.
 
 9. Create the mesh. Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save". If you prefer exporting the point cloud and create the mesh (and texturing) with another software, you can see the [Export Rasters Layer to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab) tutorial.

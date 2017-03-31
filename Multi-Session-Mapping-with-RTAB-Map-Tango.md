@@ -4,10 +4,10 @@ This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Ma
 ## Steps
 1. Scanning tips:
     * Avoid scanning mirrors: try to scan the contour but not directly in it to avoid surfaces behind the mirror added to map (e.g., in the room behind the mirror). However, if you forget or it is hard to do because of the environment layout, it is still possible to manually remove them afterward (as shown in next steps).
-    * Merging anchors: to be able to merge automatically maps, loop closures should be detected between them. For example, try to start the new scan with the same point of view in front of a location mapped in previous scan. Use a location that have a lot of discriminative visual features under 4 meters, which we will refer as an "anchor location". For example, paintings or billboards on the walls are good anchors. A least one anchor should be revisited in new sessions to be able to merge them with a previous one. 
+    * Anchors: to be able to merge automatically maps, loop closures should be detected between them. For example, try to start the new scan with the same point of view in front of a location mapped in previous scan. Use a location that have a lot of discriminative visual features under 4 meters, which we will refer as an "anchor location". For example, paintings or billboards on the walls are good anchors. A least one anchor should be revisited in new sessions to be able to merge them with a previous one. 
         * A way to find good anchors after pausing a session is to activate `Localization Mode`, then try to localize on the map currently loaded. When loop closures are detected with a lot of inliers (>100), that location is a good anchor. You can then reset the map, uncheck `Localization Mode` and start a new map from this location. When starting the new map, wait 5 seconds looking the anchor location, so that you will be sure that when merging the databases in the next steps, a loop closure will be found (sometimes the detector needs a couple of consecutive images of the same location to increase the loop closure hypotheses).
 
-2. In this example, we scanned four databases using the scanning tips above. They can be downloaded here: MultiSessionTango.zip
+2. In this example, we scanned four databases using the scanning tips above. They can be downloaded here: [MultiSessionTango.zip](https://drive.google.com/open?id=0B46akLGdg-uaY2luSFA0LUptTTg)
     * `chalet1.db` (314 MB)
     * `chalet2.db` (68 MB)
     * `chalet3.db` (84 MB)
@@ -33,7 +33,7 @@ This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Ma
 7. Click "Ok" to close Preferences dialog, do "File->New Database..." and click Start. You should see something like in this video:
 
 8. When mapping the four databases is finished, press stop and you should see the four maps merged together. 
-    * (Optional) To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and SBA, then click "Ok". Wait until the process has finished.
+    * (Optional) To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures, then click "Ok". Wait until the process has finished.
 
 9. Create the mesh. Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save". If you prefer exporting the point cloud and create the mesh (and texturing) with another software, you can see the [Export Rasters Layer to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab) tutorial.
 

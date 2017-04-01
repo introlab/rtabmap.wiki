@@ -18,10 +18,10 @@ In this example, we scanned four databases using the scanning tips above. They c
 * `chalet3.db` (84 MB)
 * `chalet4.db` (35 MB)
 
-### 3. Get parameters from the mapping session. 
+### 3. Get parameters used from the databases 
 Open [RTAB-Map Desktop](https://github.com/introlab/rtabmap/releases) and click on "File->Open database...". Answer "Yes" to use parameters from the database, click "Cancel" to not download map, then click "File->Close database" to close the database. Now we have RTAB-Map Desktop set with the same parameters used to map on Tango. You can do "ctrl-s" to save the current parameters.
 
-### 4. (Optional) Remove any mirrors before re-processing the databases. 
+### 4. (Optional) Remove any mirrors before re-processing the databases
 At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror in the bathroom. Here is how we can manually remove it from the 3D map. Click on "Tools->Edit Database..." and select `chalet1.db`, then [Database Viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) should open. Open the 3D View panel (View->3D View) to help seeing the 3D points behind the mirror. Using the first slider, move to image with ID=10. 
 * Right-click on the corresponding image, then select "Show depth". We can see that there are depth values on the mirror:
 
@@ -35,7 +35,7 @@ At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror 
 
     [[doc/Tutorials/MultiSessionTango/resultEditDepth.jpeg]]
 
-### 5. Processing the databases. 
+### 5. Processing the databases 
 Open Preferences dialog and go to Source panel. Select `Database` for the "Source Type" and set input rate to 5 Hz. Go down under "Database" section to select the databases.
 * Click on the "..." button to open the file dialog, then select the four databases and click Open:
 
@@ -52,7 +52,7 @@ Open Preferences dialog and go to Source panel. Select `Database` for the "Sourc
 ### 6. (Optional )Post-Processing
 To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and/or SBA, then click "Ok". Wait until the process has finished.
 
-### 7. Export the mesh. 
+### 7. Export the mesh 
 Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save". If you prefer exporting the point cloud and create the mesh (and texturing) with another software, you can see the [Export Rasters Layer to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab) tutorial. Wait a couple of minutes then you will be able to save the OBJ.
     [[doc/Tutorials/MultiSessionTango/export.jpg]]
     [[doc/Tutorials/MultiSessionTango/mesh.jpg]]

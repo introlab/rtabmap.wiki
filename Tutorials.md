@@ -34,6 +34,10 @@ Tutorials of RTAB-Map. Installation instructions can be found [here](https://git
 
     <a href="https://github.com/introlab/rtabmap/wiki/Multi-session"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/MultiSession/3.png" alt="Multi-session mapping" width="400">
 
+### Multi-session mapping with RTAB-Map Tango
+* This tutorial shows how to merge multiple scans taken with [RTAB-Map Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap&hl=en).
+    <a href="https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/MultiSessionTango/mesh.jpg" alt="Multi-session mapping Tango" width="400">
+
 ### Appearance-based loop closure detection
 * This simple example shows how to process your own data set (images-only) with RTAB-Map.
 

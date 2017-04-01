@@ -48,6 +48,8 @@ Open Preferences dialog and go to Source panel. Select `Database` for the "Sourc
 * Uncheck "Use database stamps as input rate." so that we use our 5 Hz previously set (to process datasets faster than real-time), otherwise the input rate will be the same as the acquisition (e.g., 1 Hz).
 * In Preferences->3D rendering, make sure "Show 3D clouds" is selected under Map column, set decimation to 3 and set Noise filtering radius to `0.05 m` with `2` minimum neighbors. The last parameter will filter spurious points in the generated clouds.
 * Click "Ok" to close Preferences dialog, do "File->New Database..." and click Start. You should see something like in this video:
+    <a href="https://www.youtube.com/edit?video_id=71eRxTc1DaU" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/MultiSessionTango/youtube.jpg"
+ alt="video" title="video"/></a>
 * When mapping the four databases is finished, press stop and you should see the four maps merged together. 
 
 ### 6. (Optional) Post-Processing

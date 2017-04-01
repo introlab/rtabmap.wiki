@@ -22,8 +22,8 @@ In this example, we scanned four databases using the scanning tips above. They c
 ### 3. Get parameters used from the databases 
 Open [RTAB-Map Desktop](https://github.com/introlab/rtabmap/releases) and click on "File->Open database...". Answer "Yes" to use parameters from the database, click "Cancel" to not download map, then click "File->Close database" to close the database. Now we have RTAB-Map Desktop set with the same parameters used to map on Tango. You can do "ctrl-s" to save the current parameters.
 
-### 4. (Optional, **only with version >=0.12.4**) Remove any mirrors before re-processing the databases
-At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror in the bathroom. Here is how we can manually remove it from the 3D map. Click on "Tools->Edit Database..." and select `chalet1.db`, then [Database Viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) should open. Open the 3D View panel (View->3D View) to help seeing the 3D points behind the mirror. Using the first slider, move to image with ID=10. 
+### 4. (Optional) Remove any mirrors before re-processing the databases
+(**Version >=0.12.4 required**) At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror in the bathroom. Here is how we can manually remove it from the 3D map. Click on "Tools->Edit Database..." and select `chalet1.db`, then [Database Viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) should open. Open the 3D View panel (View->3D View) to help seeing the 3D points behind the mirror. Using the first slider, move to image with ID=10. 
 * Right-click on the corresponding image, then select "Show depth". We can see that there are depth values on the mirror:
 
     [[doc/Tutorials/MultiSessionTango/showDepth.jpeg]]

@@ -17,15 +17,22 @@ This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Ma
 
 4. (Optional) Remove any mirrors before re-processing the databases. At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror in the bathroom. Here is how we can manually remove it from the 3D map. Click on "Tools->Edit Database..." and select `chalet1.db`, then [Database Viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) should open. Open the 3D View panel (View->3D View) to help seeing the 3D points behind the mirror. Using the first slider, move to image with ID=10. 
     * Right-click on the corresponding image, then select "Show depth". We can see that there are depth values on the mirror:
+
         [[doc/Tutorials/MultiSessionTango/showDepth.jpeg]]
+
     * Click on "Edit->Edit depth image...", a dialog should open. We can left click and move the mouse to clear depth values on the mirror. To go faster and be more precise on the edges, right-click on some depth values in the mirror, then select "Remove Cluster". This will remove depth values linked to one clicked: 
+
         [[doc/Tutorials/MultiSessionTango/removeCluster.jpeg]][[doc/Tutorials/MultiSessionTango/clusterRemoved.jpeg]]
+
     * Remove the remaining pixels with left click, then click Save to apply. Do the same for all images between 5 and 15 (where the mirror is visible), then close Database Viewer.
+
         [[doc/Tutorials/MultiSessionTango/resultEditDepth.jpeg]]
 
 5. Processing the databases. Open Preferences dialog and go to Source panel. Select `Database` for the "Source Type" and set input rate to 5 Hz. Go down under "Database" section to select the databases.
     * Click on the "..." button to open the file dialog, then select the four databases and click Open:
+
         [[doc/Tutorials/MultiSessionTango/openDatabases.jpeg]]
+
     * Click "Yes" to use odometry from database.
     * click "Yes" to process all frames.
     * Make sure that in the Database path line that they are in the correct order (latest RTAB-Map version should be ordered), if not just edit the line.

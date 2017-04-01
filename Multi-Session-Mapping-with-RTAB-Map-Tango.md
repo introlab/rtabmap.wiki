@@ -1,8 +1,6 @@
 ## Introduction
 This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Map Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap). The same approach would apply with databases taken with RTAB-Map Desktop and `rtabmap_ros`. To see a multi-session example from data captured on a robot, see the original [Multi-Session tutorial](https://github.com/introlab/rtabmap/wiki/Multi-session). 
 
-**Version >=0.12.4 required**
-
 [[doc/Tutorials/MultiSessionTango/cloud.jpg]]
 [[doc/Tutorials/MultiSessionTango/cloudSessionColor.jpg]]
 
@@ -24,7 +22,7 @@ In this example, we scanned four databases using the scanning tips above. They c
 ### 3. Get parameters used from the databases 
 Open [RTAB-Map Desktop](https://github.com/introlab/rtabmap/releases) and click on "File->Open database...". Answer "Yes" to use parameters from the database, click "Cancel" to not download map, then click "File->Close database" to close the database. Now we have RTAB-Map Desktop set with the same parameters used to map on Tango. You can do "ctrl-s" to save the current parameters.
 
-### 4. (Optional) Remove any mirrors before re-processing the databases
+### 4. (Optional, **only with version >=0.12.4**) Remove any mirrors before re-processing the databases
 At the beginning of the first scan (`chalet1.db`), I forgot to avoid the mirror in the bathroom. Here is how we can manually remove it from the 3D map. Click on "Tools->Edit Database..." and select `chalet1.db`, then [Database Viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) should open. Open the 3D View panel (View->3D View) to help seeing the 3D points behind the mirror. Using the first slider, move to image with ID=10. 
 * Right-click on the corresponding image, then select "Show depth". We can see that there are depth values on the mirror:
 
@@ -46,17 +44,17 @@ Open Preferences dialog and go to Source panel. Select `Database` for the "Sourc
 
 * Click "Yes" to use odometry from database.
 * click "Yes" to process all frames.
-* Make sure that in the Database path line that they are in the correct order (latest RTAB-Map version should be ordered), if not just edit the line.
+* Make sure that in the Database path line that they are in the correct order (latest RTAB-Map version >=0.12.4 should be ordered), if not just edit the line.
 * Uncheck "Use database stamps as input rate." so that we use our 5 Hz previously set (to process datasets faster than real-time), otherwise the input rate will be the same as the acquisition (e.g., 1 Hz).
 * In Preferences->3D rendering, make sure "Show 3D clouds" is selected under Map column, set decimation to 3 and set Noise filtering radius to `0.05 m` with `2` minimum neighbors. The last parameter will filter spurious points in the generated clouds.
 * Click "Ok" to close Preferences dialog, do "File->New Database..." and click Start. You should see something like in this video:
 * When mapping the four databases is finished, press stop and you should see the four maps merged together. 
 
-### 6. (Optional )Post-Processing
+### 6. (Optional) Post-Processing
 To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and/or SBA, then click "Ok". Wait until the process has finished.
 
 ### 7. Export the mesh 
-Click "File->Export 3D clouds..." and setup the panel as the following screenshot and click "Save". If you prefer exporting the point cloud and create the mesh (and texturing) with another software, you can see the [Export Rasters Layer to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab) tutorial. Wait a couple of minutes then you will be able to save the OBJ.
+Click "File->Export 3D clouds..." and setup the panel as the following screenshot (taken from version 0.12.4) and click "Save". If you prefer exporting the point cloud and create the mesh (and texturing) with another software, you can see the [Export Rasters Layer to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab) tutorial. Wait a couple of minutes then you will be able to save the OBJ. 
     [[doc/Tutorials/MultiSessionTango/export.jpg]]
     [[doc/Tutorials/MultiSessionTango/mesh.jpg]]
 

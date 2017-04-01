@@ -13,6 +13,7 @@
     * [Depth Calibration](https://github.com/introlab/rtabmap/wiki/Depth-Calibration)
     * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)
     * [Multi-session](https://github.com/introlab/rtabmap/wiki/Multi-session)
+    * [Multi-session Tango](https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango)
     * [Loop closure detection](https://github.com/introlab/rtabmap/wiki/Loop-closure-detection)
     * [Benchmark](https://github.com/introlab/rtabmap/wiki/Benchmark)
     * [Plot statistics](https://github.com/introlab/rtabmap/wiki/Plot-statistics)

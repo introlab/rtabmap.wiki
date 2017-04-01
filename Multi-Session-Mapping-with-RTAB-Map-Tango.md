@@ -1,7 +1,7 @@
 ## Introduction
 This tutorial shows how to merge multiple RTAB-Map databases taken with [RTAB-Map Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap). The same approach would apply with databases taken with RTAB-Map Desktop and `rtabmap_ros`. To see a multi-session example from data captured on a robot, see the original [Multi-Session tutorial](https://github.com/introlab/rtabmap/wiki/Multi-session). 
 
-**>=0.12.4 required**
+**Version >=0.12.4 required**
 
 [[doc/Tutorials/MultiSessionTango/cloud.jpg]]
 [[doc/Tutorials/MultiSessionTango/cloudSessionColor.jpg]]

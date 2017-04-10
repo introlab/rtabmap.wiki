@@ -4,6 +4,9 @@ The goal of this tutorial is to export a low resolution mesh and cameras to [Mes
 ![Door without texture](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/door_no_tex.jpeg)
 ![Door with texture](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/door_tex.jpeg)
 
+Here is an example of meshing with MeshLab without texturing:
+https://www.youtube.com/watch?v=N3YlncWbMto
+
 ## Export to MeshLab
 
 1. Download this database: [2loops_workspace_3IT.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/2loops_workspace_3IT.db)

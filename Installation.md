@@ -166,13 +166,13 @@ $ sudo make install
             1. Copy file on host computer then install it with `adb` from there:
                 ```bash
                 $ docker run --name=rtabmap-tango introlab3it/rtabmap:tango
-                $ docker cp rtabmap-tango:/root/rtabmap-tango/build/app/android/bin/RTABMap-debug.apk .
+                $ docker cp rtabmap-tango:/root/rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk .
                 $ docker rm rtabmap-tango # cleanup container
                 $ adb install -r RTABMap-debug.apk
                 ```
             2. Call `adb` from container:
                 ```bash
-                $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rabmap:tango adb install -r RTABMap-debug.apk
+                $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
                 ```
 
 <a name="raspberrypi"/>

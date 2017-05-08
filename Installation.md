@@ -162,6 +162,7 @@ $ sudo make install
         ```bash
         $ docker pull introlab3it/rtabmap:tango
         ```
+        Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
         * Install APK, 2 choices:
             1. Copy file on host computer then install it with `adb` from there:
                 ```bash

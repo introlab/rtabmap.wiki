@@ -173,7 +173,7 @@ $ sudo make install
                 ```
             2. Call `adb` from container:
                 ```bash
-                $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+                $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
                 ```
 
 <a name="raspberrypi"/>

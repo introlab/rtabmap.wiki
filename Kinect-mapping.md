@@ -68,7 +68,7 @@ Tutorial about mapping an environment using a hand-held Kinect.
 
     1. Featureless environments: white walls, uniform texture, dark areas, etc. Without enough features, odometry cannot be computed. Odometry quality would be over 100 for environments with enough visual features.
     2. "Empty space" environments: For sensors like the Kinect, good features are within around 0.4 to 4 meters of the sensor. For example, if you point the sensor over a clear area where there are no objects under 4 meters, there are good chances that the odometry will lose tracking.
-    3. Too fast camera motion: If the camera is moved too fast, there will be less features to match between successive frames.
+    3. Too fast camera motion for the framerate: If the camera is moved too fast, there will be less features to match between successive frames. RGB images can be also blurry depending of the camera, which decrease again the number of good visual matches between frames.
     4. A misalignment between the depth and RGB images: If the depth of the visual features is wrong, this would have a negative impact on the odometry. Make sure that depth images are correctly registered to RGB images like [here](https://github.com/introlab/rtabmap/wiki/Installation#depth-not-registered-to-rgb). 
 
 * To recover from lost odometry, replace the camera where it failed to compute the odometry: the camera pose may be tracked again (the RED background disappears) and the mapping should continue. If you always lose odometry at the same place in your environment, try to add texture/objects to the scene to add more visual features to track. If you have a textured ground, you could tilt a little the camera to be able to track visual features from the ground.

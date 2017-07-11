@@ -298,7 +298,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source
-Example for NMake (Visual Studio 2010)
+Example for Visual Studio (here 2010 is used as example)
 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
     * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
 2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.

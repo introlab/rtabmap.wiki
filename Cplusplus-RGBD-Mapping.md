@@ -30,44 +30,30 @@ Files:
 In your `CMakeLists.txt`:
  ```cmake
 cmake_minimum_required(VERSION 2.8)
+PROJECT( MyProject )
 
-IF(DEFINED PROJECT_NAME)
-   set(internal TRUE)
-ENDIF(DEFINED PROJECT_NAME)
+FIND_PACKAGE(RTABMap REQUIRED)
+FIND_PACKAGE(OpenCV REQUIRED)
+FIND_PACKAGE(PCL 1.7 REQUIRED)
 
-if(internal)
-	# inside rtabmap project (see below for external build)
-	SET(RTABMap_INCLUDE_DIRS 
-	    ${PROJECT_SOURCE_DIR}/utilite/include
-		${PROJECT_SOURCE_DIR}/corelib/include
-		${PROJECT_SOURCE_DIR}/guilib/include
-	)
-	SET(RTABMap_LIBRARIES 
-	    rtabmap_core
-		rtabmap_gui
-		rtabmap_utilite
-	)  
-else()
-	# external build
-	PROJECT( MyProject )
-	
-	FIND_PACKAGE(RTABMap REQUIRED)
-	FIND_PACKAGE(OpenCV REQUIRED)
-	FIND_PACKAGE(PCL 1.7 REQUIRED)
-	
-	# Find Qt5 first
-	FIND_PACKAGE(Qt5 COMPONENTS Widgets Core Gui Svg QUIET)
-    	IF(NOT Qt5_FOUND)
-       		FIND_PACKAGE(Qt4 COMPONENTS QtCore QtGui QtSvg)
-    	ENDIF(NOT Qt5_FOUND)
+# Find Qt5 first
+FIND_PACKAGE(Qt5 COMPONENTS Widgets Core Gui Svg QUIET)
+IF(NOT Qt5_FOUND)
+   FIND_PACKAGE(Qt4 COMPONENTS QtCore QtGui QtSvg)
+ENDIF(NOT Qt5_FOUND)
+
+# fix libproj.so not found on Xenial
+if(NOT "${PCL_LIBRARIES}" STREQUAL "")
+   list(REMOVE_ITEM PCL_LIBRARIES "vtkproj4")
 endif()
 
 if(POLICY CMP0020)
-	cmake_policy(SET CMP0020 OLD)
+   cmake_policy(SET CMP0020 OLD)
 endif()
 
+# include directories
 SET(INCLUDE_DIRS
-	${RTABMap_INCLUDE_DIRS}
+    ${RTABMap_INCLUDE_DIRS}
     ${OpenCV_INCLUDE_DIRS}
     ${PCL_INCLUDE_DIRS}
 )
@@ -76,14 +62,15 @@ IF(QT4_FOUND)
     INCLUDE(${QT_USE_FILE})
 ENDIF(QT4_FOUND)
 
-SET(LIBRARIES
-	${RTABMap_LIBRARIES}
-	${OpenCV_LIBRARIES}
-	${QT_LIBRARIES} 
-	${PCL_LIBRARIES}
-)
-
 INCLUDE_DIRECTORIES(${INCLUDE_DIRS})
+
+# libraries
+SET(LIBRARIES
+    ${RTABMap_LIBRARIES}
+    ${OpenCV_LIBRARIES}
+    ${QT_LIBRARIES} 
+    ${PCL_LIBRARIES}
+)
 
 IF(QT4_FOUND)
     QT4_WRAP_CPP(moc_srcs MapBuilder.h)
@@ -94,11 +81,6 @@ ENDIF()
 ADD_EXECUTABLE(rgbd_mapping main.cpp ${moc_srcs})
   
 TARGET_LINK_LIBRARIES(rgbd_mapping ${LIBRARIES})
-
-if(internal)
-  SET_TARGET_PROPERTIES( rgbd_mapping 
-    PROPERTIES OUTPUT_NAME ${PROJECT_PREFIX}-rgbd_mapping)
-endif(internal)
 
 ```
 
@@ -118,6 +100,7 @@ The `main.cpp`
 #include <stdio.h>
 #include <pcl/io/pcd_io.h>
 #include <pcl/io/ply_io.h>
+#include <pcl/filters/filter.h>
 
 #include "MapBuilder.h"
 
@@ -218,7 +201,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with RealSense support...");
 			exit(-1);
 		}
-		camera = new CameraRealSense(0, 0, 0, 0, opticalRotation);
+		camera = new CameraRealSense(0, 0, 0, false, 0, opticalRotation);
 	}
 	else
 	{
@@ -296,8 +279,14 @@ int main(int argc, char * argv[])
 				node.sensorData(),
 				4,           // image decimation before creating the clouds
 				4.0f,        // maximum depth of the cloud
-				0.01f);  // Voxel grid filtering
-		*cloud += *util3d::transformPointCloud(tmp, iter->second); // transform the point cloud to its pose
+				0.0f);
+		pcl::PointCloud<pcl::PointXYZRGB>::Ptr tmpNoNaN(new pcl::PointCloud<pcl::PointXYZRGB>);
+		std::vector<int> index;
+		pcl::removeNaNFromPointCloud(*tmp, *tmpNoNaN, index);
+		if(!tmpNoNaN->empty())
+		{
+			*cloud += *util3d::transformPointCloud(tmpNoNaN, iter->second); // transform the point cloud to its pose
+		}
 	}
 	if(cloud->size())
 	{
@@ -323,6 +312,8 @@ int main(int argc, char * argv[])
 	{
 		printf("Saving rtabmap_trajectory.txt... failed!\n");
 	}
+
+	rtabmap->close(false);
 
 	return 0;
 }
@@ -555,7 +546,7 @@ protected slots:
 		processingStatistics_ = false;
 	}
 
-	virtual void handleEvent(UEvent * event)
+	virtual bool handleEvent(UEvent * event)
 	{
 		if(event->getClassName().compare("RtabmapEvent") == 0)
 		{
@@ -579,6 +570,7 @@ protected slots:
 				QMetaObject::invokeMethod(this, "processOdometry", Q_ARG(rtabmap::OdometryEvent, *odomEvent));
 			}
 		}
+		return false;
 	}
 
 protected:
@@ -599,7 +591,7 @@ In your directory:
  ```bash
  $ cmake .
  $ make
- $ ./rgbd_example
+ $ ./rgbd_mapping
 ```
 
 You should see a window with the 3D map constructing. If the background turns red, that means that odometry cannot be computed: visit the **Lost Odometry** section on [this page](https://github.com/introlab/rtabmap/wiki/Kinect-mapping) for more information.

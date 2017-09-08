@@ -5,13 +5,20 @@ FIND_PACKAGE(RTABMap REQUIRED)
 FIND_PACKAGE(OpenCV REQUIRED)
 FIND_PACKAGE(PCL 1.7 REQUIRED)
 
-# Use Qt4 or Qt5
-SET(MY_QT_VERSION 4 CACHE STRING "Which Qt version to use")
-IF("${MY_QT_VERSION}" STREQUAL "4")
-    FIND_PACKAGE(Qt4 COMPONENTS QtCore QtGui QtSvg)
-ELSE()
-    FIND_PACKAGE(Qt5 COMPONENTS Widgets Core Gui Svg)
-ENDIF()
+# Find Qt5 first
+FIND_PACKAGE(Qt5 COMPONENTS Widgets Core Gui Svg QUIET)
+IF(NOT Qt5_FOUND)
+   FIND_PACKAGE(Qt4 COMPONENTS QtCore QtGui QtSvg)
+ENDIF(NOT Qt5_FOUND)
+
+# fix libproj.so not found on Xenial
+if(NOT "${PCL_LIBRARIES}" STREQUAL "")
+   list(REMOVE_ITEM PCL_LIBRARIES "vtkproj4")
+endif()
+
+if(POLICY CMP0020)
+   cmake_policy(SET CMP0020 OLD)
+endif()
 
 # include directories
 SET(INCLUDE_DIRS
@@ -20,9 +27,9 @@ SET(INCLUDE_DIRS
     ${PCL_INCLUDE_DIRS}
 )
 
-IF("${MY_QT_VERSION}" STREQUAL "4")
+IF(QT4_FOUND)
     INCLUDE(${QT_USE_FILE})
-ENDIF()
+ENDIF(QT4_FOUND)
 
 INCLUDE_DIRECTORIES(${INCLUDE_DIRS})
 
@@ -34,16 +41,12 @@ SET(LIBRARIES
     ${PCL_LIBRARIES}
 )
 
-# Qt moc
-SET(qt_headers
-    MapBuilder.h
-)
-IF("${MY_QT_VERSION}" STREQUAL "4")
-    QT4_WRAP_CPP(moc_srcs ${qt_headers})
+IF(QT4_FOUND)
+    QT4_WRAP_CPP(moc_srcs MapBuilder.h)
 ELSE()
-    QT5_WRAP_CPP(moc_srcs ${qt_headers})
+    QT5_WRAP_CPP(moc_srcs MapBuilder.h)
 ENDIF()
 
-# app
-ADD_EXECUTABLE(rgbd_example main.cpp ${moc_srcs})
-TARGET_LINK_LIBRARIES(rgbd_example ${LIBRARIES})
+ADD_EXECUTABLE(rgbd_mapping main.cpp ${moc_srcs})
+  
+TARGET_LINK_LIBRARIES(rgbd_mapping ${LIBRARIES})

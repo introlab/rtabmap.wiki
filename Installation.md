@@ -191,7 +191,7 @@ $ cd rtabmap-tango
 $ git pull
 $ eclipse
 ```
-* Build from `rtabmap` c++ project. `rtabmap-android` project is here for convenience to edit Java files.
+* Build from `rtabmap` c++ project. `rtabmap-android` project is here for convenience to edit Java files. To install on the phone:
     ```bash
     $ adb install -r ~/rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
     ```

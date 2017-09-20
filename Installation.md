@@ -179,7 +179,8 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
         $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
 
-##### Tango android development (Eclipse)
+##### Tango Android Development (Eclipse)
+Example from an Ubuntu 16.04 host computer:
 ```bash
 $ docker pull introlab3it/rtabmap:tango-dev
 $ xhost +

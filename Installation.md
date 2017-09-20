@@ -183,10 +183,13 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
 ```bash
 $ docker pull introlab3it/rtabmap:tango-dev
 $ xhost +
-$ docker run --privileged -e "DISPLAY=unix$DISPLAY" -v="/tmp/.X11-unix:/tmp/.X11-unix:rw"  -i -t introlab3it/rtabmap:tango-dev
+$ docker run --privileged -e "DISPLAY=unix$DISPLAY" -v="/tmp/.X11-unix:/tmp/.X11-unix:rw" -v /dev/bus/usb:/dev/bus/usb  -i -t introlab3it/rtabmap:tango-dev
 $ eclipse
 ```
- * Build from `rtabmap` c++ project. `rtabmap-android` project is here for convenience to edit Java files.
+* Build from `rtabmap` c++ project. `rtabmap-android` project is here for convenience to edit Java files.
+    ```bash
+    $ adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+    ```
 
 <a name="raspberrypi"/>
 

@@ -44,7 +44,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
 
     ```bash
     $ cd ~/catkin_ws
-    $ git clone https://github.com/srv/srv_tools src/srv_tool
+    $ git clone https://github.com/srv/srv_tools src/srv_tools
     $ catkin_make
     ```
 2. You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` in the downloaded folder from `%YAML:1.0` to `#%YAML:1.0`.

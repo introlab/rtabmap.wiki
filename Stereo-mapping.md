@@ -47,9 +47,8 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
     $ git clone https://github.com/srv/srv_tools src/srv_tools
     $ catkin_make
     ```
-2. You have to modify the calibration files (*.yaml) of the directory as python cannot parse the `%YAML:1.0` header. Comment the first line of the files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` in the downloaded folder from `%YAML:1.0` to `#%YAML:1.0`.
   
-3. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) (**Updated 17/02/24**):
+2. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) (**Updated 17/09/27**, backward compatibility with Indigo):
 
     ```bash
     $ cd stereo_20Hz

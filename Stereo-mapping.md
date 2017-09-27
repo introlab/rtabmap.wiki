@@ -40,7 +40,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
  5. Press start! When the mapping is finished, you should have something like the screenshot above.
 
 ## Process a directory of stereo images in ROS
-1. Clone the [bag_tools](https://github.com/srv/srv_tool) package in your catkin workspace (the file [stereo_sequence_publisher.py](https://github.com/srv/srv_tools/blob/indigo/bag_tools/scripts/bag_tools/stereo_sequence_publisher.py) is required)
+1. Clone the [bag_tools](https://github.com/srv/srv_tools) package in your catkin workspace (the file [stereo_sequence_publisher.py](https://github.com/srv/srv_tools/blob/kinetic/bag_tools/scripts/stereo_sequence_publisher.py) is required)
 
     ```bash
     $ cd ~/catkin_ws

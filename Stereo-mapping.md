@@ -48,10 +48,10 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
     $ catkin_make
     ```
   
-2. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) (**Updated 17/09/27**, backward compatibility with Indigo):
+2. Then call the launch file [stereo_20Hz.launch](https://gist.github.com/matlabbe/5731ce3b2bc25ec5e0295a80c9f5f671) after unzipping [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) in Downloads (**Updated 17/09/27**, backward compatibility with Indigo):
 
     ```bash
-    $ cd stereo_20Hz
+    $ cd Downloads/stereo_20Hz
     $ roslaunch stereo_20Hz.launch
     ```
     * On Ubuntu 16.04/Kinetic, if you get "`ImportError: No module named cv`" error, install `python-opencv` and do "`export PYTHONPATH=/usr/lib/python2.7/dist-packages:$PYTHONPATH`".

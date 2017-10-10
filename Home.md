@@ -10,3 +10,5 @@ Welcome to the rtabmap wiki!
  * [RTAB-Map RGB-D Mapping](http://introlab.github.io/rtabmap)
  * [RTAB-Map Loop Closure Detection on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map)
  * [RTAB-Map on ROS.org](http://wiki.ros.org/rtabmap)
+
+[![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/welcome-page)](https://github.com/igrigorik/ga-beacon)

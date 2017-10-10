@@ -11,4 +11,4 @@ Welcome to the rtabmap wiki!
  * [RTAB-Map Loop Closure Detection on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map)
  * [RTAB-Map on ROS.org](http://wiki.ros.org/rtabmap)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/welcome-page?pixel)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/home?pixel)](https://github.com/igrigorik/ga-beacon)

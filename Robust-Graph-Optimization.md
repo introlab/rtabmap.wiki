@@ -5,7 +5,7 @@
     * [Without Vertigo](#without-vertigo)
 * [Issues](#issues)
  
-***
+*** ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/robust-graph-optimization?pixel)
 
 # Introduction
 **RTAB-Map 0.10.6 required** (built with g2o or GTSAM)

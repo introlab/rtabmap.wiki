@@ -1,4 +1,4 @@
-Welcome to the rtabmap wiki! 
+Welcome to the rtabmap wiki! ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/home?pixel)
 
 ## The main sections
 * [Installation](https://github.com/introlab/rtabmap/wiki/Installation)
@@ -10,5 +10,3 @@ Welcome to the rtabmap wiki!
  * [RTAB-Map RGB-D Mapping](http://introlab.github.io/rtabmap)
  * [RTAB-Map Loop Closure Detection on IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/RTAB-Map)
  * [RTAB-Map on ROS.org](http://wiki.ros.org/rtabmap)
-
-![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/home?pixel)

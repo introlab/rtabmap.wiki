@@ -1,4 +1,4 @@
-Tutorial about mapping an environment using saved stereo images in a database, from a directory or a side-by-side video file. If you have a Bumblebee2 stereo camera, RTAB-Map can already use it (see Source menu). To use a stereo camera under **ROS**, see this [tutorial](http://wiki.ros.org/rtabmap_ros/Tutorials/StereoHandHeldMapping).
+Tutorial about mapping an environment using saved stereo images in a database, from a directory or a side-by-side video file. If you have a Bumblebee2 stereo camera, RTAB-Map can already use it (see Source menu). To use a stereo camera under **ROS**, see this [tutorial](http://wiki.ros.org/rtabmap_ros/Tutorials/StereoHandHeldMapping). ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/stereo-mapping?pixel)
 
 * [Parameters](#parameters)  
 * [Process a directory of stereo images](#process-a-directory-of-stereo-images)  

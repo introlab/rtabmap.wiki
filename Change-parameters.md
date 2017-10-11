@@ -1,4 +1,4 @@
-## Introduction
+## Introduction ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/change-parameters?pixel)
 
 **EDIT** Newest versions of RTAB-Map have most of these parameters set by default. I recommend to start with the default values, then look at this page for fine tuning.
 

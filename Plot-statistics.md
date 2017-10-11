@@ -1,7 +1,7 @@
  * [Introduction](#introduction)  
  * [Details](#details)  
   * [Copy curve data to clipboard](#copy-curve-data-to-the-clipboard)  
-
+![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/plot-statistics?pixel)
 ***
 
 ## Introduction

@@ -1,5 +1,5 @@
 ## Introduction
-
+![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/icp?pixel)
 In this page, I'll discuss about why ICP (Iterative Closest Point) is deactivated by default. For some cases, enabling ICP will increase precision of the loop closure and the visual odometry. However for some other cases, it will add difficult detectable errors. The next sections show two cases: where ICP helps to give better transformations and where ICP doesn't help at all, even increase the error.
 
 ## A good case for ICP

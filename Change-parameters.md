@@ -1,5 +1,5 @@
-## Introduction ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/change-parameters?pixel)
-
+## Introduction
+![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/change-parameters?pixel)
 **EDIT** Newest versions of RTAB-Map have most of these parameters set by default. I recommend to start with the default values, then look at this page for fine tuning.
 
 I will show in this page how we can speed-up RTAB-Map for small environments and computers with less computing power. This example will also use only codes under the *BSD License*, so without SIFT or SURF here.

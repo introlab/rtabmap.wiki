@@ -14,7 +14,7 @@ Under construction...
     * [Karlsruhe Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#karlsruhe-dataset)
     * [Devon Island Rover Navigation Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#devon-island-rover-navigation-dataset)
     * [Gravel Pit Lidar-Intensity Imagery Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#gravel-pit-lidar-intensity-imagery-dataset)
-    * [ICL-NUIM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#ICL-NUIM Dataset)
+    * [ICL-NUIM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#ICL-NUIM-Dataset)
     * [Malaga dataset 2009 with 6D ground truth](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#malaga-dataset-2009-with-6d-ground-truth)
 
 # RGB-D Datasets 

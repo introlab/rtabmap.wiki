@@ -2,20 +2,20 @@ Under construction...
 
 
 * [RGB-D Datasets](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgb-d-datasets)
- * [RGBD-SLAM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgbd-slam-dataset)
- * [RGB-D Dataset 7-Scenes](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgb-d-dataset-7-scenes)
- * [Tracking a Depth Camera: Parameter Exploration for Fast ICP](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#tracking-a-depth-camera-parameter-exploration-for-fast-icp)
+    * [RGBD-SLAM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgbd-slam-dataset)
+    * [RGB-D Dataset 7-Scenes](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#rgb-d-dataset-7-scenes)
+    * [Tracking a Depth Camera: Parameter Exploration for Fast ICP](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#tracking-a-depth-camera-parameter-exploration-for-fast-icp)
 * [Stereo Datasets](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#stereo-datasets)
- * [KITTI Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#kitti-dataset)
- * [The New College Vision and Laser Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-new-college-vision-and-laser-data-set)
- * [The Málaga Stereo and Laser Urban Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-m%C3%A1laga-stereo-and-laser-urban-data-set)
- * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)
- * [UQ Indoor Level 7 S-Block Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-indoor-level-7-s-block-dataset)
- * [Karlsruhe Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#karlsruhe-dataset)
- * [Devon Island Rover Navigation Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#devon-island-rover-navigation-dataset)
- * [Gravel Pit Lidar-Intensity Imagery Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#gravel-pit-lidar-intensity-imagery-dataset)
- * [ICL-NUIM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#ICL-NUIM Dataset)
- * [Malaga dataset 2009 with 6D ground truth](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#malaga-dataset-2009-with-6d-ground-truth)
+    * [KITTI Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#kitti-dataset)
+    * [The New College Vision and Laser Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-new-college-vision-and-laser-data-set)
+    * [The Málaga Stereo and Laser Urban Data Set](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#the-m%C3%A1laga-stereo-and-laser-urban-data-set)
+    * [UQ St Lucia Stereo Vehicular Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-st-lucia-stereo-vehicular-dataset)
+    * [UQ Indoor Level 7 S-Block Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#uq-indoor-level-7-s-block-dataset)
+    * [Karlsruhe Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#karlsruhe-dataset)
+    * [Devon Island Rover Navigation Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#devon-island-rover-navigation-dataset)
+    * [Gravel Pit Lidar-Intensity Imagery Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#gravel-pit-lidar-intensity-imagery-dataset)
+    * [ICL-NUIM Dataset](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#ICL-NUIM Dataset)
+    * [Malaga dataset 2009 with 6D ground truth](https://github.com/introlab/rtabmap/wiki/Benchmark-SLAM#malaga-dataset-2009-with-6d-ground-truth)
 
 # RGB-D Datasets 
 

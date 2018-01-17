@@ -54,7 +54,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
     $ cd Downloads/stereo_20Hz
     $ roslaunch stereo_20Hz.launch
     ```
-    * **Issue Ubuntu 16.04/Kinetic**, if you get "`ImportError: No module named cv`" error, install `python-opencv` and do "`export PYTHONPATH=/usr/lib/python2.7/dist-packages:$PYTHONPATH`". For latest Kinetic updates, we need to change the following in stereo_sequence_publisher.py:
+    * **Issue Ubuntu 16.04/Kinetic**, if you get "`ImportError: No module named cv`" error, install `python-opencv` and do "`export PYTHONPATH=/usr/lib/python2.7/dist-packages:$PYTHONPATH`". For latest Kinetic updates, we need to change the following in [stereo_sequence_publisher.py](https://github.com/srv/srv_tools/blob/kinetic/bag_tools/scripts/stereo_sequence_publisher.py):
         ```cpp
         //import cv
         import cv2

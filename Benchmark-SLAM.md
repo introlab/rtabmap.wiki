@@ -99,6 +99,8 @@ Images\gt_format=9
 ## Tracking a Depth Camera: Parameter Exploration for Fast ICP
 Link: http://projects.asl.ethz.ch/datasets/doku.php?id=kinect:iros2011kinect
 
+**Note**: Only point clouds, so visual loop closure cannot be used.
+
 # Stereo Datasets
 ## KITTI Dataset
 Link: http://www.cvlibs.net/datasets/kitti/

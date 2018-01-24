@@ -34,7 +34,7 @@ During the autonomous navigation phase, RTAB-Map was set in localization mode wi
 
 In this section, I will show a parametrization of RTAB-Map that I did after the challenge to automatically find more loop closures. The video above can be reproduced using the data here:
  * RTAB-Map database: [IROS14-kinect-challenge.db](https://drive.google.com/open?id=0B46akLGdg-uaeFFWUUZWX2hsaVE&authuser=0) 
- * RTAB-Map parameters: [IROS14-kinect-challenge.ini](https://rtabmap.googlecode.com/svn/trunk/doc/IROS-Kinect-Challenge/IROS14-kinect-challenge.ini)
+ * RTAB-Map parameters: [IROS14-kinect-challenge.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/IROS-Kinect-Challenge/IROS14-kinect-challenge.ini)
 
 You can open RTAB-Map (standalone, not the ros-pkg) using the configuration file above, then set "Source from database" and select the database above. Set Source rate to 2 Hz and press start, this should reproduce the video above. Here the principal parameters modified from the defaults:
  ```

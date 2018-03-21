@@ -140,6 +140,10 @@ $ docker pull introlab3it/rtabmap:latest
         RUN sh /tmp/NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
         RUN rm /tmp/NVIDIA-DRIVER.run
         ```
+        3. To fix error `error while loading shared libraries: libvdpau.so.1: cannot open shared object file: No such file or directory` when starting rtabmap below, add the following to above Dockerfile and rebuild the image:
+        ```docker
+        RUN ln -s /usr/lib/vdpau/libvdpau_nvidia.so.1 /usr/lib/libvdpau.so.1
+        ```
     * Open Source driver:
         ```docker
         FROM introlab3it/rtabmap

@@ -19,25 +19,16 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
 <a href="http://www.youtube.com/watch?v=6Zxkcsj7CVQ" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/StereoMapping.jpg"
  alt="video" title="video"/></a>
 
-# Parameters
-* Here are the main parameters changed from the defaults:
-
-    | Parameter (GUI) | Parameter (code) | Value |
-   | --- | --- | --- |
-   | Odometry inlier distance | Odom/InlierDistance | 0.1 m |
-   | Odometry minimum inliers | Odom/MinInliers | 10 |
-   | Odometry max depth | Odom/MaxDepth | 10 m |
-   | Source detection rate | | 20 Hz |
-
-* To generate a 2D map from the stereo camera in the "Graph view", you should enable "Occupancy from 3D cloud projection on the ground" under Preferences->"3D Rendering" panel.
-
 # Process a directory of stereo images
  **New in RTAB-Map 0.10.0**
  1. Download and unzip this archive [stereo_20Hz.zip](https://docs.google.com/uc?id=0B46akLGdg-uaMzMxaEFtU05ReWM&export=download) (132 MB) containing 1034 stereo images at 20 Hz. (**Updated 15/09/15**)
- 2. Load the configuration file `stereo.ini` in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
- 3. Copy the calibration files `stereo_20Hz_left.yaml` and `stereo_20Hz_right.yaml` to RTAB-Map's calibration directory (default is `~/Documents/RTAB-Map/camera_info`). 
- 4. Open "Preferences" menu and click "Source" tab. Scroll down to "CameraStereoImages" section and change the "Path containing stereo images" from `/Users/mathieu/stereo20hz/left` and `/Users/mathieu/stereo20hz/right` to where you unzipped the archive.
- 5. Press start! When the mapping is finished, you should have something like the screenshot above.
+ 2. In Preferences->Source: 
+     * set input rate to 20 Hz, 
+     * set source type to stereo,
+     * set calibration file path to path of `stereo_20Hz_left.yaml` of the archive,
+     * scroll down to Stereo section and select Iamges driver
+     * fill left images path and right images path with those in the archive
+ 3. Close Preferences, click on New database, then press start! When the mapping is finished, you should have something like the screenshot above.
 
 ## Process a directory of stereo images in ROS
 1. Clone the [bag_tools](https://github.com/srv/srv_tools) package in your catkin workspace (the file [stereo_sequence_publisher.py](https://github.com/srv/srv_tools/blob/kinetic/bag_tools/scripts/stereo_sequence_publisher.py) is required)
@@ -66,16 +57,14 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
         ```
 
 # Process a database of stereo images
- 1. Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
- 2. Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) (204 MB) containing 1034 stereo images at 20 Hz. 
- 3. Create a new database File -> "New database...".
- 4. Select the downloaded database as source: "Menu Detection -> Select source -> More options...", select database as source type, then scroll down to set he database path (just under Database group). Check "Ignore odometry..." and uncheck "Use database stamps as input rate."
- 5. Press start! When the mapping is finished, you should have something like the screenshot above.
+ 1. Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) (204 MB) containing 1034 stereo images at 20 Hz. 
+ 2. Create a new database File -> "New database...".
+ 3. Select the downloaded database as source: "Menu Detection -> Select source -> More options...", select database as source type, then scroll down to set he database path (just under Database group). Check "Ignore odometry..." and check "Use database stamps as input rate."
+ 4. Press start! When the mapping is finished, you should have something like the screenshot above.
 
 # Process a side-by-side stereo video (with calibration example)
  **New in RTAB-Map 0.10.1**
- 1. Load this configuration file [stereo.ini](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo.ini) in RTAB-Map (Menu Preferences->GUI Settings->"Load settings..." button).
- 2. Download these videos [stereo20Hz_chessboard33mm.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_chessboard33mm.avi) (5 MB) and [stereo20Hz_test.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_test.avi) (8 MB). The first one will be used for calibration. I think you should have installed OpenCV with h264 codec support (e.g., OpenCV is built with FFMPEG+x264) to read these videos.
+ 1. Download these videos [stereo20Hz_chessboard33mm.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_chessboard33mm.avi) (5 MB) and [stereo20Hz_test.avi](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/stereo20Hz_test.avi) (8 MB). The first one will be used for calibration. I think you should have installed OpenCV with h264 codec support (e.g., OpenCV is built with FFMPEG+x264) to read these videos.
 
 ## Calibration (only need to do this once by camera setup)
  * Open "Preferences" menu and click "Source" tab. Select "Stereo" source type, set a name for the calibration name field (e.g. the camera name like "bumblebee"), select under Stereo group box the "Video Side-by-Side" driver, select `stereo20Hz_chessboard33mm.avi` video file and left unchecked "Rectify image" checkbox:

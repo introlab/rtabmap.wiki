@@ -59,7 +59,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
 # Process a database of stereo images
  1. Download this database [stereo_20Hz.db](https://docs.google.com/uc?id=0B46akLGdg-uaTGczdXIta0hrblU&export=download) (204 MB) containing 1034 stereo images at 20 Hz. 
  2. Create a new database File -> "New database...".
- 3. Select the downloaded database as source: "Menu Detection -> Select source -> More options...", select database as source type, then scroll down to set he database path (just under Database group). Check "Ignore odometry..." and check "Use database stamps as input rate."
+ 3. Select the downloaded database as source: "Menu Detection -> Select source -> More options...", select database as source type, then scroll down to set the database path (just under Database group). Check "Ignore odometry...", uncheck "Use database stamps as input rate." and set Input rate at the top to 20 Hz. If you are asking to set detection rate and buffer to 0, answer "No".
  4. Press start! When the mapping is finished, you should have something like the screenshot above.
 
 # Process a side-by-side stereo video (with calibration example)

@@ -26,7 +26,7 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
      * set input rate to 20 Hz, 
      * set source type to stereo,
      * set calibration file path to path of `stereo_20Hz_left.yaml` of the archive,
-     * scroll down to Stereo section and select Iamges driver
+     * scroll down to Stereo section and select Images driver
      * fill left images path and right images path with those in the archive
  3. Close Preferences, click on New database, then press start! When the mapping is finished, you should have something like the screenshot above.
 

@@ -319,11 +319,11 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source
-Example for Visual Studio (here 2010 is used as example)
+Example for Visual Studio (here 2015 is used as example)
 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
-    * x64: "Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt Win64 (2010)"
-2. Install [CMake 2.8+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
-3. Install [OpenCV 2.4+](http://opencv.org)
+    * x64: "Start ->VS2015 x64 Native Tools Command Prompt"
+2. Install [CMake 3+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
+3. Install [OpenCV 2.4+ or 3+](http://opencv.org)
 4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) or [GitHub for Windows](https://windows.github.com/) for a Git interface
 5. Install [zlib](http://www.zlib.net/)
     * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
@@ -333,40 +333,26 @@ Example for Visual Studio (here 2010 is used as example)
         $ mkdir build
         $ cd build
 
-        (CMake 3)
-        $ cmake -G"Visual Studio 10 2010 Win64" ..
+        $ cmake -G"Visual Studio 14 2015 Win64" ..
         $ cmake --build . --config Release --target install
-
-        (CMake 2)
-        $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-        $ nmake
-        $ nmake install
         ```
-6. Install all VS 2010 [binary dependencies](http://pointclouds.org/downloads/windows.html) for PCL under MSVC 2010 column:
-    * boost, 
-    * Eigen, 
-    * FLANN, 
-    * VTK with Qt support, 
-    * Qt,
-    * QHull, 
-    * OpenNI
-7. Download PCL 1.7.2 [source](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.2):
+6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
+    * For convenience, download AllInOne installer from PCL github's releases: https://github.com/PointCloudLibrary/pcl/releases
 
-    ```bash
-    $ cd pcl-1.7.2-src
-    $ mkdir build
-    $ cd build
+7. Install GTSAM (optional)
+    * Download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+    * Modify
+        ```bash
+        $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
+        $ cd gtsam-4.0.0-alpha2
+        $ git apply gtsam-4.0.0-alpha2-VS2015.patch
+        $ mkdir build
+        $ cd build
 
-    (CMake 3)
-    $ cmake -G"Visual Studio 10 2010 Win64" ..
-    $ cmake --build . --config Release --target install
-
-    (CMake 2)
-    $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-    $ nmake
-    $ nmake install
-    ```
-    You would need to add the installed "bin" directory to the Path (see environment variable).
+        $ cmake -G"Visual Studio 14 2015 Win64" -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
+        # You may have to set EIGEN3_INCLUDE_DIR variable, e.g., -DEIGEN3_INCLUDE_DIR="C:/Program Files/Eigen/include/eigen3"
+        $ cmake --build . --config Release --target install
+        ```
 
 8. Get RTAB-Map source and build :
     * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
@@ -376,12 +362,8 @@ Example for Visual Studio (here 2010 is used as example)
     $ cd rtabmap/build
 
     (CMake 3)
-    $ cmake -G"Visual Studio 10 2010 Win64" ..
+    $ cmake -G"Visual Studio 14 2015 Win64" ..
     $ cmake --build . --config Release --target install
-
-    (CMake 2)
-    $ cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-    $ nmake
     ```
 9. Execute the application (named "RTABMap.exe").
 10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.

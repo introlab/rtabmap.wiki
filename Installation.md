@@ -336,8 +336,9 @@ Example for Visual Studio (here 2015 is used as example)
         $ cmake -G"Visual Studio 14 2015 Win64" ..
         $ cmake --build . --config Release --target install
         ```
+6. Install Qt 5 OpenSource : https://www.qt.io/download
 6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
-    * For convenience, download AllInOne installer from PCL github's releases: https://github.com/PointCloudLibrary/pcl/releases
+    * For convenience, download this archive [PCL 1.8.1.exe](https://dl.dropboxusercontent.com/s/atf4r8kb1xyc1ls/PCL%201.8.1.exe). This is the same as the AllInOne installer from [PCL github's releases](https://github.com/PointCloudLibrary/pcl/releases) but including also QVTK required by rtabmap (VTK+Qt support). Unzip in "c:/Program Files/PCL 1.8.1".
 
 7. Install GTSAM (optional)
     * Download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
@@ -348,8 +349,7 @@ Example for Visual Studio (here 2015 is used as example)
         $ mkdir build
         $ cd build
 
-        $ cmake -G"Visual Studio 14 2015 Win64" -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
-        # You may have to set EIGEN3_INCLUDE_DIR variable, e.g., -DEIGEN3_INCLUDE_DIR="C:/Program Files/Eigen/include/eigen3"
+        $ cmake -G"Visual Studio 14 2015 Win64" -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON -DEIGEN3_INCLUDE_DIR="C:/Program Files/PCL 1.8.1/3rdParty/Eigen/eigen3" ..
         $ cmake --build . --config Release --target install
         ```
 

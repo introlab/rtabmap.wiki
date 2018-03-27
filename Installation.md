@@ -341,7 +341,6 @@ Example for Visual Studio (here 2015 is used as example)
 
 7. Install GTSAM (optional)
     * Download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
-    * Modify
         ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
         $ cd gtsam-4.0.0-alpha2

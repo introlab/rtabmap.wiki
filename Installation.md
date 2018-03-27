@@ -360,7 +360,6 @@ Example for Visual Studio (here 2015 is used as example)
 
     $ cd rtabmap/build
 
-    (CMake 3)
     $ cmake -G"Visual Studio 14 2015 Win64" ..
     $ cmake --build . --config Release --target install
     ```

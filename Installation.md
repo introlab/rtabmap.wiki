@@ -354,7 +354,7 @@ Example for Visual Studio (here 2015 is used as example)
         ```
 
 8. Install g2o(optional)
-    * Download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+    * Download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases.
         ```bash
         $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 
         $ cd g2o-20170730_git 

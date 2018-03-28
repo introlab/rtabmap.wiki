@@ -353,7 +353,19 @@ Example for Visual Studio (here 2015 is used as example)
         $ cmake --build . --config Release --target install
         ```
 
-8. Get RTAB-Map source and build :
+8. Install g2o(optional)
+    * Download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+        ```bash
+        $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 
+        $ cd g2o-20170730_git 
+        $ mkdir build
+        $ cd build
+
+        $ cmake -G"Visual Studio 14 2015 Win64" -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF .. 
+        $ cmake --build . --config Release --target install
+        ```
+
+9. Get RTAB-Map source and build :
     * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
 
     ```bash
@@ -363,8 +375,8 @@ Example for Visual Studio (here 2015 is used as example)
     $ cmake -G"Visual Studio 14 2015 Win64" ..
     $ cmake --build . --config Release --target install
     ```
-9. Execute the application (named "RTABMap.exe").
-10. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+10. Execute the application (named "RTABMap.exe").
+11. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="issues"/>
 

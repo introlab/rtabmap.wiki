@@ -303,14 +303,14 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 
 ### Win64 Binaries
 * [Latest releases here!](https://github.com/introlab/rtabmap/releases)
-* Driver for Kinect XBox 360 / Kinect for Windows:
+* Driver for Kinect XBOX 360 / Kinect for Windows:
     * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.
     * B (Required if you compile from source): Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi), then select "OpenNI-PCL" driver in RTAB-Map.
 * Driver for XtionPRO Live: 
     * [OpenNI-Windows-x64-2.2.0.33.zip](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Windows-x64-2.2.0.33.zip)
 * [Driver RealSense R200](https://software.intel.com/en-us/intel-realsense-sdk/download)
 * [Driver ZED](https://www.stereolabs.com/developers/)
-* Driver for the Kinect v2: 
+* Driver for the Kinect v2 / Kinect XBOX One: 
     * [UsbDK v1.00-12](https://github.com/daynix/UsbDk/releases/tag/v1.00-12) is used. See [libfreenect2](https://github.com/OpenKinect/libfreenect2#windows--visual-studio) page for more info.
     * [Kinect for Windows SDK 2.0](https://www.microsoft.com/en-ca/download/details.aspx?id=44561) + [Kinect for Windows Runtime 2.0](https://www.microsoft.com/en-ca/download/details.aspx?id=44559)
 * **Installation errors:** 

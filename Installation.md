@@ -353,7 +353,7 @@ Example for Visual Studio (here 2015 is used as example)
         $ cmake --build . --config Release --target install
         ```
 
-8. Install g2o(optional)
+8. Install g2o (optional)
     * Download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases.
         ```bash
         $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 

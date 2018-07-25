@@ -342,7 +342,7 @@ Example for Visual Studio (here 2015 is used as example)
 6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
     * For convenience, download these archives 
         * [PCL-1_8_1-July2018-msvc140.exe](https://dl.dropboxusercontent.com/s/r9tvi9md54zlul2/PCL-1_8_1-July2018-msvc140.exe).
-        * [VTK-6_3-msvc140.exe](https://dl.dropboxusercontent.com/s/1l33b5l3f3y52gf/VTK-6_3-msvc140.exe), including QVTK build against Qt5
+        * [VTK-6_3-msvc140.exe](https://dl.dropboxusercontent.com/s/1l33b5l3f3y52gf/VTK-6_3-msvc140.exe), including QVTK built against Qt5
         * [Qhull-msvc140.exe](https://dl.dropboxusercontent.com/s/9widnk9msdsh2b8/Qhull-msvc140.exe)
         * [FLANN-msvc140.exe](https://dl.dropboxusercontent.com/s/7k58jbmqa51sxmh/FLANN-msvc140.exe)
         * [Eigen.exe](https://dl.dropboxusercontent.com/s/3v6i9i8dxj4o8ji/Eigen.exe)

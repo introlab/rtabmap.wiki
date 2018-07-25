@@ -340,10 +340,16 @@ Example for Visual Studio (here 2015 is used as example)
         ```
 6. Install Qt 5 OpenSource : https://www.qt.io/download
 6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
-    * For convenience, download this archive [PCL 1.8.1.exe](https://dl.dropboxusercontent.com/s/atf4r8kb1xyc1ls/PCL%201.8.1.exe). This is the same as the AllInOne installer from [PCL github's releases](https://github.com/PointCloudLibrary/pcl/releases) but including also QVTK required by rtabmap (VTK+Qt support). Unzip in "c:/Program Files/PCL 1.8.1".
-
+    * For convenience, download these archives 
+        * [PCL-1_8_1-July2018-msvc140.exe](https://dl.dropboxusercontent.com/s/r9tvi9md54zlul2/PCL-1_8_1-July2018-msvc140.exe).
+        * [VTK-6_3-msvc140.exe](https://dl.dropboxusercontent.com/s/1l33b5l3f3y52gf/VTK-6_3-msvc140.exe), including QVTK build against Qt5
+        * [Qhull-msvc140.exe](https://dl.dropboxusercontent.com/s/9widnk9msdsh2b8/Qhull-msvc140.exe)
+        * [FLANN-msvc140.exe](https://dl.dropboxusercontent.com/s/7k58jbmqa51sxmh/FLANN-msvc140.exe)
+        * [Eigen.exe](https://dl.dropboxusercontent.com/s/3v6i9i8dxj4o8ji/Eigen.exe)
+        * [boost_1_62_0-msvc-14.0-64.exe](https://sourceforge.net/projects/boost/files/boost-binaries/1.62.0/boost_1_62_0-msvc-14.0-64.exe/download)
 7. Install GTSAM (optional)
-    * Download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+    * Binaries: [GTSAM-4_0_0_alpha2-msvc140.exe](https://dl.dropboxusercontent.com/s/0fpr6r4cgsqmvhf/GTSAM-4_0_0_alpha2-msvc140.exe)
+    * Source: download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
         ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
         $ cd gtsam-4.0.0-alpha2
@@ -356,7 +362,8 @@ Example for Visual Studio (here 2015 is used as example)
         ```
 
 8. Install g2o (optional)
-    * Download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases.
+    * Binaries: [g2o.exe](https://dl.dropboxusercontent.com/s/ht74s5pa21wokzw/g2o.exe)
+    * Source: download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases.
         ```bash
         $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 
         $ cd g2o-20170730_git 

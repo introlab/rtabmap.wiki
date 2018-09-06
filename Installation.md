@@ -86,8 +86,8 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
         ```
     * (Recommended) [g2o](https://github.com/RainerKuemmerle/g2o):
         ```bash
-        $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 
-        $ cd g2o-20170730_git 
+        $ git clone https://github.com/RainerKuemmerle/g2o.git 
+        $ cd g2o
         $ mkdir build
         $ cd build
         $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF ..

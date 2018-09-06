@@ -73,15 +73,37 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
        $ sudo apt-get update
        ```
 
-2. (Optional) If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** (build with [opencv_contrib](https://github.com/opencv/opencv_contrib) for OpenCV3):
-    ```bash
-    $ cd opencv
-    $ mkdir build
-    $ cd build
-    $ cmake -DCMAKE_BUILD_TYPE=Release ..
-    $ make -j4
-    $ sudo make install
-    ```
+2. Other dependencies: 
+
+    * (Optional) OpenCV with SIFT/SURF: If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module** (build with [opencv_contrib](https://github.com/opencv/opencv_contrib) for OpenCV3):
+        ```bash
+        $ cd opencv
+        $ mkdir build
+        $ cd build
+        $ cmake -DCMAKE_BUILD_TYPE=Release ..
+        $ make -j4
+        $ sudo make install
+        ```
+    * (Recommended) [g2o](https://github.com/RainerKuemmerle/g2o):
+        ```bash
+        $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 
+        $ cd g2o-20170730_git 
+        $ mkdir build
+        $ cd build
+        $ cmake ..
+        $ make -j4
+        $ sudo make install
+        ```
+    * (Recommended) [GTSAM](https://github.com/borglab/gtsam.git):
+        ```bash
+        $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
+        $ cd gtsam-4.0.0-alpha2
+        $ mkdir build
+        $ cd build
+        $ cmake ..
+        $ make -j4
+        $ sudo make install
+        ```
     * (Optional) [cvsba](http://www.uco.es/investiga/grupos/ava/node/39): Follow installation instructions from [here](http://www.uco.es/investiga/grupos/ava/node/39). Their installation is not standard CMake, you need these extra steps so RTAB-Map can find it:
         ```bash
         $ mkdir /usr/local/lib/cmake/cvsba 

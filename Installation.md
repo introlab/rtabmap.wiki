@@ -90,7 +90,7 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
         $ cd g2o
         $ mkdir build
         $ cd build
-        $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF -DBUILD_WITH_MARCH_NATIVE=OFF ..
+        $ cmake -DBUILD_WITH_MARCH_NATIVE=OFF -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF ..
         $ make -j4
         $ sudo make install
         ```

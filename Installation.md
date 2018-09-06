@@ -90,7 +90,7 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
         $ cd g2o-20170730_git 
         $ mkdir build
         $ cd build
-        $ cmake -DGTSAM_USE_SYSTEM_EIGEN=ON ..
+        $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF ..
         $ make -j4
         $ sudo make install
         ```
@@ -100,7 +100,7 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
         $ cd gtsam-4.0.0-alpha2
         $ mkdir build
         $ cd build
-        $ cmake ..
+        $ cmake -DGTSAM_USE_SYSTEM_EIGEN=ON -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF ..
         $ make -j4
         $ sudo make install
         ```

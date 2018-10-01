@@ -16,6 +16,7 @@ Sketchfab link: https://skfb.ly/6p7YJ
 
 ### 2. Sample databases
 In this example, we scanned four databases using the scanning tips above. They can be downloaded here: [MultiSessionTango.zip](https://drive.google.com/open?id=0B46akLGdg-uaY2luSFA0LUptTTg)
+* **Updated 2018/09/30**: fixed odometry covariance for RTAB-Map>=0.16.3 (see this [issue](https://github.com/introlab/rtabmap/issues/314))
 * `chalet1.db` (314 MB)
 * `chalet2.db` (68 MB)
 * `chalet3.db` (84 MB)

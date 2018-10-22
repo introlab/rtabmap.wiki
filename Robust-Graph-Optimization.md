@@ -94,6 +94,7 @@ $ g2o_viewer -typeslib libvertigo-g2o.so with_vertigo_constaints_identity_cov.g2
 Screenshot of the correct one after optimization: [[doc/Tutorials/RobustGraphOptimization/g2o_viewer.png]]
 
 # Multi Session
+**RTAB-Map >=0.18.0 required**
 In previous section, two approaches have been presented to be more robust to bad loop closures. We will test them again in a multi session experiment with this database: [loop_3it_gps.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/RobustGraphOptimization/loop_3it_gps.db). This database was captured with [RTAB-Map Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap) with GPS enabled. In the picture below, the blue path is the trajectory from Tango and the yellow path is the corresponding GPS trajectory. Note that I walked directly in the middle of the sidewalk, so the GPS recorded seems to have an offset with the map from Google Earth. Manually we could adjust the blue path to fit the sidewalk to see better the GPS error.
 
 [[doc/Tutorials/RobustGraphOptimization/loop_3it_gps.jpg]]

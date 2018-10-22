@@ -6,6 +6,8 @@
         * [Without Vertigo](#without-vertigo)
     * [Issues](#issues)
 * [Multi Session](#multi-session)
+    * [Without GPS](#without-gps)  
+    * [With GPS](#with-gps)  
 ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/robust-graph-optimization?pixel)
 ***
 

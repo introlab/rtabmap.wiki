@@ -117,7 +117,7 @@ In this example, at node 50 (the pink line in the screenshot), we clicked Edit->
 * With max optimization error: `RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=3`, loop closures are found between opposite boxes, but rejected between the first and last images.
 [[doc/Tutorials/RobustGraphOptimization/multi_session_max_error.png]]
 
-### With GPS (`Rtabmap/WithGPS=false` and `RGBD/LocalRadius=20`)
-In GUI, parameter `Rtabmap/WithGPS` is under Preferences->"Loop Closure detection" panel and parameter `RGBD/LocalRadius` is under RGBD-SLAM panel. Without or with robust approaches, they give all the same results: loop closures are not found between opposite boxes (outside GPS radius), but accepted between the first and last images. The red dots on right show which locations are used for loop closure detection within local radius of current GPS location:
+### With GPS
+We set `Rtabmap/WithGPS=true` to use GPS values in the database for likelihood computation and `RGBD/LocalRadius=20`. In GUI, parameter `Rtabmap/WithGPS` is under Preferences->"Loop Closure detection" panel and parameter `RGBD/LocalRadius` is under RGBD-SLAM panel. Without or with robust approaches, they give all the same results: loop closures are not found between opposite boxes (outside GPS radius), but accepted between the first and last images. The red dots on right show which locations are used for loop closure detection within local radius of current GPS location:
 
 [[doc/Tutorials/RobustGraphOptimization/multi_session_gps.png]]

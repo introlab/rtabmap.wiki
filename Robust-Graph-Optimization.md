@@ -100,7 +100,9 @@ In previous section, two approaches have been presented to be more robust to bad
 
 [[doc/Tutorials/RobustGraphOptimization/loop_3it_gps.jpg]]
 
-The same box has been placed at two different locations (see green and red rectangles above). We oriented the camera at those locations to see only the box, so that images are identical. First, we will see how the robust approaches perform on this new database in a single session, then we will test again by splitting the database into two sessions.
+The same box has been placed at two different locations (see green and red rectangles above). We oriented the camera at those locations to see only the box, so that images are identical. The idea is that using the GPS will limit the search for loop closure detection, thus ignoring very similar locations which are not really at the same location. A real world example of this multi-session loop closure problem can be found in this [post](http://official-rtab-map-forum.67519.x6.nabble.com/misalignment-from-tango-multi-session-tp5046p5104.html), where two very similar locations (4170 <-> 2441) from two different sessions have been wrongly merged together.
+
+First, we will see how the robust approaches perform on this new database in a single session, then we will test again by splitting the database into two sessions.
 
 ### Single session without GPS
 Here are some results when processing the database as a single session. We set `Rtabmap/WithGPS=false` to not use GPS values in the database for likelihood computation.

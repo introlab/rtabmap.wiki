@@ -103,7 +103,7 @@ In previous section, two approaches have been presented to be more robust to bad
 The same box has been placed at two different locations (see green and red rectangles above). We oriented the camera at those locations to see only the box, so that images are identical. First, we will see how the robust approaches perform on this new database in a single session, then we will test again by splitting the database into two sessions.
 
 ### Single session without GPS
-Here are some results when processing the database as a single session.
+Here are some results when processing the database as a single session. We set `Rtabmap/WithGPS=false` to not use GPS values in the database for likelihood computation.
 * Without robust approaches (`RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=0`), loop closures are found between opposite boxes and between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/single_session_not_robust.png]]
 * With Vertigo (`RGBD/OptimizeRobust=true` and `RGBD/OptimizeMaxError=0`), loop closures are ignored between opposite boxes and between the first and last images (note that by tuning covariance of odometry, the loop closure between first and last images wouldn't have been ignored):
@@ -111,9 +111,8 @@ Here are some results when processing the database as a single session.
 * With max optimization error: `RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=3`, loop closures are rejected between opposite boxes, but accepted between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/single_session_max_error.png]]
 
-For the multi session example, at node 60 (the pink line in the screenshot), we clicked Edit->"Trigger a new map" to split the database into two sessions so that the opposite images of the same box are not in the same session. This would make the robust approaches detecting large graph deformation not working (for loop closures between the sessions).
-
 ### Multi session without GPS
+For the multi session example, at node 60 (the pink line in the screenshot), we clicked Edit->"Trigger a new map" to split the database into two sessions so that the opposite images of the same box are not in the same session. This would make the robust approaches detecting large graph deformation not working (for loop closures between the sessions). We set `Rtabmap/WithGPS=false` to not use GPS values in the database for likelihood computation.
 * Without robust approaches (`RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=0`), loop closures are accepted between opposite boxes and between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/multi_session_not_robust.png]]
 * With Vertigo (`RGBD/OptimizeRobust=true` and `RGBD/OptimizeMaxError=0`), loop closures are accepted between opposite boxes, but ignored between the first and last images:

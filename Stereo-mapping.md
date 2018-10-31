@@ -50,10 +50,10 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
         //import cv
         import cv2
         ...
-        //image_l = cv.LoadImage(image_file_l)
-        //image_r = cv.LoadImage(image_file_r)
-        image_l = cv2.imread(image_file_l)
-        image_r = cv2.imread(image_file_r)
+            #image_l = cv.LoadImage(image_file_l)
+            #image_r = cv.LoadImage(image_file_r)
+            image_l = cv2.imread(image_file_l)
+            image_r = cv2.imread(image_file_r)
         ```
 
 # Process a database of stereo images

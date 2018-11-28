@@ -252,11 +252,13 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
     $ cmake ..
     $ make 
     $ sudo make install
+    $ sudo ldconfig
+    $ rtabmap
     ```
     * Note that RPi default swap size (100 MB) may be too small for compilation. You can [increase the size](https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=46472) by setting `CONF_SWAPFILE=1000` of this file `/etc/dphys-swapfile`. 
 
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
-    * **Do not expect high frame rate on Raspberry Pi**, you may have to move slowly the camera. For example on RPi3, we can have around **5-6 Hz odometry** frame rate [by tuning some parameters](http://official-rtab-map-forum.67519.x6.nabble.com/RGB-D-SLAM-example-on-ROS-and-Raspberry-Pi-3-td1250.html).
+    * **Do not expect high frame rate on Raspberry Pi**, you may have to move slowly the camera. For example on RPi3, we can have around **5-6 Hz odometry** frame rate [by tuning some parameters](http://official-rtab-map-forum.67519.x6.nabble.com/RGB-D-SLAM-example-on-ROS-and-Raspberry-Pi-3-td1250.html). Without ROS, load the following settings [rpi3.ini](http://official-rtab-map-forum.67519.x6.nabble.com/file/n5254/rpi3.ini) (see Preferences dialog) to get smoother mapping on RPI3. The Odometry panel can be closed if the GUI is lagging too much.
 
 <a name="macosx"/>
 

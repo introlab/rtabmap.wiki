@@ -234,6 +234,17 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
     ```bash
     $ sudo apt-get install libpcl-dev libopencv-dev cmake libfreenect-dev libopenni2-dev libsqlite3-dev libvtk6-qt-dev
     ```
+    * Kinect for Xbox 360: Freenect binaries may not work out-of-the-box on RPI3B+ (see this [issue](http://official-rtab-map-forum.67519.x6.nabble.com/SOLVED-New-Rasberry-Pi-3-B-tp5205p5275.html)), we should build it from source before building rtabmap:
+        ```bash
+        $ sudo apt-get remove libfreenect*
+        $ git clone https://github.com/OpenKinect/libfreenect.git
+        $ cd libfreenect
+        $ mkdir build
+        $ cd build
+        $ cmake ..
+        $ make
+        $ sudo make install
+        ```     
  
     * If you want SURF/SIFT features enabled in RTAB-Map, you will also have to build OpenCV from [source](http://opencv.org/downloads.html) to have access to **nonfree module**:
     ```bash

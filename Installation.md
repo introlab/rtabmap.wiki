@@ -191,7 +191,10 @@ $ docker pull introlab3it/rtabmap:latest
 ```bash
 $ docker pull introlab3it/rtabmap:tango
 ```
-Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
+To install the APK, we should uninstall the version of RTAB-Map tango from the phone (installed by Play Store), drag and drop app to uninstall, or do:
+```
+$ adb uninstall com.introlab.rtabmap
+```
 * Install APK, 2 choices:
      1. Copy file on host computer then install it with `adb` from there:
         ```bash
@@ -204,7 +207,7 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
         ```bash
         $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
-
+Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
 ##### Tango Android Development (Eclipse)
 Example from an Ubuntu 16.04 host computer:
 ```bash

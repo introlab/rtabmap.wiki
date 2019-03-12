@@ -29,7 +29,7 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 10. Open Preferences dialog again under 3D Rendering panel and uncheck "Node filtering", then press "OK":
 ![No filtering](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/no_filtering.jpeg)
 
-11. Click on File->"Export 3D clouds...". Configure the Export 3D clouds dialog like this (in recent versions, select "Dense Point Cloud" reconstruction flavor):
+11. Click on File->"Export 3D clouds...". Configure the Export 3D clouds dialog like this:
 ![Export mesh dialog](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/export_mesh_dialog.jpeg)
 
 12. Wait until the generation of the mesh is done and save it (`mesh.ply`) in the `bundler` directory created previously:
@@ -52,9 +52,9 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 8. On the texture dialog, I just changed texture size to 2048 so have more resolution then press "Apply". Depending on your GPU, you could even create a larger texture (my laptop MeshLab crashes with a size of 4096 for example). You can see this [video](https://www.youtube.com/watch?v=OJZRuIzHcVw) for more info.
 ![Create texture](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/create_texture.jpeg)
 
-9. On latest MeshLab version, the texture is applied on the mesh directly when the generation is completed. If not, you should export the mesh (File->"Export Mesh As...") with the "texture" checkbox checked in the export dialog. 
+9. On latest MeshLab version, the texture is applied on the mesh directly when the generation is completed. 
 
-10. To correctly see the texture on the mesh, you should set Render->Color->"Per Face" (you can also turn off the light):
+10. To correctly see the texture on the mesh, you can turn off shading:
 ![Color per face](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/color_face.jpeg)
 
 11. Here some results (without and with texture):

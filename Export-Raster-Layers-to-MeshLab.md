@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 ![Export mesh](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/export_mesh.jpeg)
 
 ## Import in MeshLab
-1. Open [MeshLab](http://meshlab.sourceforge.net/)
+1. Open [MeshLab](http://meshlab.sourceforge.net/) (use latest version if possible so that instructions below match, tested on **v2016.12**)
 2. Click "Open project"
 3. In the "Open project file" dialog, select `cameras.out` inside the exported directory above.
 4. In the "Open image list file" dialog, select the `list.txt`.

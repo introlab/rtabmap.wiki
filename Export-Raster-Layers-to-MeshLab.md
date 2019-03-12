@@ -54,7 +54,7 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 
 9. On latest MeshLab version, the texture is applied on the mesh directly when the generation is completed. 
 
-10. To correctly see the texture on the mesh, you can turn off shading:
+10. To correctly see the texture on the mesh, you can turn off shading (click "None" on right panel):
 ![Color per face](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/color_face.jpeg)
 
 11. Here some results (without and with texture):

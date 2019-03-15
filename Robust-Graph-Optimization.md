@@ -56,6 +56,9 @@ The video above can be reproduced with this database: [robust_graph_optimization
  8. Close the Preferences dialog.
  9. Show the Graph view: Menu Window->Show view->Graph view.
  10. To actually see the black lines (rejected constraints) as in the video, right-click on the Graph View -> "Set link color..." -> "Set outlier threshold..." and set value to 1 m.
+
+    [[doc/Tutorials/RobustGraphOptimization/show_rejected_links.png]]
+
  11. Create a new database (File -> New database) and click "Start".
 
 You should then see mapping like the introduction video.

@@ -51,15 +51,17 @@ The video above can be reproduced with this database: [robust_graph_optimization
   [[doc/Tutorials/RobustGraphOptimization/source.png]]
 
  5. Click on RTAB-Map settings: set "Detection rate" to 0. The source database is already at 1 Hz, it is just to make sure that all images are processed.
- 6. Click on Advanced (bottom left) to show up the RGB-D SLAM panel, then click on it. Set the panel as in the screenshot of the previous section (with g2o or GTSAM).
- 7. Close the Preferences dialog.
- 8. Show the Graph view: Menu Window->Show view->Graph view.
- 8. Create a new database (File -> New database) and click "Start".
+ 6. Click on Advanced (bottom left) to show up the RGB-D SLAM panel, then click on it. Set the Graph Optimization panel as in the screenshot of the previous section (with g2o or GTSAM). Check "Robust graph optimization" and set "Reject loop closures..." value from 3 to 0 (should be zero to use robust approach). 
+ 7. Under Vocabulary panel, select SURF visual word type.
+ 8. Close the Preferences dialog.
+ 9. Show the Graph view: Menu Window->Show view->Graph view.
+ 10. To actually see the black lines (rejected constraints) as in the video, right-click on the Graph View -> "Set link color..." -> "Set outlier threshold..." and set value to 1 m.
+ 11. Create a new database (File -> New database) and click "Start".
 
-You should then see mapping like the introduction video. **Note**: to actually see the black lines as in the video, you should set "Reject loop closures if optimization error is greater than this value (0=disabled)." to 0, then when back to the main window right-click on the Graph View -> "Set link color..." -> "Set outlier threshold..." and set value to 1 m.
+You should then see mapping like the introduction video.
 
 ### Without Vertigo
-An option can be also used with TORO (it works for the other algorithms too) to detect wrong loop closures and reject them. Under RGB-D SLAM panel in the Preferences dialog, there is this parameter (`RGBD/OptimizeMaxError`, default 1):
+An option can be also used with TORO (it works for the other algorithms too) to detect wrong loop closures and reject them. Under "Graph Optimization" panel in the Preferences dialog, there is this parameter (`RGBD/OptimizeMaxError`, default 1):
  * "Reject loop closures if optimization error ratio is greater than this value (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph. Not compatible with "`Optimizer/Robust`" if enabled."
 
 When large graph optimization errors are detected after a loop closure, this means that the last loop closure is a wrong loop closure. RTAB-Map can detect this and remove the link from the graph directly. 

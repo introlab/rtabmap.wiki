@@ -59,7 +59,7 @@ Open Preferences dialog and go to Source panel. Select `Database` for the "Sourc
 * When mapping the four databases is finished, press stop and you should see the four maps merged together. 
 
 #### Processing the databases without GUI
-* For convenience, to merge databases using command line instructions, we can use `rtabmap-reprocess` console application like this:
+* For convenience, to merge databases using command line instructions, we can use `rtabmap-reprocess` console application like this (**version >=0.18 required**):
 ```bash
 $ rtabmap-reprocess "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
 ```

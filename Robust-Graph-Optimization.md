@@ -64,7 +64,7 @@ The video above can be reproduced with this database: [robust_graph_optimization
 You should then see mapping like the introduction video.
 
 ### Without Vertigo
-An option can be also used with TORO (it works for the other algorithms too) to detect wrong loop closures and reject them. Under "Graph Optimization" panel in the Preferences dialog, there is this parameter (`RGBD/OptimizeMaxError`, default 1):
+An option can be also used with TORO (it works for the other algorithms too) to detect wrong loop closures and reject them. Under "Graph Optimization" panel in the Preferences dialog, there is this parameter (`RGBD/OptimizeMaxError`, default 3):
  * "Reject loop closures if optimization error ratio is greater than this value (0=disabled). Ratio is computed as absolute error over standard deviation of each link. This will help to detect when a wrong loop closure is added to the graph. Not compatible with "`Optimizer/Robust`" if enabled."
 
 When large graph optimization errors are detected after a loop closure, this means that the last loop closure is a wrong loop closure. RTAB-Map can detect this and remove the link from the graph directly. 

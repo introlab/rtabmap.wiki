@@ -60,13 +60,13 @@ Open Preferences dialog and go to Source panel. Select `Database` for the "Sourc
 
 #### Processing the databases without GUI
 * For convenience, to merge databases using command line instructions, we can use `rtabmap-reprocess` console application like this (**version >=0.18 required**):
-```bash
-$ rtabmap-reprocess "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
-```
-With gravity constraints (**version >=0.19.2 required**):
-```bash
-$ rtabmap-reprocess --Optimizer/Strategy 1 --Optimizer/GravitySigma 0.3 --Mem/UseOdomGravity true "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
-```
+    ```bash
+    $ rtabmap-reprocess "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
+    ```
+* With gravity constraints (**version >=0.19.5 required**):
+    ```bash
+    $ rtabmap-reprocess --Optimizer/Strategy 1 --Optimizer/GravitySigma 0.3 --Mem/UseOdomGravity true "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
+    ```
 
 ### 6. (Optional) Post-Processing
 To optimize the map even more, click on Tools->Post-processing, check Detect more loop closures and/or SBA, then click "Ok". Wait until the process has finished.

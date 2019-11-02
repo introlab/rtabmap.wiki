@@ -76,6 +76,13 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
     [[doc/Tutorials/MultiSessionTango/export.jpg]]
     [[doc/Tutorials/MultiSessionTango/mesh.jpg]]
 
+#### Without GUI
+* **version >=0.19.6 required** (`--multiband` option only available when RTAB-Map is built with [AliceVision](https://alicevision.org/) support):
+    ```bash
+    $ rtabmap-export --texture --texture_size 4096 --texture_range 3 --poisson_depth 9 --max_polygons 500000 --multiband --color_radius 0 --no_clean  merged.db
+    ```
+
+
 ## Other examples with Tango
 The following examples are single session mapping, but have very similar workflow than shown in this tutorial to re-process the database. In these cases, the databases have been re-processed with different parameters to get more loop closures than with the default parameters.
 1. [Indoor/Office](http://official-rtab-map-forum.67519.x6.nabble.com/Adding-more-loop-detection-in-post-processing-td2643.html)

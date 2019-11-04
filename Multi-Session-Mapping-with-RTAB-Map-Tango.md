@@ -83,7 +83,7 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
     ```
 
 ## Example with Docker
- * For convenience, the console tools that we described in previous sections can be also called from the latest [RTAB-Map's docker images](https://hub.docker.com/r/introlab3it/rtabmap/). Here are all corresponding commands to reproduce the results:
+ * For convenience, the console tools that we described in previous sections can be also called from the latest [RTAB-Map's docker images](https://github.com/introlab/rtabmap/wiki/Installation#docker). Here are all corresponding commands to reproduce the results:
 
     ``` bash
     # Merge the databases

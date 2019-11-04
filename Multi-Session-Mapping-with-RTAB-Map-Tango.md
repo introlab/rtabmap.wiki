@@ -65,7 +65,7 @@ Open Preferences dialog and go to Source panel. Select `Database` for the "Sourc
     ```
 * With gravity constraints (**version >=0.19.5 required**):
     ```bash
-    $ rtabmap-reprocess --Optimizer/Strategy 1 --Optimizer/GravitySigma 0.3 --Mem/UseOdomGravity true "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
+    $ rtabmap-reprocess --Optimizer/GravitySigma 0.3 --Mem/UseOdomGravity true "chalet1.db;chalet2.db;chalet3.db;chalet4.db" merged.db
     ```
 
 ### 6. (Optional) Post-Processing
@@ -82,6 +82,35 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
     $ rtabmap-export --texture --texture_size 4096 --texture_range 3 --poisson_depth 9 --max_polygons 500000 --multiband --color_radius 0 --no_clean  merged.db
     ```
 
+## Example with Docker
+ * For convenience, the console tools that we described in previous sections can be also called from the latest [RTAB-Map's docker images](https://hub.docker.com/r/introlab3it/rtabmap/). Here are all corresponding commands to reproduce the results:
+
+    ``` bash
+    # Merge the databases
+    $ docker run -it -v --user $(id -u):$(id -g) \
+       ~/Downloads/MultiSessionTango:/root/MultiSessionTango \
+       introlab3it/rtabmap:latest \
+       rtabmap-reprocess \
+          --Optimizer/GravitySigma 0.3 \
+          --Mem/UseOdomGravity true \
+          "chalet1.db;chalet2.db;chalet3.db;chalet4.db" \
+           /root/MultiSessionTango/merged.db
+
+    # Export texture mesh
+    $ docker run -it -v --user $(id -u):$(id -g) \
+       ~/Downloads/MultiSessionTango:/root/MultiSessionTango \
+       introlab3it/rtabmap:latest \
+       rtabmap-export \
+          --texture \
+          --texture_size 4096 \
+          --texture_range 3 \
+          --poisson_depth 9 \
+          --max_polygons 500000 \
+          --multiband \
+          --color_radius 0 \
+          --no_clean \
+          /root/MultiSessionTango/merged.db
+    ```
 
 ## Other examples with Tango
 The following examples are single session mapping, but have very similar workflow than shown in this tutorial to re-process the database. In these cases, the databases have been re-processed with different parameters to get more loop closures than with the default parameters.

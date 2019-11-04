@@ -144,9 +144,7 @@ $ sudo make install
 * Docker files: https://github.com/introlab/rtabmap/tree/master/docker
 * Images available from `introlab3it/rtabmap`:
     * `xenial`, `16.04`, `latest`
-    * `zesty`, `17.04`
     * `bionic`, `18.04`
-    * `cosmic`, `18.10`
     * `disco`, `19.04`
     * `eoan`, `19.10`
  * To reproduce results of the following paper, see this [docker file](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018):

@@ -87,18 +87,18 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
 
     ``` bash
     # Merge the databases
-    $ docker run -it -v --user $(id -u):$(id -g) \
-       ~/Downloads/MultiSessionTango:/root/MultiSessionTango \
+    $ docker run -it --rm -v ~/Downloads/MultiSessionTango:/MultiSessionTango \
+       --workdir /MultiSessionTango --user $(id -u):$(id -g)\
        introlab3it/rtabmap:latest \
        rtabmap-reprocess \
           --Optimizer/GravitySigma 0.3 \
           --Mem/UseOdomGravity true \
           "chalet1.db;chalet2.db;chalet3.db;chalet4.db" \
-           /root/MultiSessionTango/merged.db
+          merged.db
 
     # Export texture mesh
-    $ docker run -it -v --user $(id -u):$(id -g) \
-       ~/Downloads/MultiSessionTango:/root/MultiSessionTango \
+    $ docker run -it --rm -v ~/Downloads/MultiSessionTango:/MultiSessionTango \
+       --workdir /MultiSessionTango --user $(id -u):$(id -g) \
        introlab3it/rtabmap:latest \
        rtabmap-export \
           --texture \
@@ -109,7 +109,7 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
           --multiband \
           --color_radius 0 \
           --no_clean \
-          /root/MultiSessionTango/merged.db
+          merged.db
     ```
 
 ## Other examples with Tango

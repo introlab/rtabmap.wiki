@@ -140,6 +140,17 @@ $ sudo make install
 
 ## Docker <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/docker.png" alt="Docker" height="20"/>
 * Docker repository: [intolab3it/rtabmap](https://hub.docker.com/r/introlab3it/rtabmap/)
+* Docker files: https://github.com/introlab/rtabmap/tree/master/docker
+* Images available from `introlab3it/rtabmap`:
+    * `xenial`, `16.04`, `latest`
+    * `zesty`, `17.04`
+    * `bionic`, `18.04`
+    * `cosmic`, `18.10`
+    * `disco`, `19.04`
+    * `eoan`, `19.10`
+ * To reproduce results of the following paper, see this [page](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018):
+     > M. Labbé and F. Michaud, “RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation,” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019. ([pdf](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)) ([Wiley](https://doi.org/10.1002/rob.21831))
+
 #### RTAB-Map Desktop (ubuntu 16.04)
 
 ```bash
@@ -186,6 +197,8 @@ $ docker pull introlab3it/rtabmap:latest
    ```bash
     $ docker run --privileged -e "DISPLAY=unix$DISPLAY" -v="/tmp/.X11-unix:/tmp/.X11-unix:rw"  -i -t --rm rtabmap3d rtabmap
     ```
+#### RTAB-Map console tools
+ * For examples how to use RTAB-Map console tools with docker, see https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango#example-with-docker
 
 #### RTAB-Map Tango (APK)
 ```bash

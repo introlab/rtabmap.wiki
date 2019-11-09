@@ -147,8 +147,8 @@ $ sudo make install
     * `bionic`, `18.04`
     * `tango`, `tango-dev`, `android-deps`
     * `jfr2018`
-        * To reproduce results of the following paper, see this [docker file](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018):
-     > M. Labbé and F. Michaud, “RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation,” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019. ([pdf](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)) ([Wiley](https://doi.org/10.1002/rob.21831))
+        * Image used to [reproduce results](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018) of the following paper:
+         > M. Labbé and F. Michaud, “RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation,” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019. ([pdf](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)) ([Wiley](https://doi.org/10.1002/rob.21831))
 
 #### RTAB-Map Desktop (ubuntu 16.04)
 

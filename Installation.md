@@ -241,6 +241,8 @@ $ eclipse
 
 ## Raspberry Pi <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" height="20"/>
 
+_**This walkthrough should be updated for Raspberry Pi 4.**_
+
 The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu):
 
 

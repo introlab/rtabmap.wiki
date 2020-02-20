@@ -2,7 +2,8 @@
 ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/icp?pixel)
 In this page, I'll discuss about why ICP (Iterative Closest Point) is deactivated by default (for RGB-D cameras). For some cases, enabling ICP will increase precision of the loop closure and the visual odometry. However for some other cases, it will add difficult detectable errors. The next sections show two cases: where ICP helps to give better transformations and where ICP doesn't help at all, even increase the error.
 
-**Note that for lidar**, ICP works pretty well as the scans are generally very accurate: the field of view is large and range accuracy is very good. This article is about using ICP with RGB-D cameras, though same issues could happen with lidar in environments with low geometry (e.g., long corridor).
+**Note that for lidar**, ICP works pretty well as the scans are generally very accurate: the field of view is large and range accuracy is very good. This article is about using ICP with RGB-D cameras, though same issues could happen with lidar in environments with low geometry (e.g., long corridor). For more camera versus lidar comparisons and ICP issues, see 
+ * M. Labbé and F. Michaud, “[RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation](https://doi.org/10.1002/rob.21831),” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019.
 
 ## A good case for ICP
 

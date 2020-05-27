@@ -310,27 +310,30 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 * [MacPorts](https://www.macports.org/):
 
     ```bash
-    $ sudo port install libpcl +qt4_mac
+    $ sudo port install vtk +qt5
+    $ sudo port install libpcl +openmp
     ```
-
-* Manually:
-    1. Install [CMake](http://www.cmake.org/cmake/resources/software.html)
-    2. Install [Qt4 libraries](http://qt.nokia.com/downloads/downloads#qt-lib)
-    3. Install [OpenCV2.4+](http://opencv.org)
-    4. Install [PCL 1.7 dependencies](http://www.pointclouds.org/downloads/macosx.html) for Mac OS X:
-        * boost, 
-        * Eigen, 
-        * FLANN, 
-        * VTK with Qt support, 
-        * QHull, 
-        * OpenNI
-    5. Download PCL 1.7 [source](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.7.1):
-
+* If MacPorts fails to build PCL, build [PCL from source](https://github.com/PointCloudLibrary/pcl/releases). At least MacPorts would have already installed all PCL dependencies. Here is how to build/install latest PCL:
+      
     ```bash
-    $ cd pcl-1.7.X-src
+    $ git clone https://github.com/PointCloudLibrary/pcl.git
+    $ cd pcl
     $ mkdir build
     $ cd build
     $ cmake -DCMAKE_BUILD_TYPE=Release ..
+    $ make -j4
+    $ sudo make install
+    ```
+* Build/Install [OpenCV](https://github.com/opencv/opencv/releases) with [opencv_contrib](https://github.com/opencv/opencv_contrib/releases):
+
+    ```bash
+    $ cd ~
+    $ git clone https://github.com/opencv/opencv.git
+    $ git clone https://github.com/opencv/opencv_contrib.git
+    $ cd opencv
+    $ mkdir build
+    $ cd build
+    $ cmake -DCMAKE_BUILD_TYPE=Release -DOPENCV_EXTRA_MODULES_PATH=~/opencv_contrib ..
     $ make -j4
     $ sudo make install
     ```
@@ -344,7 +347,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
     $ make
     $ make install
     ```
-2. Execute the application (named "rtabmap").
+2. Execute the application (named "rtabmap" in bin directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 

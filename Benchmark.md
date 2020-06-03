@@ -17,7 +17,7 @@
    * [Malaga2009 Parking 6L](https://github.com/introlab/rtabmap/wiki/Benchmark#malaga2009-parking-6l)
    * [UdeS 1Hz](https://github.com/introlab/rtabmap/wiki/Benchmark#udes-1hz)
 * [Videos for all datasets](https://github.com/introlab/rtabmap/wiki/Benchmark#videos-for-all-datasets)
-![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/benchmark?pixel)
+![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/benchmark?pixel)
 # Introduction
 
 This page explains how to reproduce results (like Precision/Recall curve) shown in the paper "[Appearance-Based Loop Closure Detection for Online Large-Scale and Long-Term Operation](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/b/bc/TRO2013.pdf)". 

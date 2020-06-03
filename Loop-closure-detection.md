@@ -1,5 +1,5 @@
 ## Introduction
-![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/loop-closure-detection?pixel)
+![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/loop-closure-detection?pixel)
 This simple example shows how to use RTAB-Map to process a data set.
 
 <a href="http://www.youtube.com/watch?v=LlcqK5HJeQU" target="_blank"><img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/video_screenshots/loopclosuredemo.jpeg"

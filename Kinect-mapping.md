@@ -1,4 +1,4 @@
-Tutorial about mapping an environment using a handheld Kinect. ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/kinect-mapping?pixel)
+Tutorial about mapping an environment using a handheld Kinect. ![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/kinect-mapping?pixel)
 
 * [Mapping](#mapping)  
     * [Your first map!](#yourfirstmap)  

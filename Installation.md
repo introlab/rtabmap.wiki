@@ -1,4 +1,4 @@
-[**Latest releases here!**](https://github.com/introlab/rtabmap/releases) ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/installation?pixel)
+[**Latest releases here!**](https://github.com/introlab/rtabmap/releases) ![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/installation?pixel)
 
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 

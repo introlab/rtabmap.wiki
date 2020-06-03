@@ -1,5 +1,5 @@
 Some mapping results from the winners of the IROS 2014 Kinect Navigation Contest
-![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/iros-kinect-challenge?pixel)
+![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/iros-kinect-challenge?pixel)
 ## Introduction
 
 One week before the [IROS 2014](http://www.iros2014.org) conference, I received an email from the [SV-ROS](http://www.meetup.com/SV-ROS-users/) **Maxed-Out** team telling me that they are using my code [RTAB-Map](http://introlab.github.io/rtabmap) (which is Open Source) for the [Kinect Robot Navigation Contest](http://www.iros2014.org/program/kinect-robot-navigation-contest) held during the conference. I am always glad to know when someone is using what I have done, so I said I will answer as fast as possible to any questions/problems they have before the contest. During the conference, since I was already in Chicago to present a [paper](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/e/eb/Labbe14-IROS.pdf), I met them in person and I helped them with the parametrization of the algorithm... and good surprise, **they won the contest!** See their [official press release here](http://www.meetup.com/SV-ROS-users/pages/Winning_the_IROS2014_Microsoft_Connect_Challenge/). 

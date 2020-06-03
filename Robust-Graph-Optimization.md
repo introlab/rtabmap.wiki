@@ -9,7 +9,7 @@
     * [Without GPS](#multi-session-without-gps)  
     * [With GPS](#multi-session-with-gps)  
 
-![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/robust-graph-optimization?pixel)
+![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/robust-graph-optimization?pixel)
 ***
 
 # Single Session

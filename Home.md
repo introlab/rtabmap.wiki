@@ -1,4 +1,4 @@
-Welcome to the rtabmap wiki! ![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/home?pixel)
+Welcome to the rtabmap wiki! ![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/home?pixel)
 
 ## The main sections
 * [Installation](https://github.com/introlab/rtabmap/wiki/Installation)

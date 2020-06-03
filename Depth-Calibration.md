@@ -2,7 +2,7 @@
  * [Depth Calibration](#depth-calibration)  
  * [Distortion Model](#distortion-model)  
  * [Advanced](#advanced)
-![Analytics](https://ga-beacon.appspot.com/UA-56986679-3/depth-calibration?pixel)
+![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/depth-calibration?pixel)
 ***
 
 ## Introduction

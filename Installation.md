@@ -155,13 +155,15 @@ $ sudo make install
 #### RTAB-Map Desktop (ubuntu 18.04, 20.04)
 
 ```bash
-$ docker pull introlab3it/rtabmap:bionic
-or
 $ docker pull introlab3it/rtabmap:focal
+or
+$ docker pull introlab3it/rtabmap:bionic
 ```
-* To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration#nvidia-docker2) for details: 
+* To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration#nvidia-docker2) for details if you have a nvidia GPU (if you don't have a nvidia GPU, see if the open source approach explained in 16.04 below is working for you): 
     ```docker
     FROM introlab3it/rtabmap:focal
+    # or 
+    # FROM introlab3it/rtabmap:bionic
 
     # nvidia-container-runtime
     ENV NVIDIA_VISIBLE_DEVICES \

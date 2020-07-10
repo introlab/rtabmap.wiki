@@ -251,7 +251,7 @@ To install the APK, we should uninstall the version of RTAB-Map tango from the p
 ```
 $ adb uninstall com.introlab.rtabmap
 ```
-* Install APK, 2 choices:
+* Install APK, 2 choices (Asus Zenfone AR, Lenovo Phab2Pro):
      1. Copy file on host computer then install it with `adb` from there:
         ```bash
         $ docker run --name=rtabmap-tango introlab3it/rtabmap:tango
@@ -263,7 +263,16 @@ $ adb uninstall com.introlab.rtabmap
         ```bash
         $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
-Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
+Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries. 
+
+  * For Google Project Tango tablet, use `introlab3it/rtabmap:tango-api19` image and replace `arm64-v8a` by `armeabi-v7a`:
+  
+    ```bash
+    $ docker run --name=rtabmap-tango introlab3it/rtabmap:tango-api19
+    $ docker cp rtabmap-tango:/root/rtabmap-tango/build/armeabi-v7a/app/android/bin/RTABMap-debug.apk .
+    $ docker rm rtabmap-tango # cleanup container
+    $ adb install -r RTABMap-debug.apk
+    ```
 ##### Tango Android Development (Eclipse)
 Example from an Ubuntu 16.04 host computer:
 ```bash

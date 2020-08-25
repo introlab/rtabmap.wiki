@@ -96,16 +96,8 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
         $ make -j4
         $ sudo make install
         ```
-    * (Recommended) [GTSAM](https://github.com/borglab/gtsam.git):
-        ```bash
-        $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
-        $ cd gtsam-4.0.0-alpha2
-        $ mkdir build
-        $ cd build
-        $ cmake -DGTSAM_USE_SYSTEM_EIGEN=ON -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF ..
-        $ make -j4
-        $ sudo make install
-        ```
+    * (Recommended) [GTSAM](https://gtsam.org/get_started/):
+        * Install via PPA to avoid building from source. If you install from source (version>=4), make sure to build with `cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON`.
     * (Optional) [cvsba](http://www.uco.es/investiga/grupos/ava/node/39): Follow installation instructions from [here](http://www.uco.es/investiga/grupos/ava/node/39). Their installation is not standard CMake, you need these extra steps so RTAB-Map can find it:
         ```bash
         $ mkdir /usr/local/lib/cmake/cvsba 

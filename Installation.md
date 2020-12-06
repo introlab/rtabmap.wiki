@@ -270,7 +270,7 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
 
 ## Raspberry Pi <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/raspberrypi.png" alt="Raspberry Pi" height="20"/>
 
-_**This walkthrough should be updated for Raspberry Pi 4.**_
+_**This walkthrough should be updated for Raspberry Pi 4. (the link to OpenCV source does not work and should be updated)**_
 
 The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu):
 

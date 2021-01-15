@@ -420,7 +420,7 @@ Example for Visual Studio (here 2015 is used as example)
 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
     * x64: "Start ->VS2015 x64 Native Tools Command Prompt"
 2. Install [CMake 3+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
-3. Install [OpenCV 2.4+, OpenCV 3+, OpenCV 4+](http://opencv.org)
+3. Install [OpenCV 2.4+ or OpenCV 3+ or OpenCV 4+](http://opencv.org)
 4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) or [GitHub for Windows](https://windows.github.com/) for a Git interface
 5. Install [zlib](http://www.zlib.net/)
     * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)

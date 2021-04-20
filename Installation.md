@@ -350,7 +350,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
     $ mkdir build
     $ cd build
     $ cmake -DCMAKE_BUILD_TYPE=Release ..
-    $ make -j4
+    $ make -j$(sysctl -n hw.logicalcpu)
     $ sudo make install
     ```
 * Build/Install [OpenCV](https://github.com/opencv/opencv/releases) with [opencv_contrib](https://github.com/opencv/opencv_contrib/releases):
@@ -363,7 +363,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
     $ mkdir build
     $ cd build
     $ cmake -DCMAKE_BUILD_TYPE=Release -DOPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules ..
-    $ make -j4
+    $ make -j$(sysctl -n hw.logicalcpu)
     $ sudo make install
     ```
 * Optional but recommended: Build/install [g2o](https://github.com/RainerKuemmerle/g2o).
@@ -373,7 +373,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
    $ mkdir build
    $ cd build
    $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF .. 
-   $ make -j4
+   $ make -j$(sysctl -n hw.logicalcpu)
    $ make install
    ```
 

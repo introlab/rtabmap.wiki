@@ -362,7 +362,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
     $ cd opencv
     $ mkdir build
     $ cd build
-    $ cmake -DCMAKE_BUILD_TYPE=Release -DOPENCV_EXTRA_MODULES_PATH=~/opencv_contrib ..
+    $ cmake -DCMAKE_BUILD_TYPE=Release -DOPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules ..
     $ make -j4
     $ sudo make install
     ```

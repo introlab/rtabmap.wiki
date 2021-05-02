@@ -153,6 +153,13 @@ or
 $ docker pull introlab3it/rtabmap:bionic
 ```
 * To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration#nvidia-docker2) for details if you have a nvidia GPU (if you don't have a nvidia GPU, see if the open source approach explained in 16.04 below is working for you or see intel/AMD instructions on this [page](http://wiki.ros.org/action/fullsearch/docker/Tutorials/Hardware%20Acceleration)): 
+  * Install `nvidia-docker2`:
+    ```
+    sudo apt install -y nvidia-docker2
+    sudo systemctl daemon-reload
+    sudo systemctl restart docker
+    ```
+  * Dockerfile:
     ```docker
     FROM introlab3it/rtabmap:focal
     # or 

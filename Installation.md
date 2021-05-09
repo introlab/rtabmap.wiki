@@ -343,35 +343,13 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 
 ### Source
 #### Dependencies
-* [MacPorts](https://www.macports.org/):
+To be compatible with Apple Silicon, we now use Homebrew.
+* [Homebrew](https://brew.sh/):
 
     ```bash
-    $ sudo port install vtk +qt5
-    $ sudo port install libpcl +openmp
-    ```
-* If MacPorts fails to build PCL, build [PCL from source](https://github.com/PointCloudLibrary/pcl/releases). At least MacPorts would have already installed all PCL dependencies. Here is how to build/install latest PCL:
-      
-    ```bash
-    $ git clone https://github.com/PointCloudLibrary/pcl.git
-    $ cd pcl
-    $ mkdir build
-    $ cd build
-    $ cmake -DCMAKE_BUILD_TYPE=Release ..
-    $ make -j$(sysctl -n hw.logicalcpu)
-    $ sudo make install
-    ```
-* Build/Install [OpenCV](https://github.com/opencv/opencv/releases) with [opencv_contrib](https://github.com/opencv/opencv_contrib/releases):
-
-    ```bash
-    $ cd ~
-    $ git clone https://github.com/opencv/opencv.git
-    $ git clone https://github.com/opencv/opencv_contrib.git
-    $ cd opencv
-    $ mkdir build
-    $ cd build
-    $ cmake -DCMAKE_BUILD_TYPE=Release -DOPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules ..
-    $ make -j$(sysctl -n hw.logicalcpu)
-    $ sudo make install
+    $ brew install pcl opencv@3
+    // Make sure opencv3's bin directory is in your PATH, then re-open a terminal:
+    echo 'export PATH="/opt/homebrew/opt/opencv@3/bin:$PATH"' >> ~/.zshrc
     ```
 * Optional but recommended: Build/install [g2o](https://github.com/RainerKuemmerle/g2o).
    ```bash
@@ -380,6 +358,34 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
    $ mkdir build
    $ cd build
    $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF .. 
+   $ make -j$(sysctl -n hw.logicalcpu)
+   $ make install
+   ```
+* Optional but recommended: Build/install [gtsam](https://github.com/borglab/gtsam).
+   ```bash
+   $ git clone https://github.com/borglab/gtsam.git
+   $ cd gtsam 
+   $ mkdir build
+   $ cd build
+   $ cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF .. 
+   $ make -j$(sysctl -n hw.logicalcpu)
+   $ make install
+   ```
+* Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
+   ```bash
+   $ git clone https://github.com/ethz-asl/libnabo.git
+   $ cd libnabo 
+   $ mkdir build
+   $ cd build
+   $ cmake .. 
+   $ make -j$(sysctl -n hw.logicalcpu)
+   $ make install
+
+   $ git clone https://github.com/ethz-asl/libpointmatcher.git
+   $ cd libpointmatcher 
+   $ mkdir build
+   $ cd build
+   $ cmake .. 
    $ make -j$(sysctl -n hw.logicalcpu)
    $ make install
    ```

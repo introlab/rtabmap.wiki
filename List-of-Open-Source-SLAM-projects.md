@@ -9,6 +9,7 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts)
 | [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) | Visual | 2700 | 2020 | 2021 | Maintained | University of Zaragoza | Spain |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2200 | 2014 | 2014 | EOL | Technische Universität München (TUM) | Germany |
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 1800 | 2019 | 2019 | EOL | Hong Kong University | China |
+| [maplab](https://github.com/ethz-asl/maplab) | Visual | 1600 | 2017 | 2019 | EOL | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RTAB-Map](https://github.com/introlab/rtabmap) | Visual - 2D/3D LiDAR | 1500 | 2011 | 2021 | Maintained | Université de Sherbrooke | Canada |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1400 | 2015 | 2018 | EOL | Imperial College London | United Kingdom |
 | [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 1300 | 2020 | 2020 | EOL | Stevens Institute of Technology | United States |

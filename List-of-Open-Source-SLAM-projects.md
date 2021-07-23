@@ -15,7 +15,7 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 1300 | 2020 | 2020 | EOL | Stevens Institute of Technology | United States |
 | [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) | 3D LiDAR | 1200 | 2020 | 2021 | Maintained | Massachusetts Institute of Technology (MIT), États-Unis | United States |
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1200 | 2013 | 2019 | EOL | Carnegie Mellon University | United States |
-| [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 1100 | 2018 | 2021 | EOL | Toyohashi University of Technology | Japan |
+| [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 1100 | 2018 | 2021 | Maintained | Toyohashi University of Technology | Japan |
 | [OpenVINS](https://github.com/rpng/open_vins) | Visual |  916 | 2019 | 2021 | Maintained | University of Delaware | United States |
 | [SegMap](https://github.com/rpng/open_vins) | 3D LiDAR |  837 | 2016 | 2021 | Maintained | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  774 | 2013 | 2018 | EOL | Technische Universität München (TUM) | Germany |

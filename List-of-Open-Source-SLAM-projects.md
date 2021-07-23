@@ -1,4 +1,4 @@
-Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#installation) to be able to sort columns (sorted by default by number of stars).
+Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#installation) to be able to sort columns (sorted by default by number of GitHub's stars).
 
 **Last updated: July 2021**
 

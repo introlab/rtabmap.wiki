@@ -4,8 +4,8 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts)
 
 | Approach | Type | Stars | Created | Last Update | Status | University/Compagny | Country |
 | ----------- | ----------- |----------- |-----------|----------- |----------- | ----------| ----------|
-| [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) | Visual | 6400 | 2016 | 2017 | EOL | University of Zaragoza | Spain| 
-| [Google Cartographer](https://github.com/cartographer-project/cartographer) | 2D-3D LiDAR | 5600 | 2016 | 2021 | Maintained | Google | United States |
+|[ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) |Visual |6.4K |2016 |2017 |EOL |University of Zaragoza |Spain| 
+| [Google Cartographer](https://github.com/cartographer-project/cartographer) | 2D-3D LiDAR | 5.6K | 2016 | 2021 | Maintained | Google | United States |
 | [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) | Visual | 2700 | 2020 | 2021 | Maintained | University of Zaragoza | Spain |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2200 | 2014 | 2014 | EOL | Technische Universität München (TUM) | Germany |
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 1800 | 2019 | 2019 | EOL | Hong Kong University | China |

@@ -28,3 +28,4 @@
     * [Database viewer](https://github.com/introlab/rtabmap/wiki/Tools#database-viewer) 
     * [Odometry viewer](https://github.com/introlab/rtabmap/wiki/Tools#odometry-viewer)
     * [Data recorder](https://github.com/introlab/rtabmap/wiki/Tools#data-recorder)
+* [List of Open Source SLAM projects](https://github.com/introlab/rtabmap/wiki/List-of-Open-Source-SLAM-projects)

@@ -5,6 +5,7 @@ Welcome to the rtabmap wiki! ![Analytics](https://ga-beacon-279122.nn.r.appspot.
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 * [Tools](https://github.com/introlab/rtabmap/wiki/Tools)
 * [Frequently Asked Questions](https://github.com/introlab/rtabmap/wiki/FAQ)
+* [List of Open Source SLAM projects](https://github.com/introlab/rtabmap/wiki/List-of-Open-Source-SLAM-projects)
 
 ## Home pages
  * [RTAB-Map RGB-D Mapping](http://introlab.github.io/rtabmap)

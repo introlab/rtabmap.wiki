@@ -30,7 +30,7 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 11. Open Preferences dialog again under 3D Rendering panel and uncheck "Node filtering", then press "OK":
 ![No filtering](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/no_filtering.jpeg)
 
-12. Click on File->"Export 3D clouds...". Configure the Export 3D clouds dialog like this:
+12. Click on File->"Export 3D clouds...". Restore settings, then configure the Export 3D clouds dialog like this:
 ![Export mesh dialog](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/export_mesh_dialog.jpeg)
 
 13. Wait until the generation of the mesh is done and save it (`mesh.ply`) in the `bundler` directory created previously:

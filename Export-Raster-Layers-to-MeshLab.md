@@ -11,28 +11,29 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 
 1. Download this database: [2loops_workspace_3IT.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/2loops_workspace_3IT.db)
 2. Open RTAB-Map
-3. Open the download database `2loops_workspace_3IT.db`
-4. Click on "Download all clouds (update cache)". Click `OK` for "Global map optimized". In the 3D Map view, you should see the point cloud like this:
+3. Reset all parameters to default settings (Window->Preferences->General Settings (GUI)->Reset all settings)
+4. Open the download database `2loops_workspace_3IT.db`
+5. Click on "Download all clouds (update cache)". Click `OK` for "Global map optimized". In the 3D Map view, you should see the point cloud like this:
 ![Point cloud without SBA](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/without_sba.png)
-5. **Optional** We will do a post-processing of the map to make it more straight. To do that, click on Tools->"Post-processing...". Set the parameters as below and click `OK`. Sparse Bundle Adjustment (SBA) will optimize the map with the camera positions and the matching visual features between the cameras. You will then get the point cloud as the third image. In some cases, the results may be worst with SBA, to revert post-processing, just click on Edit->"Download graph only" (with global optimized option). Detecting more loop closures give generally good results. If the environment has a lot of geometry, you can refine the links with ICP.
+6. **Optional** We will do a post-processing of the map to make it more straight. To do that, click on Tools->"Post-processing...". Set the parameters as below and click `OK`. Sparse Bundle Adjustment (SBA) will optimize the map with the camera positions and the matching visual features between the cameras. You will then get the point cloud as the third image. In some cases, the results may be worst with SBA, to revert post-processing, just click on Edit->"Download graph only" (with global optimized option). Detecting more loop closures give generally good results. If the environment has a lot of geometry, you can refine the links with ICP.
 ![Post-processing dialog](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/sba_dialog.jpeg)
 ![Post-processing progress](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/sba_progress.jpeg)
 ![Point cloud with SBA](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/with_sba.png)
 
-6. We will now export the cameras. To limit the number of cameras exported, open the Preferences menu and under 3D Rendering, set the node filtering parameters as this and click "OK" (note that in latest versions, it is called "Pose filtering" under Cloud Filtering panel):
+7. We will now export the cameras. To limit the number of cameras exported, open the Preferences menu and under 3D Rendering, set the node filtering parameters as this and click "OK" (note that in latest versions, it is called "Pose filtering" under Cloud Filtering panel):
 ![Filtering cameras](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/filtering_cameras.jpeg)
 
-7. Click on File->"Export cameras in Bundler format (*.out)..."
-8. Create a directory `bundler` and select it. The exported format is the one used by [Bundler](http://www.cs.cornell.edu/~snavely/bundler/) and [MeshLab](http://meshlab.sourceforge.net/) can import it.
-9. On older versions, you will be asked to export the cloud/mesh, press "No" as we will export the mesh using more cameras in the next steps. Now you should have the `bundler` directory filled with `cameras.out`, `list.txt` and `images` directory.
+8. Click on File->"Export cameras in Bundler format (*.out)..."
+9. Create a directory `bundler` and select it. The exported format is the one used by [Bundler](http://www.cs.cornell.edu/~snavely/bundler/) and [MeshLab](http://meshlab.sourceforge.net/) can import it.
+10. On older versions, you will be asked to export the cloud/mesh, press "No" as we will export the mesh using more cameras in the next steps. Now you should have the `bundler` directory filled with `cameras.out`, `list.txt` and `images` directory.
 
-10. Open Preferences dialog again under 3D Rendering panel and uncheck "Node filtering", then press "OK":
+11. Open Preferences dialog again under 3D Rendering panel and uncheck "Node filtering", then press "OK":
 ![No filtering](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/no_filtering.jpeg)
 
-11. Click on File->"Export 3D clouds...". Configure the Export 3D clouds dialog like this:
+12. Click on File->"Export 3D clouds...". Configure the Export 3D clouds dialog like this:
 ![Export mesh dialog](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/export_mesh_dialog.jpeg)
 
-12. Wait until the generation of the mesh is done and save it (`mesh.ply`) in the `bundler` directory created previously:
+13. Wait until the generation of the mesh is done and save it (`mesh.ply`) in the `bundler` directory created previously:
 ![Export mesh](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/export_mesh.jpeg)
 
 ## Import in MeshLab

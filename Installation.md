@@ -136,12 +136,12 @@ $ sudo make install
 * Docker repository: [intolab3it/rtabmap](https://hub.docker.com/r/introlab3it/rtabmap/)
 * Docker files: https://github.com/introlab/rtabmap/tree/master/docker
 * Images available from `introlab3it/rtabmap`:
-    * `xenial`, `16.04`, `latest`
-    * `bionic`, `18.04`
-    * `focal`, `20.04`
-    * `android24`, `android26`
-    * `tango` (`android23`), `tango-api19`
-    * `jfr2018`
+    * `xenial`, `16.04` (amd64)
+    * `bionic`, `18.04` (amd64, arm64)
+    * `focal`, `20.04`, `latest` (amd64, arm64)
+    * `android24`, `android26` (amd64)
+    * `tango` (`android23`), `tango-api19` (amd64)
+    * `jfr2018` (amd64)
         * Image used to [reproduce results](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018) of the following paper:
          > M. Labbé and F. Michaud, “RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation,” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019. ([pdf](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)) ([Wiley](https://doi.org/10.1002/rob.21831))
 

@@ -178,7 +178,7 @@ $ docker pull introlab3it/rtabmap:bionic
 * Run image:
    ```bash
     # those following 3 lines would need to be done only one time
-    $ XAUTH=/tmp/.docker.xauth
+    $ export XAUTH=/tmp/.docker.xauth
     $ touch $XAUTH
     $ xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 

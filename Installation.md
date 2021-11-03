@@ -1,4 +1,4 @@
-[**Latest releases here!**](https://github.com/introlab/rtabmap/releases) ![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/installation?pixel)
+[**Latest releases here!**](https://github.com/introlab/rtabmap/releases)
 
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 
@@ -170,6 +170,9 @@ $ docker pull introlab3it/rtabmap:bionic
         ${NVIDIA_VISIBLE_DEVICES:-all}
     ENV NVIDIA_DRIVER_CAPABILITIES \
         ${NVIDIA_DRIVER_CAPABILITIES:+$NVIDIA_DRIVER_CAPABILITIES,}graphics
+
+    # On Nvidia Jetpack, uncomment the following (https://github.com/introlab/rtabmap/issues/776):
+    # ENV LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/aarch64-linux-gnu/tegra
     ```
 * Build image:
     ```bash
@@ -190,6 +193,7 @@ $ docker pull introlab3it/rtabmap:bionic
       --env="XAUTHORITY=$XAUTH" \
       --volume="$XAUTH:$XAUTH" \
       --runtime=nvidia \
+      --network host \
       rtabmap3d \
       rtabmap
     ```

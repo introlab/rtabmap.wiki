@@ -171,6 +171,9 @@ $ docker pull introlab3it/rtabmap:bionic
     ENV NVIDIA_DRIVER_CAPABILITIES \
         ${NVIDIA_DRIVER_CAPABILITIES:+$NVIDIA_DRIVER_CAPABILITIES,}graphics
 
+    # Will be used to read/store databases on host
+    RUN mkdir -p ~/Documents/RTAB-Map
+
     # On Nvidia Jetpack, uncomment the following (https://github.com/introlab/rtabmap/issues/776):
     # ENV LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/aarch64-linux-gnu/tegra
     ```
@@ -194,6 +197,7 @@ $ docker pull introlab3it/rtabmap:bionic
       --volume="$XAUTH:$XAUTH" \
       --runtime=nvidia \
       --network host \
+      -v ~/Documents/RTAB-Map:/root/Documents/RTAB-Map \
       rtabmap3d \
       rtabmap
     ```

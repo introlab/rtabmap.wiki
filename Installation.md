@@ -351,13 +351,24 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 
 ### Source
 #### Dependencies
-To be compatible with Apple Silicon, we now use Homebrew.
+To be compatible with Apple Silicon, we now use Homebrew. Because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8.
 * [Homebrew](https://brew.sh/):
 
     ```bash
-    $ brew install pcl opencv@3
-    // Make sure opencv3's bin directory is in your PATH, then re-open a terminal:
-    echo 'export PATH="/opt/homebrew/opt/opencv@3/bin:$PATH"' >> ~/.zshrc
+    brew install qt@5 opencv@3 cmake vtk@8.2 boost cminpack eigen flann glew libomp libpcap libusb qhull
+    brew link vtk@8.2 opencv@3
+    # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
+    brew link --force qt5
+    ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/mkspecs $HOMEBREW_PREFIX/mkspecs
+    ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/plugins $HOMEBREW_PREFIX/plugins
+
+    git clone https://github.com/PointCloudLibrary/pcl
+    cd pcl
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
     ```
 * Optional but recommended: Build/install [g2o](https://github.com/RainerKuemmerle/g2o).
    ```bash

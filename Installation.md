@@ -398,16 +398,18 @@ To be compatible with Apple Silicon, we now use Homebrew.
    $ make install
    ```
 
+* Install SDK of the camera you want to use.
+
 #### Build RTAB-Map
 1. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
     ```bash
     $ git clone https://github.com/introlab/rtabmap.git rtabmap
     $ cd rtabmap/build
     $ cmake ..
-    $ make
+    $ make -j4
     $ make install
     ```
-2. Execute the application (named "rtabmap" in bin directory).
+2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 

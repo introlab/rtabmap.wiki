@@ -12,7 +12,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
          * [RTAB-Map Tango](#rtab-map-tango-apk)
      * [Raspberry Pi](#raspberrypi)
      * [Mac OS X](#macosx)
-         * [iOS](#ios)
+     * [iOS](#ios)
      * [Windows](#windows)
      * [Sensor Issues](#issues)
  * [Uninstall](#uninstall)
@@ -435,7 +435,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
 
 <a name="ios"/>
 
-### iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
+## iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
 For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS:
 ```
 $ git clone https://github.com/introlab/rtabmap.git rtabmap

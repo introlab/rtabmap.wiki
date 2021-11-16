@@ -3,6 +3,7 @@
     * [ROS Version](https://github.com/introlab/rtabmap_ros#rtabmap_ros)  
     * [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu)
     * [Mac OS X](https://github.com/introlab/rtabmap/wiki/Installation#macosx)
+    * [iOS](https://github.com/introlab/rtabmap/wiki/Installation#ios)
     * [Windows](https://github.com/introlab/rtabmap/wiki/Installation#windows)
     * [Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap)
     * [Raspberry Pi](https://github.com/introlab/rtabmap/wiki/Installation#raspberrypi)

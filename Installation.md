@@ -12,6 +12,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
          * [RTAB-Map Tango](#rtab-map-tango-apk)
      * [Raspberry Pi](#raspberrypi)
      * [Mac OS X](#macosx)
+         * [iOS](#ios)
      * [Windows](#windows)
      * [Sensor Issues](#issues)
  * [Uninstall](#uninstall)

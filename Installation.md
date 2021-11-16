@@ -351,9 +351,17 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 
 ### Source
 #### Dependencies
-To be compatible with Apple Silicon, we now use Homebrew. Because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8.
+To be compatible with Apple Silicon, we now use Homebrew.
 * [Homebrew](https://brew.sh/):
-
+   * For Mac Intel:
+   ```bash
+   brew install pcl opencv cmake
+   # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
+   brew link --force qt5
+   ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/mkspecs $HOMEBREW_PREFIX/mkspecs
+   ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/plugins $HOMEBREW_PREFIX/plugins
+   ```
+   * For Mac Apple Silicon (M1), because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8:
     ```bash
     brew install qt@5 opencv@3 cmake vtk@8.2 boost cminpack eigen flann glew libomp libpcap libusb qhull
     brew link vtk@8.2 opencv@3

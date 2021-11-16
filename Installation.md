@@ -363,6 +363,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
    ```
    * For Mac Apple Silicon (M1), because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8:
     ```bash
+    brew remove pcl opencv
     brew install qt@5 opencv@3 cmake vtk@8.2 boost cminpack eigen flann glew libomp libpcap libusb qhull
     brew link vtk@8.2 opencv@3
     # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):

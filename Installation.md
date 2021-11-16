@@ -433,7 +433,8 @@ To be compatible with Apple Silicon, we now use Homebrew.
 2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
-<a name="issues"/>
+<a name="ios"/>
+
 ### iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
 For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS:
 ```

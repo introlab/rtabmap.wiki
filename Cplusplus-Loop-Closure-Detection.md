@@ -208,7 +208,7 @@ In your directory:
  $ make
  $ ./example "PATH_TO_A_DIRECTORY_OF_IMAGES"
 ```
-For image samples to test, download [this](https://github.com/introlab/rtabmap/raw/master/bin/data/samples.zip)... so you can do:
+For image samples to test, download [this](https://github.com/introlab/rtabmap/raw/master/data/samples.zip)... so you can do:
  
  ```bash
  ./example samples

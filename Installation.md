@@ -463,8 +463,9 @@ Then open XCode project located in [rtabmap/app/ios](https://github.com/introlab
     * [Kinect for Windows SDK 2.0](https://www.microsoft.com/en-ca/download/details.aspx?id=44561) + [Kinect for Windows Runtime 2.0](https://www.microsoft.com/en-ca/download/details.aspx?id=44559)
 * **Installation errors:** 
     * [Update OpenCL](https://streamcomputing.eu/blog/2015-03-16/how-to-install-opencl-on-windows/) if you have "`The procedure entry point clReleaseDevice cound not be located in the dynamic link library OpenCL.dll`"
-    * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-ca/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
-    * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
+    * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
+    * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
+    * [Install visual studio 2012 redistributable](https://www.microsoft.com/en-US/Download/details.aspx?id=30679) if you have "`Missing MSVCR110.dll`".
     * [Install visual studio 2010 redistributable](https://www.microsoft.com/en-US/Download/details.aspx?id=14632) if you have "`Missing MSVCR100.dll`".
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 

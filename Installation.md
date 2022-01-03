@@ -263,7 +263,7 @@ $ adb uninstall com.introlab.rtabmap
 * Install APK, 2 choices:
      1. Copy file on host computer then install it with `adb` from there:
         ```bash
-        $ docker run --name=rtabmap-tango introlab3it/rtabmap:android26
+        $ docker run --name=rtabmap-android introlab3it/rtabmap:android26
         $ docker cp rtabmap-android:/root/rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk .
         $ docker rm rtabmap-android # cleanup container
         $ adb install -r RTABMap-debug.apk

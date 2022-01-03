@@ -9,6 +9,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
          * [RTAB-Map Desktop (Ubuntu 18.04, 20.04 with Nvidia)](#rtab-map-desktop-ubuntu-1804-2004)
          * [RTAB-Map Desktop (Ubuntu 16.04)](#rtab-map-desktop-ubuntu-1604)
          * [RTAB-Map Console tools](#rtab-map-console-tools)
+         * [RTAB-Map ARCore](#rtab-map-arcore-apk)
          * [RTAB-Map Tango](#rtab-map-tango-apk)
      * [Raspberry Pi](#raspberrypi)
      * [Mac OS X](#macosx)
@@ -250,6 +251,27 @@ $ docker pull introlab3it/rtabmap:latest
     ```
 #### RTAB-Map console tools
  * For examples how to use RTAB-Map console tools with docker, see https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango#example-with-docker
+
+#### RTAB-Map ARCore (APK)
+```bash
+$ docker pull introlab3it/rtabmap:android26
+```
+To install the APK, we should uninstall the version of RTAB-Map ARCore from the phone (installed by Play Store), drag and drop app to uninstall, or do:
+```
+$ adb uninstall com.introlab.rtabmap
+```
+* Install APK, 2 choices:
+     1. Copy file on host computer then install it with `adb` from there:
+        ```bash
+        $ docker run --name=rtabmap-tango introlab3it/rtabmap:android26
+        $ docker cp rtabmap-android:/root/rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk .
+        $ docker rm rtabmap-android # cleanup container
+        $ adb install -r RTABMap-debug.apk
+        ```
+    2. Call `adb` from container:
+        ```bash
+        $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:android26 adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+        ```
 
 #### RTAB-Map Tango (APK)
 ```bash

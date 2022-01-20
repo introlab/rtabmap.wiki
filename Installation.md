@@ -374,7 +374,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 
 ### Source
 #### Dependencies
-To be compatible with Apple Silicon, we now use Homebrew.
+To be compatible with Apple Silicon, we now use Homebrew. For packages built from source, normally they should build from their latest version, otherwise you can see the git version I used for each of them at the time I tested it.
 * [Homebrew](https://brew.sh/):
    * For Mac Intel:
    ```bash
@@ -396,6 +396,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
 
     git clone https://github.com/PointCloudLibrary/pcl
     cd pcl
+    git checkout af3a2ea43447c9e0d2b3757fedb8f5a09d3ea93e
     mkdir build
     cd build
     cmake ..
@@ -406,6 +407,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
    ```bash
    $ git clone https://github.com/RainerKuemmerle/g2o.git
    $ cd g2o 
+   $ git checkout 51418354ad0c4f038644b5e9523f063a790f7d18
    $ mkdir build
    $ cd build
    $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF .. 
@@ -416,6 +418,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
    ```bash
    $ git clone https://github.com/borglab/gtsam.git
    $ cd gtsam 
+   $ git checkout ab92779b25b04b376fbbd1846bbbd21904c50e7a
    $ mkdir build
    $ cd build
    $ cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF .. 
@@ -426,6 +429,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
    ```bash
    $ git clone https://github.com/ethz-asl/libnabo.git
    $ cd libnabo 
+   $ git checkout 3cab7eed92bd5d4aed997347b8c8a2692a83a532
    $ mkdir build
    $ cd build
    $ cmake .. 
@@ -434,6 +438,7 @@ To be compatible with Apple Silicon, we now use Homebrew.
 
    $ git clone https://github.com/ethz-asl/libpointmatcher.git
    $ cd libpointmatcher 
+   $ git checkout 76f99fce0fe69e6384102a0343fdf8d262626e1f
    $ mkdir build
    $ cd build
    $ cmake .. 

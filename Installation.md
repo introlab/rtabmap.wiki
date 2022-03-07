@@ -463,7 +463,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
 <a name="ios"/>
 
 ## iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
-For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS (make sure `curl` CLI is installed):
+For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS (`curl`, `cmake` and XCode should be manually installed):
 ```
 $ git clone https://github.com/introlab/rtabmap.git rtabmap
 $ cd rtabmap/app/ios/RTABMapApp/Libraries

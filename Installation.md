@@ -571,10 +571,6 @@ Example for Visual Studio (here 2015 is used as example)
 
 # Issues
 
-## Windows High CPU Usage
-
-This can be related to OpenMP, try setting environment variable OMP_WAIT_POLICY to passive.
-
 ## Depth not registered to RGB
 * If you see a misalignment between the depth and the RGB or the point cloud is mirrored when using source from OpenNI-PCL, see this [page](https://github.com/PointCloudLibrary/pcl/wiki/MacOS) on PCL project. 
 

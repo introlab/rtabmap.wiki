@@ -1,4 +1,4 @@
-[**Latest releases here!**](https://github.com/introlab/rtabmap/releases)
+[**Latest releases here!**](https://bit.ly/36L6bnH)
 
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 

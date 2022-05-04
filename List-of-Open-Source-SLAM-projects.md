@@ -17,7 +17,7 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1200 | 2013 | 2019 | EOL | Carnegie Mellon University | United States |
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 1100 | 2018 | 2021 | Maintained | Toyohashi University of Technology | Japan |
 | [OpenVINS](https://github.com/rpng/open_vins) | Visual |  916 | 2019 | 2021 | Maintained | University of Delaware | United States |
-| [SegMap](https://github.com/rpng/open_vins) | 3D LiDAR |  837 | 2016 | 2021 | Maintained | ETH Zurich (ETHZ-ASL) | Switzerland |
+| [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  837 | 2016 | 2021 | Maintained | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  774 | 2013 | 2018 | EOL | Technische Universität München (TUM) | Germany |
 | [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  715 | 2013 | 2013 | EOL | University of Oxford | United Kingdom |
 | [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  671 | 2016 | 2016 | EOL | University of California, Berkeley | United States |

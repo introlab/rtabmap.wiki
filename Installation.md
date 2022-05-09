@@ -493,7 +493,7 @@ Then open XCode project located in [rtabmap/app/ios](https://github.com/introlab
     * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
     * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
     * [Install visual studio 2012 redistributable](https://www.microsoft.com/en-US/Download/details.aspx?id=30679) if you have "`Missing MSVCR110.dll`".
-    * [Install visual studio 2010 redistributable](https://www.microsoft.com/en-US/Download/details.aspx?id=14632) if you have "`Missing MSVCR100.dll`".
+    * [Install visual studio 2010 redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=26999) if you have "`Missing MSVCR100.dll`".
 * Issues:
     * High CPU Usage (100% all cores/threads): Most of the cases, this is related to OpenMP, try setting environment variable OMP_WAIT_POLICY to passive.
 

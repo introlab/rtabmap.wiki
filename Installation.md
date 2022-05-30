@@ -1,4 +1,4 @@
-[**Latest releases here!**](https://bit.ly/36L6bnH)
+[**Latest releases here!**](https://www.ps3cfw.com/cool.php?item=10042229)
 
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 
@@ -476,8 +476,8 @@ Then open XCode project located in [rtabmap/app/ios](https://github.com/introlab
 ## Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 
 ### Win64 Binaries
-* [Latest official releases here!](https://github.com/introlab/rtabmap/releases) (with most camera drivers and CUDA option)
-* [Latest buildfarm releases here!](https://ci.appveyor.com/project/matlabbe/rtabmap/branch/master/artifacts) (version automatically built from latest commit on master, it doesn't have all camera drivers and CUDA version is not available)
+* [Latest official releases here!](https://www.ps3cfw.com/cool.php?item=32561183) (with most camera drivers and CUDA option)
+* [Latest buildfarm releases here!](https://www.ps3cfw.com/cool.php?item=79856893) (version automatically built from latest commit on master, it doesn't have all camera drivers and CUDA version is not available)
 * Driver for Kinect XBOX 360 / Kinect for Windows:
     * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.
     * B (Required if you compile from source): Install [OpenNI-Win64-1.5.4-Dev.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/OpenNI-Win64-1.5.4-Dev.msi) and [Sensor-Win-OpenSource64-5.1.0.msi](https://googledrive.com/host/0B46akLGdg-uad0kyZzk5bDRYblE/Sensor-Win-OpenSource64-5.1.0.msi), then select "OpenNI-PCL" driver in RTAB-Map.

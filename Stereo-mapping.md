@@ -83,6 +83,8 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
  * Back to Preferences dialog under Source tab, select `stereo20Hz_test.avi` video file and check the "Rectify image" checkbox:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video6.jpeg)
  * Check also "Generate disparity image and convert it to depth" to get better disparity estimation for this kind of environment.
+   * Other option is to change the local stereo matching approach under Preferences (Advanced)->Stereo, uncheck "Use optical flow" and increase Window height to 15:
+     ![stereo_SSD](https://user-images.githubusercontent.com/2319645/179018185-b0bfae87-92d6-4087-ba37-3e682758a903.png)
  * Close the Preferences dialog.
  * Click on "New database", then press "Start"! When the mapping is finished, you should have something like this:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video7.jpeg)

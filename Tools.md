@@ -11,7 +11,7 @@ You can browse images in the database and add/remove loop closures. Explore also
 ## Odometry viewer
 This tool is a simple application from the terminal to try different odometry approaches implemented in RTAB-Map. This mostly the same as in RTAB-Map->Edit->Preferences->Odometry->"Test odometry" but from the terminal. Look at the examples shown in the usage below.
 
-**_EDIT: this tool has not been continuously updated over time and may not have all options available with the RTAB-Map->Edit->Preferences->Odometry->"Test odometry". If you want to record a database like the example below, use the action RTAB-Map->Tools->"Data recorder..." in the standalone app_**. 
+**_EDIT: this tool has not been continuously updated over the years and may not have all options available with the RTAB-Map->Edit->Preferences->Odometry->"Test odometry". If you want to record a database like the example below, use the action RTAB-Map->Tools->"Data recorder..." in the standalone app_**. 
 
  ```
 $ rtabmap-odometryViewer

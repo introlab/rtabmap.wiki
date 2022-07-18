@@ -10,6 +10,9 @@ You can browse images in the database and add/remove loop closures. Explore also
 
 ## Odometry viewer
 This tool is a simple application from the terminal to try different odometry approaches implemented in RTAB-Map. This mostly the same as in RTAB-Map->Edit->Preferences->Odometry->"Test odometry" but from the terminal. Look at the examples shown in the usage below.
+
+**_EDIT: this tool has not been continously updated over time and may not have all options available with the RTAB-Map->Edit->Preferences->Odometry->"Test odometry". If you want to record a database like the example below, use the action RTAB-Map->Tools->"Data recorder..." in the standalone app_**. 
+
  ```
 $ rtabmap-odometryViewer
 Usage:
@@ -51,7 +54,7 @@ Examples:
   odometryViewer -icp -in 0.05 -i 30                   ICP example
 ```
 
-Using this database: [input.db](https://docs.google.com/uc?id=0B46akLGdg-uaUnowOFpkM0RTUEE), the four techniques are compared:
+Using a database called input.db (_not available for download anymore_), the four techniques are compared:
 
  * In order: SURF, SIFT, BRIEF/FAST and ICP
 

@@ -11,7 +11,7 @@ You can browse images in the database and add/remove loop closures. Explore also
 ## Odometry viewer
 This tool is a simple application from the terminal to try different odometry approaches implemented in RTAB-Map. This mostly the same as in RTAB-Map->Edit->Preferences->Odometry->"Test odometry" but from the terminal. Look at the examples shown in the usage below.
 
-**_EDIT: this tool has not been continously updated over time and may not have all options available with the RTAB-Map->Edit->Preferences->Odometry->"Test odometry". If you want to record a database like the example below, use the action RTAB-Map->Tools->"Data recorder..." in the standalone app_**. 
+**_EDIT: this tool has not been continuously updated over time and may not have all options available with the RTAB-Map->Edit->Preferences->Odometry->"Test odometry". If you want to record a database like the example below, use the action RTAB-Map->Tools->"Data recorder..." in the standalone app_**. 
 
  ```
 $ rtabmap-odometryViewer
@@ -70,6 +70,8 @@ Using a database called input.db (_not available for download anymore_), the fou
 
 ## Data recorder
 This tool can be used to record images from a webcam or an OpenNI camera (with depth) to RTAB-Map database format, which can be after used as input for RTAB-Map.
+
+_**EDIT: this tool has not been continuously updated over the years and may not have all camera options available in the standalone. With the standalone UI, you can record using Tools->"Data recorder...".**_
 
  ```
 $ rtabmap-dataRecorder

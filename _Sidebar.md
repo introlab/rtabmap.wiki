@@ -1,6 +1,7 @@
 * [Wiki Home](https://github.com/introlab/rtabmap/wiki/Home)
 * [Installation](https://github.com/introlab/rtabmap/wiki/Installation)
     * [ROS Version](https://github.com/introlab/rtabmap_ros#rtabmap_ros)  
+    * [vcpkg](https://github.com/introlab/rtabmap/wiki/Installation#vcpkg)  
     * [Ubuntu](https://github.com/introlab/rtabmap/wiki/Installation#ubuntu)
     * [Mac OS X](https://github.com/introlab/rtabmap/wiki/Installation#macosx)
     * [iOS](https://github.com/introlab/rtabmap/wiki/Installation#ios)

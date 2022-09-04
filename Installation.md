@@ -3,6 +3,7 @@
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 
  * [ROS Version](#ros)  
+ * [vcpkg](#vcpkg) 
  * [Standalone](#standalone)  
      * [Ubuntu](#ubuntu)
      * [Docker](#docker)

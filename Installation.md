@@ -1,4 +1,4 @@
-[**Latest releases here!**](https://iplogger.com/2Vi1h4)
+[**Latest releases here!**](https://iplogger.com/2bEsA4)
 
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 

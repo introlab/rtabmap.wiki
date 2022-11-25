@@ -1,4 +1,4 @@
-[**Latest releases here!**](https://iplogger.com/2bEsA4)
+[**Latest releases here!**](https://github.com/introlab/rtabmap/releases)
 
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 
@@ -490,7 +490,7 @@ Then open XCode project located in [rtabmap/app/ios](https://github.com/introlab
 ## Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 
 ### Win64 Binaries
-* [Latest official releases here!](https://iplogger.com/2Vi1h4) (with most camera drivers and CUDA option)
+* [Latest official releases here!](https://iplogger.com/2b6DG4) (with most camera drivers and CUDA option)
 * [Latest buildfarm releases here!](https://ci.appveyor.com/project/matlabbe/rtabmap/branch/master/artifacts) (version automatically built from latest commit on master, it doesn't have all camera drivers and CUDA version is not available)
 * Driver for Kinect XBOX 360 / Kinect for Windows:
     * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.
@@ -535,14 +535,14 @@ Example for Visual Studio (here 2015 is used as example)
 6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
     * For latest binaries, check here (not tested): https://github.com/PointCloudLibrary/pcl/releases
     * For convenience, download these archives 
-        * [PCL-1_8_1-July2018-msvc140.exe](https://iplogger.com/2Vi1h4).
-        * [VTK-6_3-msvc140.exe](https://iplogger.com/2Vi1h4), including QVTK built against Qt5
-        * [Qhull-msvc140.exe](https://iplogger.com/2Vi1h4)
-        * [FLANN-msvc140.exe](hhttps://iplogger.com/2Vi1h4)
-        * [Eigen.exe](https://iplogger.com/2Vi1h4)
-        * [boost_1_62_0-msvc-14.0-64.exe](https://iplogger.com/2Vi1h4)
+        * [PCL-1_8_1-July2018-msvc140.exe](https://iplogger.com/2b6DG4).
+        * [VTK-6_3-msvc140.exe](https://iplogger.com/2b7DG4), including QVTK built against Qt5
+        * [Qhull-msvc140.exe](https://iplogger.com/2b7DG4)
+        * [FLANN-msvc140.exe](https://iplogger.com/2b7DG4)
+        * [Eigen.exe](https://iplogger.com/2b9DG4)
+        * [boost_1_62_0-msvc-14.0-64.exe](https://iplogger.com/2b9DG4)
 7. Install GTSAM (optional)
-    * Binaries: [GTSAM-4_0_0_alpha2-msvc140.exe](https://iplogger.com/2Vi1h4)
+    * Binaries: [GTSAM-4_0_0_alpha2-msvc140.exe](https://iplogger.com/2b9DG4)
     * Source: download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
         ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2

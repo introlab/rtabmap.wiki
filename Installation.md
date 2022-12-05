@@ -477,14 +477,13 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
 <a name="ios"/>
 
 ## iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
-For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS (`curl`, `cmake` and XCode should be manually installed with homebrew):
+For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS (`curl`, `cmake` and XCode should be manually installed):
 ```
-brew install git cmake curl
-git clone https://github.com/introlab/rtabmap.git rtabmap
-cd rtabmap/app/ios/RTABMapApp
-./install_deps.sh
+$ git clone https://github.com/introlab/rtabmap.git rtabmap
+$ cd rtabmap/app/ios/RTABMapApp
+$ ./install_deps.sh
 ```
-Known [issue](https://github.com/introlab/rtabmap/issues/937). Note that the installation script has been tested on **Apple Silicon only**. Then open XCode project located in [rtabmap/app/ios](https://github.com/introlab/rtabmap/tree/master/app/ios). Connect your iPhone/iPad with LiDAR, select it in XCode then press "Play" button. It should build, install and launch the App on your device. 
+Note that the installation script has been tested on **Apple Silicon only**. Then open XCode project located in [rtabmap/app/ios](https://github.com/introlab/rtabmap/tree/master/app/ios). Connect your iPhone/iPad with LiDAR, select it in XCode then press "Play" button. It should build, install and launch the App on your device. 
 
 <a name="windows"/>
 

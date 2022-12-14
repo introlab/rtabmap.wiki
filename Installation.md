@@ -535,14 +535,14 @@ Example for Visual Studio (here 2015 is used as example)
 6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
     * For latest binaries, check here (not tested): https://github.com/PointCloudLibrary/pcl/releases
     * For convenience, download these archives 
-        * [PCL-1_8_1-July2018-msvc140.exe](https://iplogger.com/2b6DG4).
-        * [VTK-6_3-msvc140.exe](https://iplogger.com/2b7DG4), including QVTK built against Qt5
-        * [Qhull-msvc140.exe](https://iplogger.com/2b7DG4)
-        * [FLANN-msvc140.exe](https://iplogger.com/2b7DG4)
-        * [Eigen.exe](https://iplogger.com/2b9DG4)
-        * [boost_1_62_0-msvc-14.0-64.exe](https://iplogger.com/2b9DG4)
+        * [PCL-1_8_1-July2018-msvc140.exe](https://dl.dropboxusercontent.com/s/r9tvi9md54zlul2/PCL-1_8_1-July2018-msvc140.exe).
+        * [VTK-6_3-msvc140.exe](https://dl.dropboxusercontent.com/s/1l33b5l3f3y52gf/VTK-6_3-msvc140.exe), including QVTK built against Qt5
+        * [Qhull-msvc140.exe](https://dl.dropboxusercontent.com/s/9widnk9msdsh2b8/Qhull-msvc140.exe)
+        * [FLANN-msvc140.exe](https://dl.dropboxusercontent.com/s/7k58jbmqa51sxmh/FLANN-msvc140.exe)
+        * [Eigen.exe](https://dl.dropboxusercontent.com/s/3v6i9i8dxj4o8ji/Eigen.exe)
+        * [boost_1_62_0-msvc-14.0-64.exe](https://sourceforge.net/projects/boost/files/boost-binaries/1.62.0/boost_1_62_0-msvc-14.0-64.exe/download)
 7. Install GTSAM (optional)
-    * Binaries: [GTSAM-4_0_0_alpha2-msvc140.exe](https://iplogger.com/2b9DG4)
+    * Binaries: [GTSAM-4_0_0_alpha2-msvc140.exe](https://dl.dropboxusercontent.com/s/0fpr6r4cgsqmvhf/GTSAM-4_0_0_alpha2-msvc140.exe)
     * Source: download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
         ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2

@@ -114,7 +114,7 @@ The rtabmap port in vcpkg is kept up to date by Microsoft team members and commu
         ```
     * (Recommended) [GTSAM](https://gtsam.org/get_started/):
         * Install via PPA to avoid building from source. If you install from source (version>=4), make sure to build with `cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON`.
-    * (Optional) [cvsba](http://www.uco.es/investiga/grupos/ava/node/39): Follow installation instructions from [here](http://www.uco.es/investiga/grupos/ava/node/39). Their installation is not standard CMake, you need these extra steps so RTAB-Map can find it:
+    * (Optional) [cvsba](https://github.com/willdzeng/cvsba): Follow installation instructions from [here](https://github.com/willdzeng/cvsba). Their installation is not standard CMake, you need these extra steps so RTAB-Map can find it:
         ```bash
         $ mkdir /usr/local/lib/cmake/cvsba 
         $ mv /usr/local/lib/cmake/Findcvsba.cmake /usr/local/lib/cmake/cvsba/cvsbaConfig.cmake

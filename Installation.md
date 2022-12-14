@@ -490,7 +490,7 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 ## Windows <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/windows.png" alt="Windows" height="20"/> 
 
 ### Win64 Binaries
-* [Latest official releases here!](https://iplogger.com/2b6DG4) (with most camera drivers and CUDA option)
+* [Latest official releases here!](https://github.com/introlab/rtabmap/releases) (with most camera drivers and CUDA option)
 * [Latest buildfarm releases here!](https://ci.appveyor.com/project/matlabbe/rtabmap/branch/master/artifacts) (version automatically built from latest commit on master, it doesn't have all camera drivers and CUDA version is not available)
 * Driver for Kinect XBOX 360 / Kinect for Windows:
     * A (Recommended for binaries): Install [Kinect for Windows SDK 1.6](http://www.microsoft.com/en-ca/download/confirmation.aspx?id=34808), then select "OpenNI2" driver in RTAB-Map.

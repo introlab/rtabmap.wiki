@@ -89,7 +89,7 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
     # Merge the databases (xenial image to have all opencv features)
     $ docker run -it --rm -v ~/Downloads/MultiSessionTango:/MultiSessionTango \
        --workdir /MultiSessionTango --user $(id -u):$(id -g)\
-       introlab3it/rtabmap:xenial \
+       introlab3it/rtabmap:focal \
        rtabmap-reprocess \
           --Optimizer/GravitySigma 0.3 \
           --Mem/UseOdomGravity true \
@@ -99,7 +99,7 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
     # Export texture mesh (bionic image to have AliceVision support, not needed if --multiband is not used)
     $ docker run -it --rm -v ~/Downloads/MultiSessionTango:/MultiSessionTango \
        --workdir /MultiSessionTango --user $(id -u):$(id -g) \
-       introlab3it/rtabmap:bionic \
+       introlab3it/rtabmap:focal \
        rtabmap-export \
           --texture \
           --texture_size 4096 \

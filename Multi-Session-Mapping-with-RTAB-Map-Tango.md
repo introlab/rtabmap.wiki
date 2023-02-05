@@ -86,7 +86,7 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
  * For convenience, the console tools that we described in previous sections can be also called from the latest [RTAB-Map's docker images](https://github.com/introlab/rtabmap/wiki/Installation#docker). Here are all corresponding commands to reproduce the results:
 
     ``` bash
-    # Merge the databases (xenial image to have all opencv features)
+    # Merge the databases
     $ docker run -it --rm -v ~/Downloads/MultiSessionTango:/MultiSessionTango \
        --workdir /MultiSessionTango --user $(id -u):$(id -g)\
        introlab3it/rtabmap:focal \
@@ -96,7 +96,7 @@ Click "File->Export 3D clouds..." and setup the panel as the following screensho
           "chalet1.db;chalet2.db;chalet3.db;chalet4.db" \
           merged.db
 
-    # Export texture mesh (bionic image to have AliceVision support, not needed if --multiband is not used)
+    # Export texture mesh (focal image to have AliceVision support, not needed if --multiband is not used)
     $ docker run -it --rm -v ~/Downloads/MultiSessionTango:/MultiSessionTango \
        --workdir /MultiSessionTango --user $(id -u):$(id -g) \
        introlab3it/rtabmap:focal \

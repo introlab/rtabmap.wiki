@@ -1,4 +1,4 @@
-![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/cplusplus-loop-closure-detection?pixel)
+
 ## Introduction
 
 This tutorial will show an usage example of the RTAB-Map library in C++. 

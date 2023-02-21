@@ -42,7 +42,7 @@ ENDIF()
 
 ADD_EXECUTABLE(rgbd_mapping main.cpp ${moc_srcs})
   
-TARGET_LINK_LIBRARIES(rgbd_mapping rtabmap_gui)
+TARGET_LINK_LIBRARIES(rgbd_mapping rtabmap)
 
 ```
 

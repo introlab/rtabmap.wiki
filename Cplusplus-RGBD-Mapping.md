@@ -23,7 +23,7 @@ MyProject
 ```
 
 Files:
- * [CMakeLists.txt](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CplusplusExampleRGBD/CMakeLists.txt)
+ * [CMakeLists.txt](https://github.com/introlab/rtabmap/blob/master/examples/RGBDMapping/CMakeLists.txt)
  * [main.cpp](https://github.com/introlab/rtabmap/blob/master/examples/RGBDMapping/main.cpp)
  * [MapBuilder.h](https://github.com/introlab/rtabmap/blob/master/examples/RGBDMapping/MapBuilder.h)
 

@@ -16,7 +16,7 @@ MyProject
 ```
 
 Files:
- * [CMakeLists.txt](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/CplusplusExample/CMakeLists.txt)
+ * [CMakeLists.txt](https://github.com/introlab/rtabmap/blob/master/examples/BOWMapping/CMakeLists.txt)
  * [main.cpp](https://github.com/introlab/rtabmap/blob/master/examples/BOWMapping/main.cpp)
  
 
@@ -25,24 +25,10 @@ In your 'CMakeLists.txt':
 cmake_minimum_required(VERSION 2.8)
 PROJECT( MyProject )
 
-SET(CMAKE_MODULE_PATH "${PROJECT_SOURCE_DIR}")
 FIND_PACKAGE(RTABMap REQUIRED)
-FIND_PACKAGE(OpenCV REQUIRED)
-
-SET(INCLUDE_DIRS
-    ${RTABMap_INCLUDE_DIRS}
-    ${OpenCV_INCLUDE_DIRS}
-)
-
-SET(LIBRARIES
-    ${RTABMap_LIBRARIES}
-    ${OpenCV_LIBRARIES} 
-)
-
-INCLUDE_DIRECTORIES(${INCLUDE_DIRS})
 
 ADD_EXECUTABLE(example main.cpp)
-TARGET_LINK_LIBRARIES(example ${LIBRARIES})
+TARGET_LINK_LIBRARIES(example rtabmap)
 ```
 
 Note that OpenCV and RTABMap dependencies should be found automatically by cmake if they are installed correctly (CMake looks for installed OpenCVConfig.cmake and RTABMapConfig.cmake).  

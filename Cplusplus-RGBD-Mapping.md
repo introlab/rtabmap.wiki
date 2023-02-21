@@ -4,7 +4,7 @@
   * [Code](#code)
  * [Build and run](#build-and-run)
  * [Example without threads and events](#example-without-threads-and-events)
-![Analytics](https://ga-beacon-279122.nn.r.appspot.com/UA-56986679-3/cplusplus-rgbd-mapping?pixel)
+
 ## Introduction
 
 This tutorial will show an example of usage of the RTAB-Map library in C++ for RGB-D mapping.

@@ -41,7 +41,7 @@ You can download and install rtabmap using the [vcpkg](https://github.com/Micros
  cd vcpkg
  bootstrap-vcpkg.bat
  vcpkg integrate install
- vcpkg install rtabmap
+ vcpkg install rtabmap --triplet x64-windows-release
  ```
 The rtabmap port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.
 

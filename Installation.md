@@ -3,7 +3,6 @@
 This page shows how to install RTAB-Map on different systems. For previous releases, visit [here](https://drive.google.com/folderview?id=0B46akLGdg-uaMkFjQzRDRU1DMXc&usp=sharing).
 
  * [ROS Version](#ros)  
- * [vcpkg](#vcpkg) 
  * [Standalone](#standalone)  
      * [Ubuntu](#ubuntu)
      * [Docker](#docker)
@@ -16,6 +15,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
      * [Mac OS X](#macosx)
      * [iOS](#ios)
      * [Windows](#windows)
+         * [vcpkg](#vcpkg) 
      * [Sensor Issues](#issues)
  * [Uninstall](#uninstall)
      * [Ubuntu (or built from source)](#uubuntu)
@@ -32,18 +32,6 @@ This page shows how to install RTAB-Map on different systems. For previous relea
 Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for installation instructions.
 
 <a name="standalone"/>
-
-# vcpkg
-
-You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager. From the visual studio command prompt (Administrator mode):
- ```
- git clone https://github.com/Microsoft/vcpkg.git
- cd vcpkg
- bootstrap-vcpkg.bat
- vcpkg integrate install
- vcpkg install rtabmap --triplet x64-windows-release
- ```
-The rtabmap port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.
 
 # Standalone version
 
@@ -513,6 +501,20 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source
+
+#### vcpkg
+
+You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager. From the visual studio command prompt (Administrator mode):
+ ```
+ git clone https://github.com/Microsoft/vcpkg.git
+ cd vcpkg
+ bootstrap-vcpkg.bat
+ vcpkg integrate install
+ vcpkg install rtabmap --triplet x64-windows-release --clean-after-build
+ ```
+The rtabmap port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.
+
+#### Manually cherry-pick dependency binaries
 Example for Visual Studio (here 2015 is used as example)
 1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
     * x64: "Start ->VS2015 x64 Native Tools Command Prompt"

@@ -504,7 +504,7 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 
 #### vcpkg
 
-You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager. From the visual studio command prompt (Administrator mode):
+You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager (use this pull request: https://github.com/microsoft/vcpkg/pull/30254 till it is merged). From a "x64 visual studio command prompt" (Administrator mode):
  ```
  git clone https://github.com/Microsoft/vcpkg.git
  cd vcpkg
@@ -514,73 +514,49 @@ You can download and install rtabmap using the [vcpkg](https://github.com/Micros
  ```
 The rtabmap port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.
 
-#### Manually cherry-pick dependency binaries
-Example for Visual Studio (here 2015 is used as example)
-1. To compile, you should open a **Visual Studio command prompt** (you may need to open with "**Execute as Administrator**"). This command prompt set all variables and paths to build over Visual Studio, and required for CMake to find windows dependencies like **psapi** library.
-    * x64: "Start ->VS2015 x64 Native Tools Command Prompt"
-2. Install [CMake 3+](http://www.cmake.org/cmake/resources/software.html), cmake or cmake-gui should be executed from a Visual Studio command prompt.
-3. Install [OpenCV 2.4+ or OpenCV 3+ or OpenCV 4+](http://opencv.org)
-4. Install [TortoiseGit](https://code.google.com/p/tortoisegit/) or [GitHub for Windows](https://windows.github.com/) for a Git interface
-5. Install [zlib](http://www.zlib.net/)
-    * On x64, you can download only this: [zlib-1.2.8-vc2010-x64](https://docs.google.com/uc?authuser=0&id=0B46akLGdg-uaYm9MTTI4MUtUcmc&export=download) (extract to "c:\Program Files\zlib" and add the bin directory to the PATH)
-    * Note if you build zlib from source: 
-        ```bash
-        $ cd zlib-1.2.8
-        $ mkdir build
-        $ cd build
+To build rtabmap with camera drivers or other dependencies not available in vcpkg, you may use vcpkg just for those dependencies:
+ ```
+ vcpkg install ceres g2o octomap zlib sqlite3 opencv[contrib,nonfree] pcl[qt,vtk] yaml-cpp --triplet x64-windows-release --clean-after- build
+``` 
+Then build rtabmap manually (with a Visual Studio solution):
+ ```
+ git clone https://github.com/introlab/rtabmap.git
+ cd rtabmap/build
+ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
+ cmake --build . --config Release
+ ```
 
-        $ cmake -G"Visual Studio 14 2015 Win64" ..
-        $ cmake --build . --config Release --target install
-        ```
-6. Install Qt 5 OpenSource : https://www.qt.io/download
-6. Install [Point Cloud Library](http://pointclouds.org/) (PCL)
-    * For latest binaries, check here (not tested): https://github.com/PointCloudLibrary/pcl/releases
-    * For convenience, download these archives 
-        * [PCL-1_8_1-July2018-msvc140.exe](https://dl.dropboxusercontent.com/s/r9tvi9md54zlul2/PCL-1_8_1-July2018-msvc140.exe).
-        * [VTK-6_3-msvc140.exe](https://dl.dropboxusercontent.com/s/1l33b5l3f3y52gf/VTK-6_3-msvc140.exe), including QVTK built against Qt5
-        * [Qhull-msvc140.exe](https://dl.dropboxusercontent.com/s/9widnk9msdsh2b8/Qhull-msvc140.exe)
-        * [FLANN-msvc140.exe](https://dl.dropboxusercontent.com/s/7k58jbmqa51sxmh/FLANN-msvc140.exe)
-        * [Eigen.exe](https://dl.dropboxusercontent.com/s/3v6i9i8dxj4o8ji/Eigen.exe)
-        * [boost_1_62_0-msvc-14.0-64.exe](https://sourceforge.net/projects/boost/files/boost-binaries/1.62.0/boost_1_62_0-msvc-14.0-64.exe/download)
-7. Install GTSAM (optional)
-    * Binaries: [GTSAM-4_0_0_alpha2-msvc140.exe](https://dl.dropboxusercontent.com/s/0fpr6r4cgsqmvhf/GTSAM-4_0_0_alpha2-msvc140.exe)
-    * Source: download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+To build package:
+ ```
+ cmake -DBUILD_AS_BUNDLE=ON ..
+ cmake --build . --config Release --target package
+ ```
+
+Execute the application (named "RTABMap.exe").
+
+See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
+
+#### Optional dependencies
+
+ * GTSAM (TODO: update instructions with latest GTSAM): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
         ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
         $ cd gtsam-4.0.0-alpha2
         $ git apply gtsam-4.0.0-alpha2-VS2015.patch
         $ mkdir build
         $ cd build
-
-        $ cmake -G"Visual Studio 14 2015 Win64" -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON -DEIGEN3_INCLUDE_DIR="C:/Program Files/PCL 1.8.1/3rdParty/Eigen/eigen3" ..
+        $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
         $ cmake --build . --config Release --target install
         ```
 
-8. Install g2o (optional)
-    * Binaries: [g2o.exe](https://dl.dropboxusercontent.com/s/ht74s5pa21wokzw/g2o.exe)
-    * Source: download 20170730_git version from https://github.com/RainerKuemmerle/g2o/releases.
+ * libpointmatcher
         ```bash
-        $ git clone --branch 20170730_git https://github.com/RainerKuemmerle/g2o.git g2o-20170730_git 
-        $ cd g2o-20170730_git 
-        $ mkdir build
-        $ cd build
-
-        $ cmake -G"Visual Studio 14 2015 Win64" -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF .. 
+        $ git clone https://github.com/ethz-asl/libnabo.git
+        $ git clone https://github.com/ethz-asl/libpointmatcher.git
+        # Apply this patch: https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb
+        $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
         $ cmake --build . --config Release --target install
         ```
-
-9. Get RTAB-Map source and build :
-    * Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
-
-    ```bash
-
-    $ cd rtabmap/build
-
-    $ cmake -G"Visual Studio 14 2015 Win64" ..
-    $ cmake --build . --config Release --target install
-    ```
-10. Execute the application (named "RTABMap.exe").
-11. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 <a name="issues"/>
 

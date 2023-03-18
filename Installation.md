@@ -540,7 +540,6 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
  * GTSAM (TODO: update instructions with latest GTSAM): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
 
-        ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
         $ cd gtsam-4.0.0-alpha2
         $ git apply gtsam-4.0.0-alpha2-VS2015.patch
@@ -548,17 +547,15 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
         $ cd build
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
         $ cmake --build . --config Release --target install
-        ```
 
  * libpointmatcher
 
-        ```bash
         $ git clone https://github.com/ethz-asl/libnabo.git
         $ git clone https://github.com/ethz-asl/libpointmatcher.git
         # Apply this patch: https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
         $ cmake --build . --config Release --target install
-        ```
+
 
 <a name="issues"/>
 

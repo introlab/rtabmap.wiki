@@ -539,6 +539,7 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 #### Optional dependencies
 
  * GTSAM (TODO: update instructions with latest GTSAM): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+
         ```bash
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
         $ cd gtsam-4.0.0-alpha2
@@ -550,6 +551,7 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
         ```
 
  * libpointmatcher
+
         ```bash
         $ git clone https://github.com/ethz-asl/libnabo.git
         $ git clone https://github.com/ethz-asl/libpointmatcher.git

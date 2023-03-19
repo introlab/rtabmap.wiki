@@ -570,7 +570,7 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
  * [depthai](https://github.com/luxonis/depthai-core): make sure to use `-DBUILD_SHARED_LIBS=ON` on the first cmake so that all hunter's dependencies are built as shared libraries.
 
- * [realsense2](https://github.com/IntelRealSense/librealsense/releases): you can use the binaries, but for this [T265 issue](https://github.com/IntelRealSense/librealsense/issues/9030), you can add this [patch](https://gist.github.com/matlabbe/8d66bbf3c690aa689c73da1a8708306b) to vcpkg realsense2 port. 
+ * [realsense2](https://github.com/IntelRealSense/librealsense/releases): you can use the binaries, but for this [T265 issue](https://github.com/IntelRealSense/librealsense/issues/9030), you can add this [patch](https://gist.github.com/matlabbe/8d66bbf3c690aa689c73da1a8708306b) to vcpkg realsense2 port (`vcpkg install realsense2[core,tm2]`). 
 
 <a name="issues"/>
 

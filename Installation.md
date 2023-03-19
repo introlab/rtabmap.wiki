@@ -538,7 +538,7 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
 #### Optional dependencies
 
- * GTSAM (TODO: update instructions with latest GTSAM): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this patch [gtsam-4.0.0-alpha2-VS2015.patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+ * [GTSAM](https://github.com/borglab/gtsam): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this patch [gtsam-4.0.0-alpha2-VS2015.patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
 
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git
         $ cd gtsam
@@ -548,7 +548,7 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
         $ cmake --build . --config Release --target install
 
- * libpointmatcher (download this patch [pointmatcher_windows_dll.patch](https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb))
+ * [libpointmatcher](https://github.com/ethz-asl/libpointmatcher) (download this patch [pointmatcher_windows_dll.patch](https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb))
 
         $ vcpkg install boost-assign boost-program-options boost-timer --clean-after-build
         $ git clone https://github.com/ethz-asl/libnabo.git
@@ -566,8 +566,9 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
         $ mkdir build
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
         $ cmake --build . --config Release --target install
+        # Delete libpointmatcher config files in installed CMake directory, we will use only the ones in installed share\libpointmatcher\cmake folder.
 
- * depthai: make sure to use `-DBUILD_SHARED_LIBS=ON` on the first cmake so that all hunter's dependencies are built as shared libraries.
+ * [depthai](https://github.com/luxonis/depthai-core): make sure to use `-DBUILD_SHARED_LIBS=ON` on the first cmake so that all hunter's dependencies are built as shared libraries.
 
 <a name="issues"/>
 

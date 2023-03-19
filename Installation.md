@@ -538,11 +538,11 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
 #### Optional dependencies
 
- * [GTSAM](https://github.com/borglab/gtsam): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this patch [gtsam-4.0.0-alpha2-VS2015.patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+ * [GTSAM](https://github.com/borglab/gtsam): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this patch [gtsam-4.0.0-alpha2-MSVC.patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
 
         $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git
         $ cd gtsam
-        $ git apply gtsam-4.0.0-alpha2-VS2015.patch
+        $ git apply gtsam-4.0.0-alpha2-MSVC.patch
         $ mkdir build
         $ cd build
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..

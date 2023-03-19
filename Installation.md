@@ -504,13 +504,13 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 
 #### vcpkg
 
-You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager (use this pull request: https://github.com/microsoft/vcpkg/pull/30254 till it is merged). From a "x64 visual studio command prompt" (Administrator mode):
+You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager (use this pull request: https://github.com/microsoft/vcpkg/pull/30254 till it is merged). Set environment variable `VCPKG_DEFAULT_TRIPLET=x64-windows` for convenience. Instructions below will assume you are using `x64-windows` triplet by default. From a "x64 visual studio command prompt" (Administrator mode):
  ```
  git clone https://github.com/Microsoft/vcpkg.git
  cd vcpkg
  bootstrap-vcpkg.bat
  vcpkg integrate install
- vcpkg install rtabmap --triplet x64-windows-release --clean-after-build
+ vcpkg install rtabmap --clean-after-build
  ```
 The rtabmap port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.
 
@@ -538,24 +538,36 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
 #### Optional dependencies
 
- * GTSAM (TODO: update instructions with latest GTSAM): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this [patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
+ * GTSAM (TODO: update instructions with latest GTSAM): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this patch [gtsam-4.0.0-alpha2-VS2015.patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
 
-        $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git gtsam-4.0.0-alpha2
-        $ cd gtsam-4.0.0-alpha2
+        $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git
+        $ cd gtsam
         $ git apply gtsam-4.0.0-alpha2-VS2015.patch
         $ mkdir build
         $ cd build
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
         $ cmake --build . --config Release --target install
 
- * libpointmatcher
+ * libpointmatcher (download this patch [pointmatcher_windows_dll.patch](https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb))
 
+        $ vcpkg install boost-assign boost-program-options boost-timer --clean-after-build
         $ git clone https://github.com/ethz-asl/libnabo.git
         $ git clone https://github.com/ethz-asl/libpointmatcher.git
-        # Apply this patch: https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb
+
+        $ cd libnabo
+        $ git checkout c925c47
+        $ mkdir build
+        $ cmake ..
+        $ cmake --build . --config Release --target install
+        
+        $ cd libpointmatcher
+        $ git checkout 7dc58e5
+        $ git apply pointmatcher_windows_dll.patch
+        $ mkdir build
         $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
         $ cmake --build . --config Release --target install
 
+ * depthai: make sure to use `-DBUILD_SHARED_LIBS=ON` on the first cmake so that all hunter's dependencies are built as shared libraries.
 
 <a name="issues"/>
 

@@ -574,6 +574,18 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
  * [CCCoreLib](https://github.com/CloudCompare/CCCoreLib): make nanoflann interface PRIVATE instead of PUBLIC.
 
+ * [OpenNI2](https://structure.io/openni): install binaries
+
+ * Orbbec openni2 driver: copy dll from latest rtabmap release in `OpenNI2/Drivers`.
+
+ * [Kinect for Azure](https://learn.microsoft.com/en-us/azure/kinect-dk/sensor-sdk-download): install binaries
+
+ * [libfreenect2](https://github.com/OpenKinect/libfreenect2): install libusb and libjepg-turbo with vcpkg (`vcpkg install libusb libjpeg-turbo`), install [latest usbDK](https://github.com/daynix/UsbDk/releases), then build freenect2. You may have to replace the `\` by `/` in the paths inside the installed `freenect2Config.cmake`.
+
+ * [ZED](https://www.stereolabs.com/developers/release/): install binaries
+
+ * [pytorch](https://pytorch.org/get-started/locally/): install python binaries, then on rtabmap cmake, use `Torch_DIR` set to installed libtorch inside python (e.g., `-DTorch_DIR=C:\Users\USERNAME\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\share\cmake\Torch`)
+
 <a name="issues"/>
 
 # Issues

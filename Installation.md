@@ -487,16 +487,12 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 * [Driver RealSense R200](https://software.intel.com/en-us/intel-realsense-sdk/download)
 * [Driver ZED](https://www.stereolabs.com/developers/)
 * Driver for the Kinect v2 / Kinect XBOX One: 
-    * [UsbDK v1.00-12](https://github.com/daynix/UsbDk/releases/tag/v1.00-12) is used. See [libfreenect2](https://github.com/OpenKinect/libfreenect2#windows--visual-studio) page for more info.
+    * Install [UsbDK](https://github.com/daynix/UsbDk/releases) version listed in the release you downloaded. See [libfreenect2](https://github.com/OpenKinect/libfreenect2#windows--visual-studio) page for more info.
     * [Kinect for Windows SDK 2.0](https://www.microsoft.com/en-ca/download/details.aspx?id=44561) + [Kinect for Windows Runtime 2.0](https://www.microsoft.com/en-ca/download/details.aspx?id=44559)
 * **Installation errors:** 
     * [Update OpenCL](https://streamcomputing.eu/blog/2015-03-16/how-to-install-opencl-on-windows/) if you have "`The procedure entry point clReleaseDevice cound not be located in the dynamic link library OpenCL.dll`"
-    * [Install visual studio 2015 redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145) if you have "`Missing vcomp140.dll`".
-    * [Install visual studio 2013 redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=40784) if you have "`Missing MSVCP120.dll`".
-    * [Install visual studio 2012 redistributable](https://www.microsoft.com/en-US/Download/details.aspx?id=30679) if you have "`Missing MSVCR110.dll`".
-    * [Install visual studio 2010 redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=26999) if you have "`Missing MSVCR100.dll`".
 * Issues:
-    * High CPU Usage (100% all cores/threads): Most of the cases, this is related to OpenMP, try setting environment variable OMP_WAIT_POLICY to passive.
+    * High CPU Usage (100% all cores/threads): Most of the cases, this is related to OpenMP, try setting environment variable `OMP_WAIT_POLICY` to passive.
 
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
@@ -573,18 +569,6 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
  * [realsense2](https://github.com/IntelRealSense/librealsense/releases): you can use the binaries, but for this [T265 issue](https://github.com/IntelRealSense/librealsense/issues/9030), you can add this [patch](https://gist.github.com/matlabbe/8d66bbf3c690aa689c73da1a8708306b) to vcpkg realsense2 port (`vcpkg install realsense2[core,tm2]`). 
 
  * [CCCoreLib](https://github.com/CloudCompare/CCCoreLib): make nanoflann interface PRIVATE instead of PUBLIC.
-
- * [OpenNI2](https://structure.io/openni): install binaries
-
- * Orbbec openni2 driver: copy dll from latest rtabmap release in `OpenNI2/Drivers`.
-
- * [Kinect for Azure](https://learn.microsoft.com/en-us/azure/kinect-dk/sensor-sdk-download): install binaries
-
- * [libfreenect2](https://github.com/OpenKinect/libfreenect2): install libusb and libjepg-turbo with vcpkg (`vcpkg install libusb libjpeg-turbo`), install [latest usbDK](https://github.com/daynix/UsbDk/releases), then build freenect2. You may have to replace the `\` by `/` in the paths inside the installed `freenect2Config.cmake`.
-
- * [ZED](https://www.stereolabs.com/developers/release/): install binaries
-
- * [pytorch](https://pytorch.org/get-started/locally/): install python binaries, then on rtabmap cmake, use `Torch_DIR` set to installed libtorch inside python (e.g., `-DTorch_DIR=C:\Users\USERNAME\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\share\cmake\Torch`)
 
 <a name="issues"/>
 

@@ -374,12 +374,13 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source
+
 #### Dependencies
 To be compatible with Apple Silicon, we now use Homebrew. For packages built from source, normally they should build from their latest version, otherwise you can see the git version I used for each of them at the time I tested it.
 * [Homebrew](https://brew.sh/):
    * For Mac Intel:
    ```bash
-   brew install pcl opencv cmake
+   brew install pcl opencv cmake octomap g2o
    # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
    brew link --force qt5
    ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/mkspecs $HOMEBREW_PREFIX/mkspecs
@@ -388,7 +389,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    * For Mac Apple Silicon (M1), because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8:
     ```bash
     brew remove pcl opencv
-    brew install qt@5 opencv@3 cmake vtk@8.2 boost cminpack eigen flann glew libomp libpcap libusb qhull
+    brew install qt@5 opencv@3 cmake vtk@8.2 boost cminpack eigen flann glew libomp libpcap libusb qhull octomap g2o
     brew link vtk@8.2 opencv@3
     # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
     brew link --force qt5
@@ -401,20 +402,9 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
     mkdir build
     cd build
     cmake ..
-    make
-    sudo make install
+    $ cmake --build . --config Release
+    $ sudo cmake --build . --config Release --target install
     ```
-* Optional but recommended: Build/install [g2o](https://github.com/RainerKuemmerle/g2o).
-   ```bash
-   $ git clone https://github.com/RainerKuemmerle/g2o.git
-   $ cd g2o 
-   $ git checkout 51418354ad0c4f038644b5e9523f063a790f7d18
-   $ mkdir build
-   $ cd build
-   $ cmake -DG2O_BUILD_APPS=OFF -DG2O_BUILD_EXAMPLES=OFF -DG2O_USE_OPENGL=OFF .. 
-   $ make -j$(sysctl -n hw.logicalcpu)
-   $ make install
-   ```
 * Optional but recommended: Build/install [gtsam](https://github.com/borglab/gtsam).
    ```bash
    $ git clone https://github.com/borglab/gtsam.git
@@ -422,9 +412,9 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    $ git checkout ab92779b25b04b376fbbd1846bbbd21904c50e7a
    $ mkdir build
    $ cd build
-   $ cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF .. 
-   $ make -j$(sysctl -n hw.logicalcpu)
-   $ make install
+   $ cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON .. 
+   $ cmake --build . --config Release
+   $ sudo cmake --build . --config Release --target install
    ```
 * Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
    ```bash
@@ -434,8 +424,8 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    $ mkdir build
    $ cd build
    $ cmake .. 
-   $ make -j$(sysctl -n hw.logicalcpu)
-   $ make install
+   $ cmake --build . --config Release
+   $ sudo cmake --build . --config Release --target install
 
    $ git clone https://github.com/ethz-asl/libpointmatcher.git
    $ cd libpointmatcher 
@@ -443,8 +433,8 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    $ mkdir build
    $ cd build
    $ cmake .. 
-   $ make -j$(sysctl -n hw.logicalcpu)
-   $ make install
+   $ cmake --build . --config Release
+   $ sudo cmake --build . --config Release --target install
    ```
 
 * Install SDK of the camera you want to use.
@@ -455,8 +445,8 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
     $ git clone https://github.com/introlab/rtabmap.git rtabmap
     $ cd rtabmap/build
     $ cmake ..
-    $ make -j4
-    $ make install
+    $ cmake --build . --config Release
+    $ sudo cmake --build . --config Release --target install
     ```
 2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
@@ -497,7 +487,7 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source
-
+_Updated March 2023_
 #### vcpkg
 
 You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager (use this pull request: https://github.com/microsoft/vcpkg/pull/30254 till it is merged). Set environment variable `VCPKG_DEFAULT_TRIPLET=x64-windows` for convenience. Instructions below will assume you are using `x64-windows` triplet by default. From a "x64 visual studio command prompt" (Administrator mode):

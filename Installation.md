@@ -382,9 +382,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    ```bash
    brew install pcl opencv cmake octomap g2o
    # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
-   brew link --force qt5
-   ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/mkspecs $HOMEBREW_PREFIX/mkspecs
-   ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/plugins $HOMEBREW_PREFIX/plugins
+   export PATH=/opt/homebrew/opt/qt@5/bin:$PATH
    ```
    * For Mac Apple Silicon (M1), because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8:
     ```bash

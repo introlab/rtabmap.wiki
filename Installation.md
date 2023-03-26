@@ -378,7 +378,6 @@ _Updated March 2023_
 #### Dependencies
 For packages built from source, normally they should build from their latest version, otherwise you can see the git version I used for each of them at the time I tested it.
 * [Homebrew](https://brew.sh/):
-   * For Mac Intel:
    ```bash
    brew install pcl opencv cmake octomap g2o pdal
    # For issue cmake not finding Qt5 correctly:

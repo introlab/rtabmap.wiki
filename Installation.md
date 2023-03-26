@@ -430,7 +430,7 @@ For packages built from source, normally they should build from their latest ver
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
 #### Build package
-* Call package target:
+* Call `package` target:
     ```
     cmake -DBUILD_AS_BUNDLE=ON ..
     make package
@@ -525,12 +525,6 @@ Then build rtabmap manually (with a Visual Studio solution):
  cmake --build . --config Release
  ```
 
-To build package:
- ```
- cmake -DBUILD_AS_BUNDLE=ON ..
- cmake --build . --config Release --target package
- ```
-
 Execute the application (named "RTABMap.exe").
 
 See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
@@ -572,6 +566,12 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
  * [realsense2](https://github.com/IntelRealSense/librealsense/releases): you can use the binaries, but for this [T265 issue](https://github.com/IntelRealSense/librealsense/issues/9030), you can add this [patch](https://gist.github.com/matlabbe/8d66bbf3c690aa689c73da1a8708306b) to vcpkg realsense2 port (`vcpkg install realsense2[core,tm2]`). 
 
  * [CCCoreLib](https://github.com/CloudCompare/CCCoreLib): make nanoflann interface PRIVATE instead of PUBLIC.
+
+#### Build package
+ ```
+ cmake -DBUILD_AS_BUNDLE=ON ..
+ cmake --build . --config Release --target package
+ ```
 
 <a name="issues"/>
 

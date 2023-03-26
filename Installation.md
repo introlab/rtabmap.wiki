@@ -429,6 +429,37 @@ For packages built from source, normally they should build from their latest ver
 2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
+#### Build package
+ ```
+ cmake -DBUILD_AS_BUNDLE=ON ..
+ make package
+ 
+ # Packaging will finished but the resulting App 
+ # cannot be started because signature issue (killed on start).
+ # Find a valid xcode certificate in "keychain Access" app,
+ # then use full common name. Example:
+ cd _CPack_Packages/Darwin/DragNDrop/MapIt-0.4.6-Darwin/ALL_IN_ONE
+ codesign --deep --force -s "Apple Development: FIRSTNAME LASTNAME (XXXXXXXXXX)" RTABMap.app
+
+ # Create image manually:
+ cd ..
+ hdiutil create -volname RTABMap-0.21.0 -srcfolder ALL_IN_ONE -ov -format UDZO RTABMap-0.21.0-Darwin.dmg
+ ```
+
+* Packaging issues:
+    * If the RTABMap.app is built with pdal, there was a crash because it could not find `libpdal_util.15.dylib`
+    ```
+    otool -L /opt/homebrew/lib/libpdalcpp.15.2.0.dylib 
+libpdalcpp.15.2.0.dylib:
+	...
+	@rpath/libpdal_util.15.dylib (compatibility version 15.0.0, current version 15.2.0, reexport)
+        ...
+    ```
+    Change @rpath to absolute path:
+    ```
+    install_name_tool -change @rpath/libpdal_util.15.dylib /opt/homebrew/lib/libpdal_util.15.dylib /opt/homebrew/lib/libpdalcpp.15.2.0.dylib
+    ```
+
 <a name="ios"/>
 
 ## iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
@@ -504,32 +535,32 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
  * [GTSAM](https://github.com/borglab/gtsam): download 4.0.0-alpha2 version from https://github.com/borglab/gtsam/releases and this patch [gtsam-4.0.0-alpha2-MSVC.patch](https://gist.github.com/matlabbe/f66f65540df61edee87d2aa2777e3a73).
 
-        $ git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git
-        $ cd gtsam
-        $ git apply gtsam-4.0.0-alpha2-MSVC.patch
-        $ mkdir build
-        $ cd build
-        $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
-        $ cmake --build . --config Release --target install
+        git clone --branch 4.0.0-alpha2 https://github.com/borglab/gtsam.git
+        cd gtsam
+        git apply gtsam-4.0.0-alpha2-MSVC.patch
+        mkdir build
+        cd build
+        cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_STATIC_LIBRARY=ON -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_INSTALL_CPPUNILITE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON ..
+        cmake --build . --config Release --target install
 
  * [libpointmatcher](https://github.com/ethz-asl/libpointmatcher) (download this patch [pointmatcher_windows_dll.patch](https://gist.github.com/matlabbe/fabab6d0d0e0960dd94e8b633ad713cb))
 
-        $ vcpkg install boost-assign boost-program-options boost-timer --clean-after-build
-        $ git clone https://github.com/ethz-asl/libnabo.git
-        $ git clone https://github.com/ethz-asl/libpointmatcher.git
+        vcpkg install boost-assign boost-program-options boost-timer --clean-after-build
+        git clone https://github.com/ethz-asl/libnabo.git
+        git clone https://github.com/ethz-asl/libpointmatcher.git
 
-        $ cd libnabo
-        $ git checkout c925c47
-        $ mkdir build
-        $ cmake ..
-        $ cmake --build . --config Release --target install
+        cd libnabo
+        git checkout c925c47
+        mkdir build
+        cmake ..
+        cmake --build . --config Release --target install
         
-        $ cd libpointmatcher
-        $ git checkout 7dc58e5
-        $ git apply pointmatcher_windows_dll.patch
-        $ mkdir build
-        $ cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
-        $ cmake --build . --config Release --target install
+        cd libpointmatcher
+        git checkout 7dc58e5
+        git apply pointmatcher_windows_dll.patch
+        mkdir build
+        cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake ..
+        cmake --build . --config Release --target install
         # Delete libpointmatcher config files in installed CMake directory, we will use only the ones in installed share\libpointmatcher\cmake folder.
 
  * [depthai](https://github.com/luxonis/depthai-core): make sure to use `-DBUILD_SHARED_LIBS=ON` on the first cmake so that all hunter's dependencies are built as shared libraries.

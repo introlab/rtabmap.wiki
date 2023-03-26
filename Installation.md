@@ -402,7 +402,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
     mkdir build
     cd build
     cmake ..
-    make -j6
+    make -j$(sysctl -n hw.logicalcpu)
     sudo make install
     ```
 * Optional but recommended: Build/install [gtsam](https://github.com/borglab/gtsam).
@@ -413,7 +413,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    mkdir build
    cd build
    cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON .. 
-   make -j6
+   make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
 * Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
@@ -424,7 +424,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    mkdir build
    cd build
    cmake .. 
-   make -j6
+   make -j$(sysctl -n hw.logicalcpu)
    sudo make install
 
    git clone https://github.com/ethz-asl/libpointmatcher.git
@@ -433,7 +433,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
    mkdir build
    cd build
    cmake .. 
-   make -j6
+   make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
 
@@ -445,7 +445,7 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
     git clone https://github.com/introlab/rtabmap.git rtabmap
     cd rtabmap/build
     cmake ..
-    make -j6
+    make -j$(sysctl -n hw.logicalcpu)
     sudo make install
     ```
 2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).

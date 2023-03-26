@@ -374,35 +374,16 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source
-
+_Updated March 2023_
 #### Dependencies
-To be compatible with Apple Silicon, we now use Homebrew. For packages built from source, normally they should build from their latest version, otherwise you can see the git version I used for each of them at the time I tested it.
+For packages built from source, normally they should build from their latest version, otherwise you can see the git version I used for each of them at the time I tested it.
 * [Homebrew](https://brew.sh/):
    * For Mac Intel:
    ```bash
-   brew install pcl opencv cmake octomap g2o
-   # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
+   brew install pcl opencv cmake octomap g2o pdal
+   # For issue cmake not finding Qt5 correctly:
    export PATH=/opt/homebrew/opt/qt@5/bin:$PATH
    ```
-   * For Mac Apple Silicon (M1), because of this [issue](https://github.com/introlab/rtabmap/issues/785#issuecomment-969343268), we should rebuild PCL with VTK@8:
-    ```bash
-    brew remove pcl opencv
-    brew install qt@5 opencv@3 cmake vtk@8.2 boost cminpack eigen flann glew libomp libpcap libusb qhull octomap g2o
-    brew link vtk@8.2 opencv@3
-    # For issue cmake not finding Qt5 correctly (adjust qt version to yours!):
-    brew link --force qt5
-    ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/mkspecs $HOMEBREW_PREFIX/mkspecs
-    ln -s $HOMEBREW_CELLAR/qt@5/5.15.2_1/plugins $HOMEBREW_PREFIX/plugins
-
-    git clone https://github.com/PointCloudLibrary/pcl
-    cd pcl
-    git checkout af3a2ea43447c9e0d2b3757fedb8f5a09d3ea93e
-    mkdir build
-    cd build
-    cmake ..
-    make -j$(sysctl -n hw.logicalcpu)
-    sudo make install
-    ```
 * Optional but recommended: Build/install [gtsam](https://github.com/borglab/gtsam).
    ```bash
    git clone https://github.com/borglab/gtsam.git

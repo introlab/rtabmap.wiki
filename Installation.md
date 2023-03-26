@@ -429,7 +429,7 @@ For packages built from source, normally they should build from their latest ver
 2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.
 
-#### Build package
+#### Deployment
 * Call `package` target:
     ```
     cmake -DBUILD_AS_BUNDLE=ON ..
@@ -453,8 +453,8 @@ For packages built from source, normally they should build from their latest ver
     ```
     otool -L /opt/homebrew/lib/libpdalcpp.15.2.0.dylib 
     libpdalcpp.15.2.0.dylib:
-	...
-	@rpath/libpdal_util.15.dylib (compatibility version 15.0.0, current version 15.2.0, reexport)
+        ...
+        @rpath/libpdal_util.15.dylib (compatibility version 15.0.0, current version 15.2.0, reexport)
         ...
     ```
 
@@ -567,7 +567,7 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 
  * [CCCoreLib](https://github.com/CloudCompare/CCCoreLib): make nanoflann interface PRIVATE instead of PUBLIC.
 
-#### Build package
+#### Deployment
  ```
  cmake -DBUILD_AS_BUNDLE=ON ..
  cmake --build . --config Release --target package

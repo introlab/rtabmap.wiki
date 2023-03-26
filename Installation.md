@@ -402,39 +402,39 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
     mkdir build
     cd build
     cmake ..
-    $ cmake --build . --config Release
-    $ sudo cmake --build . --config Release --target install
+    make -j6
+    sudo make install
     ```
 * Optional but recommended: Build/install [gtsam](https://github.com/borglab/gtsam).
    ```bash
-   $ git clone https://github.com/borglab/gtsam.git
-   $ cd gtsam 
-   $ git checkout ab92779b25b04b376fbbd1846bbbd21904c50e7a
-   $ mkdir build
-   $ cd build
-   $ cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON .. 
-   $ cmake --build . --config Release
-   $ sudo cmake --build . --config Release --target install
+   git clone https://github.com/borglab/gtsam.git
+   cd gtsam 
+   git checkout ab92779b25b04b376fbbd1846bbbd21904c50e7a
+   mkdir build
+   cd build
+   cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON .. 
+   make -j6
+   sudo make install
    ```
 * Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
    ```bash
-   $ git clone https://github.com/ethz-asl/libnabo.git
-   $ cd libnabo 
-   $ git checkout 3cab7eed92bd5d4aed997347b8c8a2692a83a532
-   $ mkdir build
-   $ cd build
-   $ cmake .. 
-   $ cmake --build . --config Release
-   $ sudo cmake --build . --config Release --target install
+   git clone https://github.com/ethz-asl/libnabo.git
+   cd libnabo 
+   git checkout 3cab7eed92bd5d4aed997347b8c8a2692a83a532
+   mkdir build
+   cd build
+   cmake .. 
+   make -j6
+   sudo make install
 
-   $ git clone https://github.com/ethz-asl/libpointmatcher.git
-   $ cd libpointmatcher 
-   $ git checkout 76f99fce0fe69e6384102a0343fdf8d262626e1f
-   $ mkdir build
-   $ cd build
-   $ cmake .. 
-   $ cmake --build . --config Release
-   $ sudo cmake --build . --config Release --target install
+   git clone https://github.com/ethz-asl/libpointmatcher.git
+   cd libpointmatcher 
+   git checkout 76f99fce0fe69e6384102a0343fdf8d262626e1f
+   mkdir build
+   cd build
+   cmake .. 
+   make -j6
+   sudo make install
    ```
 
 * Install SDK of the camera you want to use.
@@ -442,11 +442,11 @@ To be compatible with Apple Silicon, we now use Homebrew. For packages built fro
 #### Build RTAB-Map
 1. Download RTAB-Map source: get [latest release](https://github.com/introlab/rtabmap/releases/latest) or [current source](https://github.com/introlab/rtabmap)
     ```bash
-    $ git clone https://github.com/introlab/rtabmap.git rtabmap
-    $ cd rtabmap/build
-    $ cmake ..
-    $ cmake --build . --config Release
-    $ sudo cmake --build . --config Release --target install
+    git clone https://github.com/introlab/rtabmap.git rtabmap
+    cd rtabmap/build
+    cmake ..
+    make -j6
+    sudo make install
     ```
 2. Execute the application (named "rtabmap" in `rtabmap/build/bin` directory).
 3. See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple example of usage.

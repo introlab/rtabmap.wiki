@@ -451,17 +451,18 @@ For packages built from source, normally they should build from their latest ver
     * If the RTABMap.app is built with pdal, there was a crash because it could not find `libpdal_util.15.dylib`:
 
     ```
-    otool -L /opt/homebrew/lib/libpdalcpp.15.2.0.dylib 
+    cd RTABMap.app/Contents/Frameworks
+    otool -L libpdalcpp.15.2.0.dylib 
     libpdalcpp.15.2.0.dylib:
         ...
         @rpath/libpdal_util.15.dylib (compatibility version 15.0.0, current version 15.2.0, reexport)
         ...
     ```
 
-    Change @rpath to absolute path:
+    Change @rpath to @executable_path inside the package:
 
     ```
-    install_name_tool -change @rpath/libpdal_util.15.dylib /opt/homebrew/lib/libpdal_util.15.dylib /opt/homebrew/lib/libpdalcpp.15.2.0.dylib
+    install_name_tool -change @rpath/libpdal_util.15.dylib @executable_path/../Frameworks/libpdal_util.15.dylib libpdalcpp.15.2.0.dylib
     ```
 
 <a name="ios"/>

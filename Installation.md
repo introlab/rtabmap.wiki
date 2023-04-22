@@ -382,6 +382,8 @@ For packages built from source, normally they should build from their latest ver
    brew install pcl opencv cmake octomap g2o pdal
    # For issue cmake not finding Qt5 correctly:
    export PATH=/opt/homebrew/opt/qt@5/bin:$PATH
+    # or (depending how homebrew is configured)
+   export PATH=/usr/local/Cellar/qt@5/5.15.8_2/bin:$PATH
    ```
 * Optional but recommended: Build/install [gtsam](https://github.com/borglab/gtsam).
    ```bash

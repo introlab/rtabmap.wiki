@@ -441,7 +441,7 @@ For packages built from source, normally they should build from their latest ver
     # cannot be started because signature issue (killed on start).
     # Find a valid xcode certificate in "keychain Access" app,
     # then use full common name. Example:
-    cd _CPack_Packages/Darwin/DragNDrop/MapIt-0.4.6-Darwin/ALL_IN_ONE
+    cd _CPack_Packages/Darwin/DragNDrop/RTABMap-0.21.0-Darwin/ALL_IN_ONE
     codesign --deep --force -s "Apple Development: FIRSTNAME LASTNAME (XXXXXXXXXX)" RTABMap.app
 
     # Create image manually:

@@ -246,7 +246,7 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
     ```
 
 #### Build images
-All docker files can be found under [docker](https://github.com/introlab/rtabmap/tree/master/docker) directory. You should launch `docker build` from the root of the repository. Example:
+All docker files can be found under [docker](https://github.com/introlab/rtabmap/tree/master/docker) directory. You should launch `docker build` from the root of this repository. Example:
 ```bash
 cd rtabmap
 docker build -t rtabmap_focal -f docker/focal/Dockerfile .

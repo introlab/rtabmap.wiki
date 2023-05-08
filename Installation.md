@@ -188,7 +188,7 @@ $ docker pull introlab3it/rtabmap:bionic
       introlab3it/rtabmap:focal \
       rtabmap
     ```
-    * On nvidia jetpack, add `-e LD_LIBRARY_PATH=/opt/ros/noetic/lib:/opt/ros/noetic/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu/tegra` to command line above.
+    * On nvidia jetpack, add `-e LD_LIBRARY_PATH=/opt/ros/noetic/lib:/opt/ros/noetic/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu/tegra` to command line above if you are using `20.04` image. Change `noetic` to `melodic` or `humble` if you use `18.04` or `22.04` image respectively.
 
 #### RTAB-Map console tools
  * For examples how to use RTAB-Map console tools with docker, see https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango#example-with-docker

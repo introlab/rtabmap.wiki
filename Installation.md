@@ -184,7 +184,7 @@ $ docker pull introlab3it/rtabmap:bionic
       --runtime=nvidia \
       --network host \
       -v ~/Documents/RTAB-Map:/root/Documents/RTAB-Map \
-      rtabmap3d \
+      introlab3it/rtabmap:focal \
       rtabmap
     ```
     * On nvidia jetpack, add `-e LD_LIBRARY_PATH=/opt/ros/noetic/lib:/opt/ros/noetic/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu/tegra` to command line above.

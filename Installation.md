@@ -10,6 +10,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
          * [RTAB-Map Console tools](#rtab-map-console-tools)
          * [RTAB-Map ARCore](#rtab-map-arcore-apk)
          * [RTAB-Map Tango](#rtab-map-tango-apk)
+         * [Build images](#build-images)
      * [Raspberry Pi](#raspberrypi)
      * [Mac OS X](#macosx)
      * [iOS](#ios)
@@ -243,6 +244,13 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
     $ docker rm rtabmap-tango # cleanup container
     $ adb install -r RTABMap-debug.apk
     ```
+
+#### Build images
+All docker files can be found under [docker](https://github.com/introlab/rtabmap/tree/master/docker) directory. You should launch `docker build` from the root of the repository. Example:
+```bash
+cd rtabmap
+docker build -t rtabmap_focal -f docker/focal/Dockerfile .
+```
 
 <a name="raspberrypi"/>
 

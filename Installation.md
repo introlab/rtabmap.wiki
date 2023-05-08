@@ -6,8 +6,7 @@ This page shows how to install RTAB-Map on different systems. For previous relea
  * [Standalone](#standalone)  
      * [Ubuntu](#ubuntu)
      * [Docker](#docker)
-         * [RTAB-Map Desktop (Ubuntu 18.04, 20.04 with Nvidia)](#rtab-map-desktop-ubuntu-1804-2004)
-         * [RTAB-Map Desktop (Ubuntu 16.04)](#rtab-map-desktop-ubuntu-1604)
+         * [RTAB-Map Desktop (Ubuntu 18.04, 20.04, 22.04 with Nvidia)](#rtab-map-desktop-ubuntu-1804-2004-2204)
          * [RTAB-Map Console tools](#rtab-map-console-tools)
          * [RTAB-Map ARCore](#rtab-map-arcore-apk)
          * [RTAB-Map Tango](#rtab-map-tango-apk)
@@ -142,15 +141,18 @@ $ sudo make install
     * `xenial`, `16.04` (amd64)
     * `bionic`, `18.04` (amd64, arm64)
     * `focal`, `20.04`, `latest` (amd64, arm64)
+    * `jammy`, `22.04`, `latest` (amd64, arm64)
     * `android24`, `android26` (amd64)
     * `tango` (`android23`), `tango-api19` (amd64)
     * `jfr2018` (amd64)
         * Image used to [reproduce results](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018) of the following paper:
          > M. Labbé and F. Michaud, “RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation,” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019. ([pdf](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)) ([Wiley](https://doi.org/10.1002/rob.21831))
 
-#### RTAB-Map Desktop (ubuntu 18.04, 20.04)
+#### RTAB-Map Desktop (ubuntu 18.04, 20.04, 22.04)
 
 ```bash
+$ docker pull introlab3it/rtabmap:jammy
+or
 $ docker pull introlab3it/rtabmap:focal
 or
 $ docker pull introlab3it/rtabmap:bionic
@@ -162,28 +164,7 @@ $ docker pull introlab3it/rtabmap:bionic
     sudo systemctl daemon-reload
     sudo systemctl restart docker
     ```
-  * Dockerfile:
-    ```docker
-    FROM introlab3it/rtabmap:focal
-    # or 
-    # FROM introlab3it/rtabmap:bionic
 
-    # nvidia-container-runtime
-    ENV NVIDIA_VISIBLE_DEVICES \
-        ${NVIDIA_VISIBLE_DEVICES:-all}
-    ENV NVIDIA_DRIVER_CAPABILITIES \
-        ${NVIDIA_DRIVER_CAPABILITIES:+$NVIDIA_DRIVER_CAPABILITIES,}graphics
-
-    # Will be used to read/store databases on host
-    RUN mkdir -p /root/Documents/RTAB-Map
-
-    # On Nvidia Jetpack, uncomment the following (https://github.com/introlab/rtabmap/issues/776):
-    # ENV LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/aarch64-linux-gnu/tegra
-    ```
-* Build image:
-    ```bash
-    $ docker build -t rtabmap3d .
-    ```
 * Run image:
    ```bash
     # those following 3 lines would need to be done only one time
@@ -198,58 +179,16 @@ $ docker pull introlab3it/rtabmap:bionic
       --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \
       --env="XAUTHORITY=$XAUTH" \
       --volume="$XAUTH:$XAUTH" \
+      -e NVIDIA_VISIBLE_DEVICES=all \
+      -e NVIDIA_DRIVER_CAPABILITIES=all \
       --runtime=nvidia \
       --network host \
       -v ~/Documents/RTAB-Map:/root/Documents/RTAB-Map \
       rtabmap3d \
       rtabmap
     ```
+    * On nvidia jetpack, add `-e LD_LIBRARY_PATH=/opt/ros/noetic/lib:/opt/ros/noetic/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu/tegra` to command line above.
 
-#### RTAB-Map Desktop (ubuntu 16.04)
-
-```bash
-$ docker pull introlab3it/rtabmap:latest
-```
-* To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://gernotklingler.com/blog/howto-get-hardware-accelerated-opengl-support-docker/) for details. Replace `FROM ubuntu` by `FROM introlab3it/rtabmap`. 
-1. Create a `Dockerfile` (example on Ubuntu host machine, choose GPU driver used on host machine):
-    * NVIDIA driver:
-        1. Download on [nvidia website](http://www.nvidia.com/object/unix.html) the same driver (e.g., NVIDIA-Linux-x86_64-375.39.run) than the one installed on the host computer
-        2. Rename it to NVIDIA-DRIVER.run
-        ```docker
-        FROM introlab3it/rtabmap
-        RUN apt-get update
-        RUN apt-get install -y mesa-utils
-
-        # install nvidia driver
-        RUN apt-get install -y binutils kmod
-        ADD NVIDIA-DRIVER.run /tmp/NVIDIA-DRIVER.run
-        RUN sh /tmp/NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
-        RUN rm /tmp/NVIDIA-DRIVER.run
-        ```
-        3. To fix error `error while loading shared libraries: libvdpau.so.1: cannot open shared object file: No such file or directory` when starting rtabmap below, add the following to above Dockerfile and rebuild the image:
-        ```docker
-        RUN ln -s /usr/lib/vdpau/libvdpau_nvidia.so.1 /usr/lib/libvdpau.so.1
-        ```
-    * Open Source driver:
-        ```docker
-        FROM introlab3it/rtabmap
-
-        RUN apt-get update
-        RUN apt-get install -y mesa-utils
-        RUN apt-get install -y xserver-xorg-video-all
-        ```
-2. Build image:
-    ```bash
-    $ docker build -t rtabmap3d .
-    ```
-3. Allow connections to X server
-   ```bash
-    $ xhost +
-    ```
-4. Run rtabmap!
-   ```bash
-    $ docker run --privileged -e "DISPLAY=unix$DISPLAY" -v="/tmp/.X11-unix:/tmp/.X11-unix:rw"  -i -t --rm rtabmap3d rtabmap
-    ```
 #### RTAB-Map console tools
  * For examples how to use RTAB-Map console tools with docker, see https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango#example-with-docker
 

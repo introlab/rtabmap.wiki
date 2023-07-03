@@ -211,7 +211,7 @@ adb uninstall com.introlab.rtabmap
         ```
     2. Call `adb` from container:
         ```bash
-        docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:android26 adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+        docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android26 adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
 
 #### RTAB-Map Tango (APK)
@@ -232,7 +232,7 @@ $ adb uninstall com.introlab.rtabmap
         ```
     2. Call `adb` from container:
         ```bash
-        $ docker run --privileged -i -t --rm -v /dev/bus/usb:/dev/bus/usb introlab3it/rtabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+        $ docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:tango adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
 Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries. 
 

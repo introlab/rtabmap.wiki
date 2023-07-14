@@ -216,9 +216,10 @@ adb uninstall com.introlab.rtabmap
 * For API >= 30, the apk should be signed with a debug key (the keystore password is `android`):
 
     ```bash
-    $ docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android30
-    # /opt/android-sdk/build-tools/30.0.3/apksigner sign --ks ~/.android/debug.keystore  rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
-    # adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+    docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android30
+    # from inside the container:
+    /opt/android-sdk/build-tools/30.0.3/apksigner sign --ks ~/.android/debug.keystore  rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+    adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
     ```
 
 #### RTAB-Map Tango (APK)

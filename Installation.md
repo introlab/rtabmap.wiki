@@ -143,7 +143,7 @@ $ sudo make install
     * `bionic`, `18.04` (amd64, arm64)
     * `focal`, `20.04`, `latest` (amd64, arm64)
     * `jammy`, `22.04` (amd64, arm64)
-    * `android24`, `android26` (amd64)
+    * `android24`, `android26`, `android30` (amd64)
     * `tango` (`android23`), `tango-api19` (amd64)
     * `jfr2018` (amd64)
         * Image used to [reproduce results](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018) of the following paper:
@@ -201,7 +201,7 @@ To install the APK, we should uninstall the version of RTAB-Map ARCore from the 
 ```
 adb uninstall com.introlab.rtabmap
 ```
-* Install APK, 2 choices:
+* For API<=26, 2 choices:
      1. Copy file on host computer then install it with `adb` from there:
         ```bash
         docker run --name=rtabmap-android introlab3it/rtabmap:android26
@@ -212,6 +212,12 @@ adb uninstall com.introlab.rtabmap
     2. Call `adb` from container:
         ```bash
         docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android26 adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+        ```
+* For AP>=30, the apk should be signed with a debug key (the keystore password is `android`):
+        ```bash
+        $ docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android30
+        # /opt/android-sdk/build-tools/30.0.3/apksigner sign --ks ~/.android/debug.keystore  rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+        # adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
 
 #### RTAB-Map Tango (APK)

@@ -201,7 +201,7 @@ To install the APK, we should uninstall the version of RTAB-Map ARCore from the 
 ```
 adb uninstall com.introlab.rtabmap
 ```
-* For API<=26, 2 choices:
+* For API <= 26, 2 choices:
      1. Copy file on host computer then install it with `adb` from there:
         ```bash
         docker run --name=rtabmap-android introlab3it/rtabmap:android26
@@ -213,12 +213,13 @@ adb uninstall com.introlab.rtabmap
         ```bash
         docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android26 adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
         ```
-* For AP>=30, the apk should be signed with a debug key (the keystore password is `android`):
-        ```bash
-        $ docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android30
-        # /opt/android-sdk/build-tools/30.0.3/apksigner sign --ks ~/.android/debug.keystore  rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
-        # adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
-        ```
+* For API >= 30, the apk should be signed with a debug key (the keystore password is `android`):
+
+    ```bash
+    $ docker run --privileged --network=host -i -t --rm introlab3it/rtabmap:android30
+    # /opt/android-sdk/build-tools/30.0.3/apksigner sign --ks ~/.android/debug.keystore  rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+    # adb install -r rtabmap-tango/build/arm64-v8a/app/android/bin/RTABMap-debug.apk
+    ```
 
 #### RTAB-Map Tango (APK)
 ```bash

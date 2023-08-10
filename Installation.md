@@ -589,16 +589,18 @@ See [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials) for a simple
 <a name="uubuntu"/>
 
 ## Ubuntu (or built from source)
-1. Remove the RTAB-Map's source directory.
-2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
-3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
+1. If built from source, from the build directory, you can do `make uninstall`.
+2. Remove the RTAB-Map's source directory.
+3. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
+4. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="umacosx"/>
 
 ## Mac OS X (standalone)
-1. Drag-and-drop the application in the trash.
-2. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
-3. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
+1. If built from source, from the build directory, you can do `make uninstall`.
+2. Drag-and-drop the application in the trash.
+3. Remove RTAB-Map's working directory in "~/Documents/RTAB-Map".
+4. Remove RTAB-Map's configuration file in "~/.rtabmap/rtabmap.ini".
 
 <a name="uwindows"/>
 

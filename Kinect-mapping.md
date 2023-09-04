@@ -2,7 +2,7 @@ Tutorial about mapping an environment using a handheld Kinect. ![Analytics](http
 
 * [Mapping](#mapping)  
     * [Your first map!](#yourfirstmap)  
-    * [Lost Odometry (RED screens!) ](#lostodometry)
+    * [Lost Odometry (RED screens!) ](#lost-odometry-red-screens)
     * [Restart/New mapping session](#restart)
     * [Open a previous mapping session](#open)
 * [Export cloud](#export)

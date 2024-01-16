@@ -422,7 +422,7 @@ For packages built from source, normally they should build from their latest ver
     install_name_tool -change @rpath/libpdal_util.15.dylib @executable_path/../Frameworks/libpdal_util.15.dylib libpdalcpp.15.2.0.dylib
     ```
 
-    * If cpack cannot resolve an item with `@loader_path` prefix like `@loader_path/libcom_err.3.0.dylib`, the file may be local in one of the subdirectory dependency in `/opt/homebrew`. Find the file and copy/symlink it inside /opt/homebrew/lib` directory so that `fixup_bundle` can find it.
+    * If cpack cannot resolve an item with `@loader_path` prefix like `@loader_path/libcom_err.3.0.dylib`, the file may be local in one of the subdirectory dependencies under `/opt/homebrew`. Find the file and copy/symlink it inside `/opt/homebrew/lib` directory so that `fixup_bundle` can find it.
 
      * With Qt6, we can ignore errors like `ERROR: Cannot resolve rpath "@rpath/QtGui.framework/Versions/A/QtGui"` on qt deploy step.
 

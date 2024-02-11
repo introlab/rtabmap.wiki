@@ -34,15 +34,19 @@ PROJECT( MyProject )
 
 FIND_PACKAGE(RTABMap REQUIRED)
 
-IF(QT4_FOUND)
-    QT4_WRAP_CPP(moc_srcs MapBuilder.h)
-ELSE()
-    QT5_WRAP_CPP(moc_srcs MapBuilder.h)
-ENDIF()
+SET(moc_srcs MapBuilder.h)
 
 ADD_EXECUTABLE(rgbd_mapping main.cpp ${moc_srcs})
   
-TARGET_LINK_LIBRARIES(rgbd_mapping rtabmap)
+TARGET_LINK_LIBRARIES(rgbd_mapping rtabmap::gui)
+
+SET_TARGET_PROPERTIES(
+     rgbd_mapping
+   PROPERTIES
+     AUTOUIC ON
+     AUTOMOC ON
+     AUTORCC ON
+)
 
 ```
 
@@ -64,13 +68,17 @@ The `main.cpp`
 #include <pcl/io/ply_io.h>
 #include <pcl/filters/filter.h>
 
+#ifdef RTABMAP_PYTHON
+#include "rtabmap/core/PythonInterface.h"
+#endif
+
 #include "MapBuilder.h"
 
 void showUsage()
 {
 	printf("\nUsage:\n"
 			"rtabmap-rgbd_mapping driver\n"
-			"  driver       Driver number to use: 0=OpenNI-PCL, 1=OpenNI2, 2=Freenect, 3=OpenNI-CV, 4=OpenNI-CV-ASUS, 5=Freenect2, 6=ZED SDK, 7=RealSense, 8=RealSense2\n\n");
+			"  driver       Driver number to use: 0=OpenNI-PCL, 1=OpenNI2, 2=Freenect, 3=OpenNI-CV, 4=OpenNI-CV-ASUS, 5=Freenect2, 6=ZED SDK, 7=RealSense, 8=RealSense2 9=Kinect for Azure SDK 10=MYNT EYE S\n\n");
 	exit(1);
 }
 
@@ -80,6 +88,10 @@ int main(int argc, char * argv[])
 	ULogger::setType(ULogger::kTypeConsole);
 	ULogger::setLevel(ULogger::kWarning);
 
+#ifdef RTABMAP_PYTHON
+	PythonInterface python; // Make sure we initialize python in main thread
+#endif
+
 	int driver = 0;
 	if(argc < 2)
 	{
@@ -88,9 +100,9 @@ int main(int argc, char * argv[])
 	else
 	{
 		driver = atoi(argv[argc-1]);
-		if(driver < 0 || driver > 8)
+		if(driver < 0 || driver > 10)
 		{
-			UERROR("driver should be between 0 and 8.");
+			UERROR("driver should be between 0 and 10.");
 			showUsage();
 		}
 	}
@@ -101,7 +113,6 @@ int main(int argc, char * argv[])
 	// Create the OpenNI camera, it will send a CameraEvent at the rate specified.
 	// Set transform to camera so z is up, y is left and x going forward
 	Camera * camera = 0;
-	Transform opticalRotation(0,0,1,0, -1,0,0,0, 0,-1,0,0);
 	if(driver == 1)
 	{
 		if(!CameraOpenNI2::available())
@@ -109,7 +120,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with OpenNI2 support...");
 			exit(-1);
 		}
-		camera = new CameraOpenNI2("", CameraOpenNI2::kTypeColorDepth, 0, opticalRotation);
+		camera = new CameraOpenNI2();
 	}
 	else if(driver == 2)
 	{
@@ -118,7 +129,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with Freenect support...");
 			exit(-1);
 		}
-		camera = new CameraFreenect(0, CameraFreenect::kTypeColorDepth, 0, opticalRotation);
+		camera = new CameraFreenect();
 	}
 	else if(driver == 3)
 	{
@@ -127,7 +138,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with OpenNI from OpenCV support...");
 			exit(-1);
 		}
-		camera = new CameraOpenNICV(false, 0, opticalRotation);
+		camera = new CameraOpenNICV();
 	}
 	else if(driver == 4)
 	{
@@ -136,7 +147,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with OpenNI from OpenCV support...");
 			exit(-1);
 		}
-		camera = new CameraOpenNICV(true, 0, opticalRotation);
+		camera = new CameraOpenNICV(true);
 	}
 	else if (driver == 5)
 	{
@@ -145,7 +156,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with Freenect2 support...");
 			exit(-1);
 		}
-		camera = new CameraFreenect2(0, CameraFreenect2::kTypeColor2DepthSD, 0, opticalRotation);
+		camera = new CameraFreenect2(0, CameraFreenect2::kTypeColor2DepthSD);
 	}
 	else if (driver == 6)
 	{
@@ -154,7 +165,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with ZED SDK support...");
 			exit(-1);
 		}
-		camera = new CameraStereoZed(0, 2, 1, 1, 100, false, 0, opticalRotation);
+		camera = new CameraStereoZed(0, 2, 1, 1, 100, false);
 	}
 	else if (driver == 7)
 	{
@@ -163,7 +174,7 @@ int main(int argc, char * argv[])
 			UERROR("Not built with RealSense support...");
 			exit(-1);
 		}
-		camera = new CameraRealSense(0, 0, 0, false, 0, opticalRotation);
+		camera = new CameraRealSense();
 	}
 	else if (driver == 8)
 	{
@@ -172,11 +183,29 @@ int main(int argc, char * argv[])
 			UERROR("Not built with RealSense2 support...");
 			exit(-1);
 		}
-		camera = new CameraRealSense2("", 0, opticalRotation);
+		camera = new CameraRealSense2();
+	}
+	else if (driver == 9)
+	{
+		if (!rtabmap::CameraK4A::available())
+		{
+			UERROR("Not built with Kinect for Azure SDK support...");
+			exit(-1);
+		}
+		camera = new rtabmap::CameraK4A(1);
+	}
+	else if (driver == 10)
+	{
+		if (!rtabmap::CameraMyntEye::available())
+		{
+			UERROR("Not built with Mynt Eye S support...");
+			exit(-1);
+		}
+		camera = new rtabmap::CameraMyntEye();
 	}
 	else
 	{
-		camera = new rtabmap::CameraOpenni("", 0, opticalRotation);
+		camera = new rtabmap::CameraOpenni();
 	}
 
 	if(!camera->init())
@@ -240,7 +269,7 @@ int main(int argc, char * argv[])
 	std::map<int, Signature> nodes;
 	std::map<int, Transform> optimizedPoses;
 	std::multimap<int, Link> links;
-	rtabmap->get3DMap(nodes, optimizedPoses, links, true, true);
+	rtabmap->getGraph(optimizedPoses, links, true, true, &nodes, true, true, true, true);
 	pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZRGB>);
 	for(std::map<int, Transform>::iterator iter=optimizedPoses.begin(); iter!=optimizedPoses.end(); ++iter)
 	{
@@ -308,8 +337,9 @@ The `MapBuilder` class (for visualization):
 #include "rtabmap/core/util3d.h"
 #include "rtabmap/core/util3d_filtering.h"
 #include "rtabmap/core/util3d_transforms.h"
+#include "rtabmap/core/util3d_mapping.h"
 #include "rtabmap/core/RtabmapEvent.h"
-#include "rtabmap/core/OccupancyGrid.h"
+#include "rtabmap/core/global_map/OccupancyGrid.h"
 #endif
 #include "rtabmap/utilite/UStl.h"
 #include "rtabmap/utilite/UConversion.h"
@@ -330,7 +360,8 @@ public:
 		camera_(camera),
 		odometryCorrection_(Transform::getIdentity()),
 		processingStatistics_(false),
-		lastOdometryProcessed_(true)
+		lastOdometryProcessed_(true),
+		grid_(&localGrids_)
 	{
 		this->setWindowFlags(Qt::Dialog);
 		this->setWindowTitle(tr("3D Map"));
@@ -401,7 +432,7 @@ protected Q_SLOTS:
 			if(odom.data().depthOrRightRaw().cols == odom.data().imageRaw().cols &&
 			   odom.data().depthOrRightRaw().rows == odom.data().imageRaw().rows &&
 			   !odom.data().depthOrRightRaw().empty() &&
-			   (odom.data().stereoCameraModel().isValidForProjection() || odom.data().cameraModels().size()))
+			   (odom.data().stereoCameraModels().size() || odom.data().cameraModels().size()))
 			{
 				pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud = util3d::cloudRGBFromSensorData(
 					odom.data(),
@@ -523,11 +554,11 @@ protected Q_SLOTS:
 			{
 				cv::Mat groundCells, obstacleCells, emptyCells;
 				stats.getLastSignatureData().sensorData().uncompressDataConst(0, 0, 0, 0, &groundCells, &obstacleCells, &emptyCells);
-				grid_.addToCache(stats.getLastSignatureData().id(), groundCells, obstacleCells, emptyCells);
+				localGrids_.add(stats.getLastSignatureData().id(), groundCells, obstacleCells, emptyCells, stats.getLastSignatureData().sensorData().gridCellSize(), stats.getLastSignatureData().sensorData().gridViewPoint());
 			}
 		}
 
-		if(grid_.addedNodes().size() || grid_.cacheSize())
+		if(grid_.addedNodes().size() || localGrids_.size())
 		{
 			grid_.update(stats.poses());
 		}
@@ -584,6 +615,7 @@ protected:
 	Transform odometryCorrection_;
 	bool processingStatistics_;
 	bool lastOdometryProcessed_;
+	LocalGridCache localGrids_;
 	OccupancyGrid grid_;
 };
 

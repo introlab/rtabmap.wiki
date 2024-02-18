@@ -392,7 +392,7 @@ For packages built from source, normally they should build from their latest ver
     cmake -DBUILD_AS_BUNDLE=ON ..
     make package
  
-    # Packaging will finished but the resulting App 
+    # Packaging will be finished but the resulting App 
     # cannot be started because signature issue (killed on start).
     # Find a valid xcode certificate in "keychain Access" app,
     # then use full common name. Example:

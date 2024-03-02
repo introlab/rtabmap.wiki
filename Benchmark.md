@@ -64,7 +64,7 @@ $ ./rtabmap-console -Rtabmap/StatisticLogged true -Rtabmap/StatisticLoggedHeader
 `
 
 ## Recision/Recall results with MATLAB
-Open MATLAB and add to path the directory of the file ShowLog.m from RTAB-Map: [rtabmap-source/Matlab/ShowLogs](https://github.com/introlab/rtabmap/tree/master/Matlab/ShowLogs). Then execute the `showlogs` method. The first path is where the **LogF.txt** dans **LogI.txt** files were saved and the second path is the ground truth. The ground truth is simply a matrix represented by a image file for convenience where white pixels are loop closures between the corresponding indexes of images and the black pixels are no loop closures. For this example, the ground truth can be downloaded here:
+Open MATLAB and add to path the directory of the file ShowLog.m from RTAB-Map: https://github.com/introlab/rtabmap/tree/master/archive/2010-LoopClosure/ShowLogs. Then execute the `showlogs` method. The first path is where the **LogF.txt** dans **LogI.txt** files were saved and the second path is the ground truth. The ground truth is simply a matrix represented by a image file for convenience where white pixels are loop closures between the corresponding indexes of images and the black pixels are no loop closures. For this example, the ground truth can be downloaded here:
 
    [[doc/Tutorials/Benchmark/Lip6Indoor.png]]
 
@@ -74,7 +74,7 @@ Open MATLAB and add to path the directory of the file ShowLog.m from RTAB-Map: [
     >> showlogs('~/.', '~/Lip6Indoor.png');
     ```
 
-* Octave 3.8 (copy files from [rtabmap/Matlab/ShowLogs](https://github.com/introlab/rtabmap/tree/master/Matlab/ShowLogs) in the current directory where `LogF.txt` and `LogI.txt` are):
+* Octave 3.8 (copy files from https://github.com/introlab/rtabmap/tree/master/archive/2010-LoopClosure/ShowLogs in the current directory where `LogF.txt` and `LogI.txt` are):
  
    ```
     $ octave

@@ -429,10 +429,10 @@ For packages built from source, normally they should build from their latest ver
 <a name="ios"/>
 
 ## iOS <img src="https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/logos/ios.png" alt="iOS" height="20"/> 
-### On AppStore:
+### Download on App Store:
 https://apps.apple.com/ca/app/rtab-map-3d-lidar-scanner/id1564774365
 
-### From source:
+### To build from source:
 For iOS build, no need to build MacOS version above. Begin by building all dependencies for iOS (`curl`, `cmake`, `git` and XCode should be manually installed):
 ```
 $ git clone https://github.com/introlab/rtabmap.git rtabmap

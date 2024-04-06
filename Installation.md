@@ -325,7 +325,7 @@ The installation steps are similar to [Ubuntu](https://github.com/introlab/rtabm
         ```bash
         $ sudo copy 557-primesense-usb.rules /etc/udev/rules.d/557-primesense-usb.rules
         ```
-
+* Also available with [Homebrew](https://formulae.brew.sh/formula/rtabmap#default): `brew install rtabmap`
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
 
 ### Source

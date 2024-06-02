@@ -182,6 +182,7 @@ $ docker pull introlab3it/rtabmap:bionic
       --volume="$XAUTH:$XAUTH" \
       -e NVIDIA_VISIBLE_DEVICES=all \
       -e NVIDIA_DRIVER_CAPABILITIES=all \
+      -e OMP_WAIT_POLICY=passive \
       --runtime=nvidia \
       --network host \
       -v ~/Documents/RTAB-Map:/root/Documents/RTAB-Map \

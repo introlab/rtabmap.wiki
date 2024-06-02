@@ -141,7 +141,7 @@ $ sudo make install
 * Images available from `introlab3it/rtabmap`:
     * `focal`, `20.04`, `latest` (amd64, arm64)
     * `jammy`, `22.04` (amd64, arm64)
-    * `noble`, `22.04` (amd64, arm64)
+    * `noble`, `24.04` (amd64, arm64)
     * `android24`, `android26`, `android30` (amd64)
     * `tango` (`android23`), `tango-api19` (amd64)
     * `jfr2018` (amd64)

@@ -139,24 +139,23 @@ $ sudo make install
 * Docker repository: [intolab3it/rtabmap](https://hub.docker.com/r/introlab3it/rtabmap/)
 * Docker files: https://github.com/introlab/rtabmap/tree/master/docker
 * Images available from `introlab3it/rtabmap`:
-    * `xenial`, `16.04` (amd64)
-    * `bionic`, `18.04` (amd64, arm64)
     * `focal`, `20.04`, `latest` (amd64, arm64)
     * `jammy`, `22.04` (amd64, arm64)
+    * `noble`, `22.04` (amd64, arm64)
     * `android24`, `android26`, `android30` (amd64)
     * `tango` (`android23`), `tango-api19` (amd64)
     * `jfr2018` (amd64)
         * Image used to [reproduce results](https://github.com/introlab/rtabmap/tree/master/docker/jfr2018) of the following paper:
          > M. Labbé and F. Michaud, “RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation,” in Journal of Field Robotics, vol. 36, no. 2, pp. 416–446, 2019. ([pdf](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)) ([Wiley](https://doi.org/10.1002/rob.21831))
 
-#### RTAB-Map Desktop (ubuntu 18.04, 20.04, 22.04)
+#### RTAB-Map Desktop (ubuntu 20.04, 22.04, 24.04)
 
 ```bash
+$ docker pull introlab3it/rtabmap:noble
+or
 $ docker pull introlab3it/rtabmap:jammy
 or
 $ docker pull introlab3it/rtabmap:focal
-or
-$ docker pull introlab3it/rtabmap:bionic
 ```
 * To be able to run rtabmap, we should install opengl support in the image. To do so, visit [this tutorial](http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration#nvidia-docker2) for details if you have a nvidia GPU (if you don't have a nvidia GPU, see if the open source approach explained in 16.04 below is working for you or see intel/AMD instructions on this [page](http://wiki.ros.org/action/fullsearch/docker/Tutorials/Hardware%20Acceleration)): 
   * Install `nvidia-docker2`:
@@ -189,7 +188,13 @@ $ docker pull introlab3it/rtabmap:bionic
       introlab3it/rtabmap:focal \
       rtabmap
     ```
-    * On nvidia jetpack, add `-e LD_LIBRARY_PATH=/opt/ros/noetic/lib:/opt/ros/noetic/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu/tegra` to command line above if you are using `20.04` image. Change `noetic` to `melodic` or `humble` if you use `18.04` or `22.04` image respectively.
+
+#### Build images
+All docker files can be found under [docker](https://github.com/introlab/rtabmap/tree/master/docker) directory. You should launch `docker build` from the root of this repository. Example:
+```bash
+cd rtabmap
+docker build -t rtabmap_focal -f docker/focal/Dockerfile .
+```
 
 #### RTAB-Map console tools
  * For examples how to use RTAB-Map console tools with docker, see https://github.com/introlab/rtabmap/wiki/Multi-Session-Mapping-with-RTAB-Map-Tango#example-with-docker
@@ -253,13 +258,6 @@ Note that `arm64-v8a` APK contains both `armeabi-v7a` and `arm64-v8a` binaries.
     $ docker rm rtabmap-tango # cleanup container
     $ adb install -r RTABMap-debug.apk
     ```
-
-#### Build images
-All docker files can be found under [docker](https://github.com/introlab/rtabmap/tree/master/docker) directory. You should launch `docker build` from the root of this repository. Example:
-```bash
-cd rtabmap
-docker build -t rtabmap_focal -f docker/focal/Dockerfile .
-```
 
 <a name="raspberrypi"/>
 

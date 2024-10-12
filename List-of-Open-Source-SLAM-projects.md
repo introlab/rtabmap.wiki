@@ -21,6 +21,8 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [LIO-Livox](https://github.com/Livox-SDK/LIO-Livox) | 3D LiDAR |  644 | 2021 | 2023 | Livox | China |
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
+| [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Colored 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |
+
 
 # End-of-Life
 
@@ -32,13 +34,14 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 3500 | 2019 | 2021 | Hong Kong University | China |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2600 | 2014 | 2014 | Technische Universität München (TUM) | Germany |
 | [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 2400 | 2020 | 2020 | Stevens Institute of Technology | USA |
-| [R3LIVE](https://github.com/hku-mars/r3live) | Visual - 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | China |
+| [R3LIVE](https://github.com/hku-mars/r3live) | Colored 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | China |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | UK |
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | USA |
 | [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  1100 | 2016 | 2021 |  ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  943 | 2013 | 2018 | Technische Universität München (TUM) | Germany |
 | [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | UK |
 | [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | USA |
+| [CT-ICP](https://github.com/jedeschaud/ct_icp) | 3D LiDAR |  753 | 2021 | 2022 | MINES ParisTech | France |
 | [DVO SLAM](https://github.com/tum-vision/dvo_slam) | Visual |  636 | 2012 | 2013 | Technische Universität München (TUM) | Germany |
 | [CoSLAM](https://github.com/danping/CoSLAM) | Visual |  287 | 2013 | 2018 | National University of Singapore (NUS)| Singapore |
 | [ethzasl icp mapping](https://github.com/ethz-asl/ethzasl_icp_mapping) | 2D-3D LiDAR |  272 | 2011 | 2019 | ETH Zurich (ETHZ-ASL) | Switzerland |

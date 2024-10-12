@@ -25,11 +25,11 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 3500 | 2019 | 2021 | Hong Kong University | China |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2600 | 2014 | 2014 | Technische Universität München (TUM) | Germany |
 | [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 2400 | 2020 | 2020 | Stevens Institute of Technology | USA |
-| [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | United Kingdom |
+| [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | UK |
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | USA |
 | [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  1100 | 2016 | 2021 |  ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  943 | 2013 | 2018 | Technische Universität München (TUM) | Germany |
-| [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | United Kingdom |
+| [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | UK |
 | [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | USA |
 | [DVO SLAM](https://github.com/tum-vision/dvo_slam) | Visual |  636 | 2012 | 2013 | Technische Universität München (TUM) | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |

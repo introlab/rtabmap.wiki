@@ -1,5 +1,7 @@
 Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#installation) to be able to sort columns (sorted by default by number of GitHub stars).
 
+See also: https://github.com/SilenceOverflow/Awesome-SLAM
+
 **Last updated: October 2024**
 
 # Maintained in past year

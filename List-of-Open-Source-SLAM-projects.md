@@ -32,6 +32,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 3500 | 2019 | 2021 | Hong Kong University | China |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2600 | 2014 | 2014 | Technische Universität München (TUM) | Germany |
 | [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 2400 | 2020 | 2020 | Stevens Institute of Technology | USA |
+| [R3LIVE](https://github.com/hku-mars/r3live) | Visual - 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | China |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | UK |
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | USA |
 | [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  1100 | 2016 | 2021 |  ETH Zurich (ETHZ-ASL) | Switzerland |

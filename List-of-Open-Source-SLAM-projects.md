@@ -4,7 +4,7 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 
 # Maintained in past year
 
-| Approach | Type | Stars | Created | Last Update | University/Company | Country |
+| Approach      | Type | Stars | Created | Last Update | University/Company | Country |
 | ----------- | ----------- |----------- |-----------|-----------| ----------| ----------|
 | [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) | 3D LiDAR | 3400 | 2020 | 2024 | Massachusetts Institute of Technology (MIT) | USA |
 | [RTAB-Map](https://github.com/introlab/rtabmap) | Visual - 2D/3D LiDAR | 2800 | 2011 | 2024 | Université de Sherbrooke | Canada |

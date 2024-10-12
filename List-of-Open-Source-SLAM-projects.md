@@ -12,6 +12,7 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | [maplab](https://github.com/ethz-asl/maplab) | Visual | 2600 | 2017 | 2023 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |
+| [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |

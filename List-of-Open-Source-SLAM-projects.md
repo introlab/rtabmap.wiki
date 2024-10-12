@@ -20,19 +20,19 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | Approach | Type | Stars | Created | Last Update | University/Company | Country |
 | ----------- | ----------- |----------- |-----------|----------- | ----------| ----------|
 |[ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) |Visual |9400 |2016 |2017 |University of Zaragoza |Spain| 
-| [Google Cartographer](https://github.com/cartographer-project/cartographer) | 2D-3D LiDAR | 7100 | 2016 | 2022 | Google | United States |
+| [Google Cartographer](https://github.com/cartographer-project/cartographer) | 2D-3D LiDAR | 7100 | 2016 | 2022 | Google | USA |
 | [ORB-SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3) | Visual | 6500 | 2020 | 2022 | University of Zaragoza | Spain |
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 3500 | 2019 | 2021 | Hong Kong University | China |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2600 | 2014 | 2014 | Technische Universität München (TUM) | Germany |
-| [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 2400 | 2020 | 2020 | Stevens Institute of Technology | United States |
+| [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 2400 | 2020 | 2020 | Stevens Institute of Technology | USA |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | United Kingdom |
-| [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | United States |
+| [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | USA |
 | [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  1100 | 2016 | 2021 |  ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  943 | 2013 | 2018 | Technische Universität München (TUM) | Germany |
 | [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | United Kingdom |
-| [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | United States |
+| [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | USA |
 | [DVO SLAM](https://github.com/tum-vision/dvo_slam) | Visual |  636 | 2012 | 2013 | Technische Universität München (TUM) | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [CoSLAM](https://github.com/danping/CoSLAM) | Visual |  287 | 2013 | 2018 | National University of Singapore (NUS)| Singapore |
 | [ethzasl icp mapping](https://github.com/ethz-asl/ethzasl_icp_mapping) | 2D-3D LiDAR |  272 | 2011 | 2019 | ETH Zurich (ETHZ-ASL) | Switzerland |
-| [Karto SLAM](https://github.com/ros-perception/slam_karto) | 2D LiDAR |  147 | 2010 | 2020 | SRI International | United States |
+| [Karto SLAM](https://github.com/ros-perception/slam_karto) | 2D LiDAR |  147 | 2010 | 2020 | SRI International | USA |

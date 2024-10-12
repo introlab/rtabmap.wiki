@@ -13,6 +13,7 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |
+| [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 
 # End-of-Life
@@ -32,7 +33,6 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 | [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | UK |
 | [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | USA |
 | [DVO SLAM](https://github.com/tum-vision/dvo_slam) | Visual |  636 | 2012 | 2013 | Technische Universität München (TUM) | Germany |
-| [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [CoSLAM](https://github.com/danping/CoSLAM) | Visual |  287 | 2013 | 2018 | National University of Singapore (NUS)| Singapore |
 | [ethzasl icp mapping](https://github.com/ethz-asl/ethzasl_icp_mapping) | 2D-3D LiDAR |  272 | 2011 | 2019 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [Karto SLAM](https://github.com/ros-perception/slam_karto) | 2D LiDAR |  147 | 2010 | 2020 | SRI International | USA |

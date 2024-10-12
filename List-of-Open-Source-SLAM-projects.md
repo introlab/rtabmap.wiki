@@ -27,6 +27,8 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Colored 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |
+| [LiDAR S-Graphs](https://github.com/snt-arg/lidar_situational_graphs) | 3D LiDAR |  215 | 2019 | 2024 | University
+of Luxembourg | Luxembourg |
 
 
 # End-of-Life

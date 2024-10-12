@@ -16,8 +16,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |
 | [KISS-ICP](https://github.com/PRBonn/kiss-icp) | 3D LiDAR | 1500 | 2022 | 2024 |  University of Bonn | Germany |
-| [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) | Visual | 1500 | 2019 | 2024 |  Laboratory for In-
-formation & Decision Systems (LIDS) MIT | USA |
+| [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) | Visual | 1500 | 2019 | 2024 |  Laboratory for Information & Decision Systems (LIDS) MIT | USA |
 | [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
 | [SuMa++](https://github.com/PRBonn/semantic_suma) | 3D LiDAR | 911 | 2019 | 2024 |  University of Bonn | Germany |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |

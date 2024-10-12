@@ -30,6 +30,8 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Colored 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |
 | [LiDAR S-Graphs](https://github.com/snt-arg/lidar_situational_graphs) | 3D LiDAR |  215 | 2019 | 2024 | University
 of Luxembourg | Luxembourg |
+| [Occupancy-SLAM](https://github.com/WANGYINGYU/Occupancy-SLAM) | 2D LiDAR |  11 | 2023 | 2024 | University
+of Technology Sydney | Australia |
 
 
 # End-of-Life

@@ -6,9 +6,9 @@ Tip: Install [Github Sort Content](https://github.com/Mottie/GitHub-userscripts#
 
 | Approach | Type | Stars | Created | Last Update | University/Company | Country |
 | ----------- | ----------- |----------- |-----------|-----------| ----------| ----------|
-| [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) | 3D LiDAR | 3400 | 2020 | 2024 | Massachusetts Institute of Technology (MIT), États-Unis | United States |
+| [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) | 3D LiDAR | 3400 | 2020 | 2024 | Massachusetts Institute of Technology (MIT) | USA |
 | [RTAB-Map](https://github.com/introlab/rtabmap) | Visual - 2D/3D LiDAR | 2800 | 2011 | 2024 | Université de Sherbrooke | Canada |
-| [OpenVINS](https://github.com/rpng/open_vins) | Visual |  2200 | 2019 | 2024 | University of Delaware | United States |
+| [OpenVINS](https://github.com/rpng/open_vins) | Visual |  2200 | 2019 | 2024 | University of Delaware | USA |
 | [maplab](https://github.com/ethz-asl/maplab) | Visual | 2600 | 2017 | 2023 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |

@@ -15,10 +15,15 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [OpenVINS](https://github.com/rpng/open_vins) | Visual |  2200 | 2019 | 2024 | University of Delaware | USA |
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |
+| [KISS-ICP](https://github.com/PRBonn/kiss-icp) | 3D LiDAR | 1500 | 2022 | 2024 |  University of Bonn | Germany |
+| [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) | Visual | 1500 | 2019 | 2024 |  Laboratory for In-
+formation & Decision Systems (LIDS) MIT | USA |
 | [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
+| [SuMa++](https://github.com/PRBonn/semantic_suma) | 3D LiDAR | 911 | 2019 | 2024 |  University of Bonn | Germany |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [LIO-Livox](https://github.com/Livox-SDK/LIO-Livox) | 3D LiDAR |  644 | 2021 | 2023 | Livox | China |
+| [MULLS](https://github.com/YuePanEdward/MULLS) | 3D LiDAR | 615 | 2020 | 2024 |  ETH Zurich | Switzerland |
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Colored 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |

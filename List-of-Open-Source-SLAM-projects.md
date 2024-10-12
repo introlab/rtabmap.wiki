@@ -17,6 +17,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
+| [LIO-Livox](https://github.com/Livox-SDK/LIO-Livox) | 3D LiDAR |  644 | 2021 | 2023 | Livox | China |
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 

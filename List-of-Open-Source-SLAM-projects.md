@@ -20,6 +20,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [NeRF-SLAM](https://github.com/ToniRV/NeRF-SLAM) | Visual | 1200 | 2022 | 2023 |  Massachusetts Institute of Technology (MIT) | USA |
 | [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
 | [SuMa++](https://github.com/PRBonn/semantic_suma) | 3D LiDAR | 911 | 2019 | 2024 |  University of Bonn | Germany |
+| [AirSLAM](https://github.com/sair-lab/AirSLAM) | Visual | 737 | 2022 | 2024 |  Nanyang Technological University | Singapore |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [LIO-Livox](https://github.com/Livox-SDK/LIO-Livox) | 3D LiDAR |  644 | 2021 | 2023 | Livox | China |

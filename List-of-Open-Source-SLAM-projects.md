@@ -47,6 +47,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [R3LIVE](https://github.com/hku-mars/r3live) | Colored 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | China |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | UK |
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | USA |
+| [LVI-SAM](https://github.com/TixiaoShan/LVI-SAM) | Visual 3D LiDAR | 1500 | 2021 | 2022 | Massachusetts Institute of Technology (MIT)| USA |
 | [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  1100 | 2016 | 2021 |  ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  943 | 2013 | 2018 | Technische Universität München (TUM) | Germany |
 | [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | UK |

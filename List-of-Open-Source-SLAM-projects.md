@@ -66,4 +66,5 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [ethzasl icp mapping](https://github.com/ethz-asl/ethzasl_icp_mapping) | 2D-3D LiDAR |  272 | 2011 | 2019 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [VIDO-SLAM](https://github.com/bxh1/VIDO-SLAM) | Visual |  188 | 2021 | 2021 | Australian National University | Australia |
 | [Karto SLAM](https://github.com/ros-perception/slam_karto) | 2D LiDAR |  147 | 2010 | 2020 | SRI International | USA |
+| [LF-VIO](https://github.com/flysoaryun/LF-VIO) | Visual |  116 | 2022 | 2022 | State Key Laboratory of Modern Optical Instrumentation, Zhejiang University | China |
 | [mVIL-Fusion](https://github.com/Stan994265/mVIL-Fusion) | 3D LiDAR |  91 | 2022 | 2022 | Xi'an University of Science and Technology | China |

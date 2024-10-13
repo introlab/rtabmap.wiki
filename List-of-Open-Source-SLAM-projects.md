@@ -26,6 +26,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |
 | [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam) | 2D LiDAR |  645 | 2011 | 2024 | Technical University of Darmstadt | Germany |
 | [LIO-Livox](https://github.com/Livox-SDK/LIO-Livox) | 3D LiDAR |  644 | 2021 | 2023 | Livox | China |
+| [DPVO](https://github.com/princeton-vl/DPVO) | visual |  632 | 2022 | 2024 | Princeton University | USA |
 | [MULLS](https://github.com/YuePanEdward/MULLS) | 3D LiDAR | 615 | 2020 | 2024 |  ETH Zurich | Switzerland |
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
 | [Direct LiDAR Inertial Odometry](https://github.com/vectr-ucla/direct_lidar_inertial_odometry) | 3D Lidar |  584 | 2023 | 2024 | Verifiable and Control-Theoretic Robotics Laboratory, University of California Los Angeles | USA |

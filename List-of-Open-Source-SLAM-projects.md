@@ -30,6 +30,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
 | [Direct LiDAR Inertial Odometry](https://github.com/vectr-ucla/direct_lidar_inertial_odometry) | 3D Lidar |  584 | 2023 | 2024 | Verifiable and Control-Theoretic Robotics Laboratory, University of California Los Angeles | USA |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
+| [MINS](https://github.com/rpng/MINS) | Visual 3D LiDAR |  448 | 2023 | 2024 | University of Delaware | USA |
 | [LOCUS](https://github.com/NeBula-Autonomy/LOCUS) | 3D LiDAR |  355 | 2019 | 2023 |  NASA Jet Propulsion Laboratory, California Institute of Technology | USA |
 | [Coco-LIC](https://github.com/APRIL-ZJU/Coco-LIC) | Visual 3D LiDAR |  247 | 2024 | 2024 |  Institute of Cyber-Systems and Control, Zhejiang University | China |
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Visual 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |

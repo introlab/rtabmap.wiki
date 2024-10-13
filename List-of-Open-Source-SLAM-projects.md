@@ -28,6 +28,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [LIO-Livox](https://github.com/Livox-SDK/LIO-Livox) | 3D LiDAR |  644 | 2021 | 2023 | Livox | China |
 | [MULLS](https://github.com/YuePanEdward/MULLS) | 3D LiDAR | 615 | 2020 | 2024 |  ETH Zurich | Switzerland |
 | [OV2SLAM](https://github.com/ov2slam/ov2slam) | Visual |  585 | 2020 | 2024 | Université Paris-Saclay | France |
+| [Direct LiDAR Inertial Odometry](https://github.com/vectr-ucla/direct_lidar_inertial_odometry) | 3D Lidar |  584 | 2023 | 2024 | Verifiable and Control-Theoretic Robotics Laboratory, University of California Los Angeles | USA |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 | [LOCUS](https://github.com/NeBula-Autonomy/LOCUS) | 3D LiDAR |  355 | 2019 | 2023 |  NASA Jet Propulsion Laboratory, California Institute of Technology | USA |
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Colored 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |

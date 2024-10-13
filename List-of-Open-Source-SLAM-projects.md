@@ -16,7 +16,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [maplab](https://github.com/ethz-asl/maplab) | Visual | 2600 | 2017 | 2023 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [OpenVINS](https://github.com/rpng/open_vins) | Visual |  2200 | 2019 | 2024 | University of Delaware | USA |
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
-| [R3LIVE](https://github.com/hku-mars/r3live) | Visual 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | Hong Kong |
+| [R3LIVE](https://github.com/hku-mars/r3live) | Visual 3D LiDAR | 2000 | 2021 | 2022 | Hong Kong University of Science and Technology (HKUST) | Hong Kong |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | UK |
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |
 | [KISS-ICP](https://github.com/PRBonn/kiss-icp) | 3D LiDAR | 1500 | 2022 | 2024 |  University of Bonn | Germany |

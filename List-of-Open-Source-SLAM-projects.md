@@ -10,7 +10,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | ----------- | ----------- |----------- |-----------|-----------| ----------| ----------|
 | [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) | 3D LiDAR | 3400 | 2020 | 2024 | Massachusetts Institute of Technology (MIT) | USA |
 | [RTAB-Map](https://github.com/introlab/rtabmap) | Visual - 2D/3D LiDAR | 2800 | 2011 | 2024 | Université de Sherbrooke | Canada |
-| [FAST-LIO2](https://github.com/hku-mars/FAST_LIO) | 3D LiDAR | 2700 | 2021 | 2024 | University of Hong Kong | Hong Kong |
+| [FAST-LIO2](https://github.com/hku-mars/FAST_LIO) | 3D LiDAR | 2700 | 2021 | 2024 | Hong Kong University of Science and Technology (HKUST) | Hong Kong |
 | [maplab](https://github.com/ethz-asl/maplab) | Visual | 2600 | 2017 | 2023 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [OpenVINS](https://github.com/rpng/open_vins) | Visual |  2200 | 2019 | 2024 | University of Delaware | USA |
 | [hdl graph slam](https://github.com/koide3/hdl_graph_slam) | 3D LiDAR | 2000 | 2018 | 2023 | Toyohashi University of Technology | Japan |
@@ -35,7 +35,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [LOCUS](https://github.com/NeBula-Autonomy/LOCUS) | 3D LiDAR |  355 | 2019 | 2023 |  NASA Jet Propulsion Laboratory, California Institute of Technology | USA |
 | [LIMO-Velo](https://github.com/Huguet57/LIMO-Velo) | 3D LiDAR |  274 | 2022 | 2024 |   UPC Barcelona | Spain |
 | [Coco-LIC](https://github.com/APRIL-ZJU/Coco-LIC) | Visual 3D LiDAR |  247 | 2024 | 2024 |  Institute of Cyber-Systems and Control, Zhejiang University | China |
-| [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Visual 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | Hong Kong |
+| [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Visual 3D LiDAR |  223 | 2023 | 2024 | Huazhong University of Science and Technology | China |
 | [LiDAR S-Graphs](https://github.com/snt-arg/lidar_situational_graphs) | 3D LiDAR |  215 | 2019 | 2024 | University of Luxembourg | Luxembourg |
 | [EMV-LIO](https://github.com/BingqiShen/EMV-LIO) | Visual 3D LiDAR |  167 | 2023 | 2023 | State Key Laboratory of Industrial Control Technology and Institute of Cyber-Systems and Control, Zhejiang University | China |
 | [LE-VINS](https://github.com/i2Nav-WHU/LE-VINS) | Visual 3D LiDAR |  96 | 2024 | 2024 | Wuhan University | China |

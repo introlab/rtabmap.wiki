@@ -31,7 +31,9 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [Direct LiDAR Inertial Odometry](https://github.com/vectr-ucla/direct_lidar_inertial_odometry) | 3D Lidar |  584 | 2023 | 2024 | Verifiable and Control-Theoretic Robotics Laboratory, University of California Los Angeles | USA |
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 | [LOCUS](https://github.com/NeBula-Autonomy/LOCUS) | 3D LiDAR |  355 | 2019 | 2023 |  NASA Jet Propulsion Laboratory, California Institute of Technology | USA |
-| [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Colored 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |
+| [Coco-LIC](https://github.com/APRIL-ZJU/Coco-LIC) | Visual 3D LiDAR |  247 | 2024 | 2024 |  Institute of Cyber-Systems and Control, Zhejiang
+University | China |
+| [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Visual 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |
 | [LiDAR S-Graphs](https://github.com/snt-arg/lidar_situational_graphs) | 3D LiDAR |  215 | 2019 | 2024 | University of Luxembourg | Luxembourg |
 | [LE-VINS](https://github.com/i2Nav-WHU/LE-VINS) | Visual 3D LiDAR |  96 | 2024 | 2024 | Wuhan University | China |
 | [SLIM](https://github.com/HKUST-Aerial-Robotics/SLIM) | 3D LiDAR |  54 | 2024 | 2024 | Hong Kong University of Science and Technology (HKUST) | China |
@@ -49,7 +51,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [VINS-Fusion](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | Visual | 3500 | 2019 | 2021 | Hong Kong University | China |
 | [LSD-SLAM](https://github.com/tum-vision/lsd_slam) | Visual | 2600 | 2014 | 2014 | Technische Universität München (TUM) | Germany |
 | [LeGO-LOAM](https://github.com/RobustFieldAutonomyLab/LeGO-LOAM) | 3D LiDAR | 2400 | 2020 | 2020 | Stevens Institute of Technology | USA |
-| [R3LIVE](https://github.com/hku-mars/r3live) | Colored 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | China |
+| [R3LIVE](https://github.com/hku-mars/r3live) | Visual 3D LiDAR | 2000 | 2021 | 2022 | University of Hong Kong | China |
 | [Elastic Fusion](https://github.com/mp3guy/ElasticFusion) | Visual |  1800 | 2015 | 2022 | Imperial College London | UK |
 | [LOAM](https://github.com/laboshinl/loam_velodyne) | 3D LiDAR | 1700 | 2013 | 2019 | Carnegie Mellon University | USA |
 | [LVI-SAM](https://github.com/TixiaoShan/LVI-SAM) | Visual 3D LiDAR | 1500 | 2021 | 2022 | Massachusetts Institute of Technology (MIT)| USA |

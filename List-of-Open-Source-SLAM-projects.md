@@ -63,5 +63,6 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [DVO SLAM](https://github.com/tum-vision/dvo_slam) | Visual |  636 | 2012 | 2013 | Technische Universität München (TUM) | Germany |
 | [CoSLAM](https://github.com/danping/CoSLAM) | Visual |  287 | 2013 | 2018 | National University of Singapore (NUS)| Singapore |
 | [ethzasl icp mapping](https://github.com/ethz-asl/ethzasl_icp_mapping) | 2D-3D LiDAR |  272 | 2011 | 2019 | ETH Zurich (ETHZ-ASL) | Switzerland |
+| [VIDO-SLAM](https://github.com/bxh1/VIDO-SLAM) | Visual |  188 | 2021 | 2021 | Australian National University | Australia |
 | [Karto SLAM](https://github.com/ros-perception/slam_karto) | 2D LiDAR |  147 | 2010 | 2020 | SRI International | USA |
 | [mVIL-Fusion](https://github.com/Stan994265/mVIL-Fusion) | 3D LiDAR |  91 | 2022 | 2022 | Xi'an University of Science and Technology | China |

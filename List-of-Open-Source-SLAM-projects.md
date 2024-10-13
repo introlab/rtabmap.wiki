@@ -58,7 +58,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [LVI-SAM](https://github.com/TixiaoShan/LVI-SAM) | Visual 3D LiDAR | 1500 | 2021 | 2022 | Massachusetts Institute of Technology (MIT)| USA |
 | [SegMap](https://github.com/ethz-asl/segmap) | 3D LiDAR |  1100 | 2016 | 2021 |  ETH Zurich (ETHZ-ASL) | Switzerland |
 | [RGB-D SLAM](https://github.com/felixendres/rgbdslam_v2) | Visual |  943 | 2013 | 2018 | Technische Universität München (TUM) | Germany |
-| [LIO-mapping](https://github.com/hyye/lio-mapping) | 3D LiDAR |  943 | 2019 | 2019 | RAM-LAB Department of Electronic and Computer Engineering, Hong Kong University of Science and Technology | Hong Kong |
+| [LIO-mapping](https://github.com/hyye/lio-mapping) | 3D LiDAR |  912 | 2019 | 2019 | RAM-LAB Department of Electronic and Computer Engineering, Hong Kong University of Science and Technology | Hong Kong |
 | [PTAM](https://github.com/Oxford-PTAM/PTAM-GPL) | Visual |  790 | 2013 | 2013 | University of Oxford | UK |
 | [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | USA |
 | [CT-ICP](https://github.com/jedeschaud/ct_icp) | 3D LiDAR |  753 | 2021 | 2022 | MINES ParisTech | France |

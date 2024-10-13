@@ -17,7 +17,9 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [Slam Toolbox](https://github.com/SteveMacenski/slam_toolbox) | 2D LiDAR | 1600 | 2014 | 2024 |  Simbe Robotics | USA |
 | [KISS-ICP](https://github.com/PRBonn/kiss-icp) | 3D LiDAR | 1500 | 2022 | 2024 |  University of Bonn | Germany |
 | [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) | Visual | 1500 | 2019 | 2024 |  Laboratory for Information & Decision Systems (LIDS) MIT | USA |
+| [FAST-LIVO](https://github.com/hku-mars/FAST-LIVO) | Visual 3D LiDAR | 1200 | 2022 | 2024 |  Hong Kong University of Science and Technology (HKUST) | China |
 | [NeRF-SLAM](https://github.com/ToniRV/NeRF-SLAM) | Visual | 1200 | 2022 | 2023 |  Massachusetts Institute of Technology (MIT) | USA |
+| [FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2) | Visual 3D LiDAR | 996 | 2024 | 2024 |  Hong Kong University of Science and Technology (HKUST) | China |
 | [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
 | [SuMa++](https://github.com/PRBonn/semantic_suma) | 3D LiDAR | 911 | 2019 | 2024 |  University of Bonn | Germany |
 | [AirSLAM](https://github.com/sair-lab/AirSLAM) | Visual | 737 | 2022 | 2024 |  Nanyang Technological University | Singapore |

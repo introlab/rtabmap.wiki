@@ -36,6 +36,8 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Visual 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | China |
 | [LiDAR S-Graphs](https://github.com/snt-arg/lidar_situational_graphs) | 3D LiDAR |  215 | 2019 | 2024 | University of Luxembourg | Luxembourg |
 | [LE-VINS](https://github.com/i2Nav-WHU/LE-VINS) | Visual 3D LiDAR |  96 | 2024 | 2024 | Wuhan University | China |
+| [RI-LIO](https://github.com/RoboFeng/RI-LIO) | Visual 3D LiDAR |  64 | 2023 | 2023 | Engineering Laboratory for Intelligent Industrial Vision, Chinese Academy of Sciences | China |
+
 | [SLIM](https://github.com/HKUST-Aerial-Robotics/SLIM) | 3D LiDAR |  54 | 2024 | 2024 | Hong Kong University of Science and Technology (HKUST) | China |
 | [Occupancy-SLAM](https://github.com/WANGYINGYU/Occupancy-SLAM) | 2D LiDAR |  11 | 2023 | 2024 | University of Technology Sydney | Australia |
 

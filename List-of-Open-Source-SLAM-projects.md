@@ -32,6 +32,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [GLIM](https://github.com/koide3/glim) | 3D LiDAR |  497 | 2023 | 2024 | National Institute of Advanced Industrial Science and Technology (AIST) | Japan |
 | [MINS](https://github.com/rpng/MINS) | Visual 3D LiDAR |  448 | 2023 | 2024 | University of Delaware | USA |
 | [LOCUS](https://github.com/NeBula-Autonomy/LOCUS) | 3D LiDAR |  355 | 2019 | 2023 |  NASA Jet Propulsion Laboratory, California Institute of Technology | USA |
+| [LIMO-Velo](https://github.com/Huguet57/LIMO-Velo) | 3D LiDAR |  274 | 2022 | 2024 |   UPC Barcelona | Spain |
 | [Coco-LIC](https://github.com/APRIL-ZJU/Coco-LIC) | Visual 3D LiDAR |  247 | 2024 | 2024 |  Institute of Cyber-Systems and Control, Zhejiang University | China |
 | [SR-LIVO](https://github.com/ZikangYuan/sr_livo) | Visual 3D LiDAR |  223 | 2023 | 2024 | University of Hong Kong | Hong Kong |
 | [LiDAR S-Graphs](https://github.com/snt-arg/lidar_situational_graphs) | 3D LiDAR |  215 | 2019 | 2024 | University of Luxembourg | Luxembourg |

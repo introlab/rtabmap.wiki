@@ -4,7 +4,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 
 **Last updated: October 2024**
 
-# Maintained in the last 2-3 years
+# Maintained in the last 2 years
 
 | Approach      | Type | Stars | Created | Last Update | University/Company | Country |
 | ----------- | ----------- |----------- |-----------|-----------| ----------| ----------|

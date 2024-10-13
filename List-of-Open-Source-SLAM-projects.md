@@ -63,6 +63,7 @@ See also: https://github.com/SilenceOverflow/Awesome-SLAM
 | [BLAM](https://github.com/erik-nelson/blam) | 3D LiDAR |  788 | 2016 | 2016 | University of California, Berkeley | USA |
 | [CT-ICP](https://github.com/jedeschaud/ct_icp) | 3D LiDAR |  753 | 2021 | 2022 | MINES ParisTech | France |
 | [DVO SLAM](https://github.com/tum-vision/dvo_slam) | Visual |  636 | 2012 | 2013 | Technische Universität München (TUM) | Germany |
+| [D-LIOM](https://github.com/peterWon/D-LIOM) | 3D Lidar |  288 | 2021 | 2022 | School of Software Engineering, Tongji University | China |
 | [CoSLAM](https://github.com/danping/CoSLAM) | Visual |  287 | 2013 | 2018 | National University of Singapore (NUS)| Singapore |
 | [ethzasl icp mapping](https://github.com/ethz-asl/ethzasl_icp_mapping) | 2D-3D LiDAR |  272 | 2011 | 2019 | ETH Zurich (ETHZ-ASL) | Switzerland |
 | [VIDO-SLAM](https://github.com/bxh1/VIDO-SLAM) | Visual |  188 | 2021 | 2021 | Australian National University | Australia |

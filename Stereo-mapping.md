@@ -72,7 +72,8 @@ _To use a any stereo camera with RTAB-Map under ROS, refer to [stereo configurat
  * Make sure the input rate is set to 20 Hz like the video. Click "Calibrate", you should see the Calibration dialog opening and already processing the calibration video:
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video2.jpeg)
  * If you use your own calibration video, move the chessboard as in this demonstration video (x axis, y axis, size and skew).
- * Wait until the button "Calibrate" is enabled (don't forget to set the chessboard size, here is 0.033 m), then click on it to start the calibration (**it may take a couple of minutes!**):
+ * Wait until the button "Calibrate" is enabled (don't forget to set the chessboard size, here is 0.033 m), you can also click on "Unlock" checkbox if it didn't turn enabled by the end of the video.
+ * Click on "Calibrate" to start the calibration (**it may take a couple of minutes!**):
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video3.jpeg)
  ![stereo](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Stereo_indoor/video4.jpeg)
  * When the calibration is done, click on "Export calibration (*.yaml)". Don't change the saving folder, which is the one used to look for calibration files:

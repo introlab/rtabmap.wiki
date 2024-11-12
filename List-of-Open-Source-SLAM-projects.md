@@ -6,7 +6,7 @@ See also:
 
 **Last updated: October 2024**
 
-# Maintained in the last 2 years
+# Maintained in the past 2 years
 
 | Approach      | Type | Stars | Created | Last Update | University/Company | Country |
 | ----------- | ----------- |----------- |-----------|-----------| ----------| ----------|

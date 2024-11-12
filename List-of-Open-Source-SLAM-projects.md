@@ -29,6 +29,7 @@ See also:
 | [FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2) | Visual 3D LiDAR | 996 | 2024 | 2024 |  Hong Kong University of Science and Technology (HKUST) | Hong Kong |
 | [OpenVSLAM](https://github.com/stella-cv/stella_vslam) | Visual | 915 | 2021 | 2024 |  Nagoya University | Japan |
 | [SuMa++](https://github.com/PRBonn/semantic_suma) | 3D LiDAR | 911 | 2019 | 2024 |  University of Bonn | Germany |
+| [R-VIO](https://github.com/rpng/R-VIO) | Visual | 756 | 2019 | 2023 | University of Delaware | USA |
 | [CT-ICP](https://github.com/jedeschaud/ct_icp) | 3D LiDAR |  753 | 2021 | 2022 | MINES ParisTech | France |
 | [AirSLAM](https://github.com/sair-lab/AirSLAM) | Visual | 737 | 2022 | 2024 |  Nanyang Technological University | Singapore |
 | [GMapping](https://github.com/ros-perception/slam_gmapping) | 2D LiDAR |  667 | 2009 | 2024 | University of Freiburg | Germany |

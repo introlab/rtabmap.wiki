@@ -6,7 +6,7 @@
     * [Mac OS X](https://github.com/introlab/rtabmap/wiki/Installation#macosx)
     * [iOS](https://github.com/introlab/rtabmap/wiki/Installation#ios)
     * [Windows](https://github.com/introlab/rtabmap/wiki/Installation#windows)
-    * [Tango](https://play.google.com/store/apps/details?id=com.introlab.rtabmap)
+    * [Tango](https://github.com/introlab/rtabmap/wiki/installation#rtab-map-tango-apk)
     * [Raspberry Pi](https://github.com/introlab/rtabmap/wiki/Installation#raspberrypi)
     * [Docker](https://github.com/introlab/rtabmap/wiki/Installation#docker)
     * [Sensor Issues](https://github.com/introlab/rtabmap/wiki/Installation#issues)

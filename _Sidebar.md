@@ -6,6 +6,7 @@
     * [Mac OS X](https://github.com/introlab/rtabmap/wiki/Installation#macosx)
     * [iOS](https://github.com/introlab/rtabmap/wiki/Installation#ios)
     * [Windows](https://github.com/introlab/rtabmap/wiki/Installation#windows)
+    * [ARCore](https://github.com/introlab/rtabmap/wiki/installation#rtab-map-arcore-apk)
     * [Tango](https://github.com/introlab/rtabmap/wiki/installation#rtab-map-tango-apk)
     * [Raspberry Pi](https://github.com/introlab/rtabmap/wiki/Installation#raspberrypi)
     * [Docker](https://github.com/introlab/rtabmap/wiki/Installation#docker)

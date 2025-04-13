@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=N3YlncWbMto
 
 ## Export to MeshLab
 
-1. Download this database: [2loops_workspace_3IT.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/2loops_workspace_3IT.db)
+1. Download this database: [2loops_workspace_3IT_updated.db](https://raw.githubusercontent.com/wiki/introlab/rtabmap/doc/Tutorials/Texture/2loops_workspace_3IT.db)
 2. Open RTAB-Map
 3. Reset all parameters to default settings (Window->Preferences->General Settings (GUI)->Reset all settings)
 4. Open the download database `2loops_workspace_3IT.db`

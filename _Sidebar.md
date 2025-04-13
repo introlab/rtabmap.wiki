@@ -14,7 +14,7 @@
 * [Tutorials](https://github.com/introlab/rtabmap/wiki/Tutorials)
     * [Kinect mapping](https://github.com/introlab/rtabmap/wiki/Kinect-mapping)
     * [Stereo mapping](https://github.com/introlab/rtabmap/wiki/Stereo-mapping)
-    * [Export to MeshLab](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab)
+    * [Export to MeshLab (Bundler-format)](https://github.com/introlab/rtabmap/wiki/Export-Raster-Layers-to-MeshLab-(Bundler-format))
     * [Robust Graph Optimization](https://github.com/introlab/rtabmap/wiki/Robust-Graph-Optimization)
     * [Depth Calibration](https://github.com/introlab/rtabmap/wiki/Depth-Calibration)
     * [Change parameters](https://github.com/introlab/rtabmap/wiki/Change-parameters)

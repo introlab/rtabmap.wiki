@@ -482,6 +482,8 @@ To build rtabmap with camera drivers or other dependencies not available in vcpk
  ```
  vcpkg install ceres g2o octomap zlib sqlite3 opencv[contrib,nonfree] pcl[qt,vtk] yaml-cpp --clean-after-build
 ``` 
+ * With latest vcpkg version, make sure to use this PR (https://github.com/microsoft/vcpkg/pull/45000) to avoid g2o's libraries linking issues.
+
 Then build rtabmap manually (with a Visual Studio solution):
  ```
  git clone https://github.com/introlab/rtabmap.git

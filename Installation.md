@@ -345,7 +345,7 @@ For packages built from source, normally they should build from their latest ver
    ```bash
    git clone https://github.com/borglab/gtsam.git
    cd gtsam 
-   git checkout ab92779b25b04b376fbbd1846bbbd21904c50e7a
+   git checkout 4.2.0
    mkdir build
    cd build
    cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON .. 
@@ -356,7 +356,7 @@ For packages built from source, normally they should build from their latest ver
    ```bash
    git clone https://github.com/ethz-asl/libnabo.git
    cd libnabo 
-   git checkout 3cab7eed92bd5d4aed997347b8c8a2692a83a532
+   git checkout 1.1.2
    mkdir build
    cd build
    cmake .. 
@@ -365,7 +365,7 @@ For packages built from source, normally they should build from their latest ver
 
    git clone https://github.com/ethz-asl/libpointmatcher.git
    cd libpointmatcher 
-   git checkout 76f99fce0fe69e6384102a0343fdf8d262626e1f
+   git checkout 1.4.4
    mkdir build
    cd build
    cmake .. 

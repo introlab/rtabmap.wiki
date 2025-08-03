@@ -66,7 +66,7 @@ Tutorial about mapping an environment using a handheld Kinect. ![Analytics](http
 
 * When the background turns RED, it means that odometry cannot be computed, i.e. the odometry is lost and the mapping cannot continue. These  events would cause RED screens:
 
-    1. Featureless environments: white walls, uniform texture, dark areas, etc. Without enough features, odometry cannot be computed. Odometry quality would be over 100 for environments with enough visual features.
+    1. Featureless environments: white walls, uniform texture, dark areas, etc. Without enough features, odometry cannot be computed. Odometry quality should be over 100 for environments with enough visual features.
     2. "Empty space" environments: For sensors like the Kinect, good features are within around 0.4 to 4 meters of the sensor. For example, if you point the sensor over a clear area where there are no objects under 4 meters, there are good chances that the odometry will lose tracking.
     3. Too fast camera motion for the framerate: If the camera is moved too fast, there will be less features to match between successive frames. RGB images can be also blurry depending of the camera, which decreases the number of good visual matches between frames.
     4. A misalignment between the depth and RGB images: If the depth of the visual features is wrong, this would have a negative impact on the odometry. Make sure that depth images are correctly registered to RGB images like [here](https://github.com/introlab/rtabmap/wiki/Installation#depth-not-registered-to-rgb). 

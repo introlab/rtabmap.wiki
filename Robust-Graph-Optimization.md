@@ -33,9 +33,9 @@ In the Preferences dialog under RGBD-SLAM panel and "Graph optimization" group, 
 If you are using ROS, you can set the parameters of the rtabmap node like that in a launch file:
 ```xml
 <node name="rtabmap" pkg="rtabmap_ros" type="rtabmap">
-   <param name="RGBD/OptimizeStrategy" type="string" value="2"/> <!-- g2o=1, GTSAM=2 -->
-   <param name="RGBD/OptimizeRobust" type="string" value="true"/>
-   <param name="RGBD/OptimizeMaxError" type="string" value="0"/> <!-- should be 0 if RGBD/OptimizeRobust is true -->
+   <param name="Optimizer/Strategy" type="string" value="2"/> <!-- g2o=1, GTSAM=2 -->
+   <param name="Optimizer/Robust" type="string" value="true"/>
+   <param name="RGBD/OptimizeMaxError" type="string" value="0"/> <!-- should be 0 if Optimizer/Robust is true -->
    ...
 </node>
 ```
@@ -110,24 +110,24 @@ The same box has been placed at two different locations (see green and red recta
 First, we will see how the robust approaches perform on this new database in a single session, then we will test again by splitting the database into two sessions.
 
 ### Single session without GPS
-Here are some results when processing the database as a single session. We set `Rtabmap/WithGPS=false` to not use GPS values in the database for likelihood computation.
-* Without robust approaches (`RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=0`), loop closures are found between opposite boxes and between the first and last images:
+Here are some results when processing the database as a single session. We set `Rtabmap/LoopGPS=false` to not use GPS values in the database for likelihood computation.
+* Without robust approaches (`Optimizer/Robust=false` and `RGBD/OptimizeMaxError=0`), loop closures are found between opposite boxes and between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/single_session_not_robust.png]]
-* With Vertigo (`RGBD/OptimizeRobust=true` and `RGBD/OptimizeMaxError=0`), loop closures are ignored between opposite boxes and between the first and last images (note that by tuning covariance of odometry, the loop closure between first and last images wouldn't have been ignored):
+* With Vertigo (`Optimizer/Robust=true` and `RGBD/OptimizeMaxError=0`), loop closures are ignored between opposite boxes and between the first and last images (note that by tuning covariance of odometry, the loop closure between first and last images wouldn't have been ignored):
 [[doc/Tutorials/RobustGraphOptimization/single_session_vertigo.png]]
-* With max optimization error: `RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=3`, loop closures are rejected between opposite boxes, but accepted between the first and last images:
+* With max optimization error: `Optimizer/Robust=false` and `RGBD/OptimizeMaxError=3`, loop closures are rejected between opposite boxes, but accepted between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/single_session_max_error.png]]
 
 ### Multi session without GPS
-For the multi session example, at node 60 (the pink line in the screenshot), we clicked Edit->"Trigger a new map" to split the database into two sessions so that the opposite images of the same box are not in the same session. This would make the robust approaches detecting large graph deformation not working (for loop closures between the sessions). We set `Rtabmap/WithGPS=false` to not use GPS values in the database for likelihood computation.
-* Without robust approaches (`RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=0`), loop closures are accepted between opposite boxes and between the first and last images:
+For the multi session example, at node 60 (the pink line in the screenshot), we clicked Edit->"Trigger a new map" to split the database into two sessions so that the opposite images of the same box are not in the same session. This would make the robust approaches detecting large graph deformation not working (for loop closures between the sessions). We set `Rtabmap/LoopGPS=false` to not use GPS values in the database for likelihood computation.
+* Without robust approaches (`Optimizer/Robust=false` and `RGBD/OptimizeMaxError=0`), loop closures are accepted between opposite boxes and between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/multi_session_not_robust.png]]
-* With Vertigo (`RGBD/OptimizeRobust=true` and `RGBD/OptimizeMaxError=0`), loop closures are accepted between opposite boxes, but ignored between the first and last images:
+* With Vertigo (`Optimizer/Robust=true` and `RGBD/OptimizeMaxError=0`), loop closures are accepted between opposite boxes, but ignored between the first and last images:
 [[doc/Tutorials/RobustGraphOptimization/multi_session_vertigo.png]]
-* With max optimization error: `RGBD/OptimizeRobust=false` and `RGBD/OptimizeMaxError=3`, loop closures are found between opposite boxes, but rejected between the first and last images.
+* With max optimization error: `Optimizer/Robust=false` and `RGBD/OptimizeMaxError=3`, loop closures are found between opposite boxes, but rejected between the first and last images.
 [[doc/Tutorials/RobustGraphOptimization/multi_session_max_error.png]]
 
 ### Multi session With GPS
-We set `Rtabmap/WithGPS=true` to use GPS values in the database for likelihood computation and `RGBD/LocalRadius=20`. In GUI, parameter `Rtabmap/WithGPS` is under Preferences->"Loop Closure detection" panel and parameter `RGBD/LocalRadius` is under RGBD-SLAM panel. Without or with robust approaches, they give all the same results: loop closures are not found between opposite boxes (outside GPS radius), but accepted between the first and last images. The green dots on right show which locations are used for loop closure detection within local radius of current GPS location:
+We set `Rtabmap/LoopGPS=true` to use GPS values in the database for likelihood computation and `RGBD/LocalRadius=20`. In GUI, parameter `Rtabmap/LoopGPS` is under Preferences->"Loop Closure detection" panel and parameter `RGBD/LocalRadius` is under RGBD-SLAM panel. Without or with robust approaches, they give all the same results: loop closures are not found between opposite boxes (outside GPS radius), but accepted between the first and last images. The green dots on right show which locations are used for loop closure detection within local radius of current GPS location:
 
 [[doc/Tutorials/RobustGraphOptimization/multi_session_gps.png]]

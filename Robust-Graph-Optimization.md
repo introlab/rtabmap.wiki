@@ -33,9 +33,9 @@ In the Preferences dialog under RGBD-SLAM panel and "Graph optimization" group, 
 If you are using ROS, you can set the parameters of the rtabmap node like that in a launch file:
 ```xml
 <node name="rtabmap" pkg="rtabmap_ros" type="rtabmap">
-   <param name="Optimizer/Strategy" type="string" value="2"/> <!-- g2o=1, GTSAM=2 -->
-   <param name="Optimizer/Robust" type="string" value="true"/>
-   <param name="RGBD/OptimizeMaxError" type="string" value="0"/> <!-- should be 0 if Optimizer/Robust is true -->
+   <param name="Optimizer/Strategy" type="int" value="2"/> <!-- g2o=1, GTSAM=2 -->
+   <param name="Optimizer/Robust" type="bool" value="true"/>
+   <param name="RGBD/OptimizeMaxError" type="double" value="0"/> <!-- should be 0 if Optimizer/Robust is true -->
    ...
 </node>
 ```

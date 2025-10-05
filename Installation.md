@@ -482,7 +482,7 @@ The rtabmap port in vcpkg is kept up to date by Microsoft team members and commu
 
 To build rtabmap with camera drivers or other dependencies not available in vcpkg, you may use vcpkg just for those dependencies:
  ```
- vcpkg install ceres g2o octomap zlib sqlite3 opencv[contrib,nonfree] pcl[qt,vtk] yaml-cpp --clean-after-build
+ vcpkg install ceres g2o octomap zlib sqlite3 opencv[contrib,nonfree] pcl[qt,vtk] yaml-cpp boost-crc --clean-after-build
 ``` 
  * **g2o issue**: With latest vcpkg version, make sure to use this PR (https://github.com/microsoft/vcpkg/pull/45000) to avoid g2o's libraries linking issues.
 

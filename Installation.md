@@ -394,7 +394,7 @@ For packages built from source, normally they should build from their latest ver
     make package
  
     # Packaging will be finished but the resulting App 
-    # cannot be started because signature issue (killed on start).
+    # cannot be started because of a signing issue (killed on start).
     # Find a valid xcode certificate in "keychain Access" app,
     # then use full common name. Example:
     cd _CPack_Packages/Darwin/DragNDrop/RTABMap-0.21.0-Darwin/ALL_IN_ONE

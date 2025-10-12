@@ -352,6 +352,8 @@ For packages built from source, normally they should build from their latest ver
    make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
+   * Note that with latest homebrew's boost version (1.89), there is no boost "system" component anymore, manually remove the three spots referencing "system" in `cmake/HandleBoost.cmake` of gtsam. 
+   * You may also increase the minimum cmake version required from 3.0 to 3.5 on the files mentioned if you get the corresponding error.
 * Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
    ```bash
    git clone https://github.com/ethz-asl/libnabo.git
@@ -372,6 +374,7 @@ For packages built from source, normally they should build from their latest ver
    make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
+   * Note that with latest homebrew's boost version (1.89), there is no boost "system" component anymore, manually remove "system" from the `find_package(boost ...)` in top CMakelists.txt of libpointmatcher.
 
 * Install SDK of the camera you want to use.
 

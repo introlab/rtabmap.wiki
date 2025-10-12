@@ -404,7 +404,7 @@ For packages built from source, normally they should build from their latest ver
    sudo make install
    ```
    * Note that with latest homebrew's boost version (1.89), there is no boost "system" component anymore, manually remove "system" from the `find_package(boost ...)` in top CMakelists.txt of libpointmatcher.
-   ```
+   ```diff
    diff --git a/CMakeLists.txt b/CMakeLists.txt
    index 9dabfd0..7b73418 100644
    --- a/CMakeLists.txt

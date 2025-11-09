@@ -167,12 +167,12 @@ $ docker pull introlab3it/rtabmap:focal
 
 * Run image:
    ```bash
-    # those following 3 lines would need to be done only one time
-    export XAUTH=/tmp/.docker.xauth
-    touch $XAUTH
-    xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
+   # those following 3 lines would need to be done only one time
+   export XAUTH=/tmp/.docker.xauth
+   touch $XAUTH
+   xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
 
-    docker run -it --rm \
+   docker run -it --rm \
       --privileged \
       --env="DISPLAY=$DISPLAY" \
       --env="QT_X11_NO_MITSHM=1" \

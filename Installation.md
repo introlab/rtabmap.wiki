@@ -352,7 +352,10 @@ For packages built from source, normally they should build from their latest ver
    make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
-   * Note that with latest homebrew's Eigen version (5.0.1), there are some compilation errors that can be fixed by this patch: 
+   * Note that with latest homebrew's Eigen version (5.0.1), there are some compilation errors that can be fixed by this patch:
+   <details>
+   <summary> GTSAM patch for Eigen version 5.0.1 </summary> 
+   
    ```diff
    diff --git a/gtsam/base/Matrix.h b/gtsam/base/Matrix.h
    index cfedf6d8c..9c9771407 100644
@@ -420,6 +423,7 @@ For packages built from source, normally they should build from their latest ver
     
         /** Apply operator A */
    ```
+   </details>
 * Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
    ```bash
    git clone https://github.com/ethz-asl/libnabo.git
@@ -430,7 +434,101 @@ For packages built from source, normally they should build from their latest ver
    cmake .. 
    make -j$(sysctl -n hw.logicalcpu)
    sudo make install
+   ```
+   <details>
+   <summary>libnabo patch for latest eigen and gcc 14</summary>
 
+   ```diff
+   diff --git a/CMakeLists.txt b/CMakeLists.txt
+   index a5f0c44..69340e4 100644
+   --- a/CMakeLists.txt
+   +++ b/CMakeLists.txt
+   @@ -78,18 +78,18 @@ elseif ()
+    	endif ()
+    endif ()
+    
+   -# enable C++11 support.
+   +# enable C++14 support (required by recent Eigen versions).
+    if (CMAKE_VERSION VERSION_LESS "3.1")
+    	if (MSVC)
+    		message(FATAL_ERROR "CMake version 3.1 or later is required to compile ${PROJECT_NAME} with Microsoft Visual C++")
+    	endif ()
+    	if (CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+   -		set (CMAKE_CXX_FLAGS "-std=c++0x ${CMAKE_CXX_FLAGS}")
+   +		set (CMAKE_CXX_FLAGS "-std=c++14 ${CMAKE_CXX_FLAGS}")
+    	else ()
+   -		set (CMAKE_CXX_FLAGS "-std=c++11 ${CMAKE_CXX_FLAGS}")
+   +		set (CMAKE_CXX_FLAGS "-std=c++14 ${CMAKE_CXX_FLAGS}")
+    	endif ()
+    else ()
+   -	set (CMAKE_CXX_STANDARD 11)
+   +	set (CMAKE_CXX_STANDARD 14)
+    endif ()
+    
+    #======================== External Dependencies ===============================
+   diff --git a/experimental/kdtree_cpu.cpp b/experimental/kdtree_cpu.cpp
+   index 302b672..d63fcd3 100644
+   --- a/experimental/kdtree_cpu.cpp
+   +++ b/experimental/kdtree_cpu.cpp
+   @@ -31,6 +31,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    
+    #include "nabo_experimental.h"
+    #include "../nabo/index_heap.h"
+   +#include <cassert>
+    #include <iostream>
+    #include <stdexcept>
+    #include <limits>
+   diff --git a/nabo/kdtree_cpu.cpp b/nabo/kdtree_cpu.cpp
+   index cb1f8d1..52a444f 100644
+   --- a/nabo/kdtree_cpu.cpp
+   +++ b/nabo/kdtree_cpu.cpp
+   @@ -37,6 +37,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #include <queue>
+    #include <algorithm>
+    #include <utility>
+   +#include <cassert>
+    #ifdef HAVE_OPENMP
+    #include <omp.h>
+    #endif
+   diff --git a/nabo/kdtree_opencl.cpp b/nabo/kdtree_opencl.cpp
+   index 5a9fee2..fb1345f 100644
+   --- a/nabo/kdtree_opencl.cpp
+   +++ b/nabo/kdtree_opencl.cpp
+   @@ -33,6 +33,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    
+    #include "nabo_private.h"
+    #include "index_heap.h"
+   +#include <cassert>
+    #include <iostream>
+    #include <sstream>
+    #include <fstream>
+   diff --git a/tests/knnshow.cpp b/tests/knnshow.cpp
+   index 6f4d3fc..c612378 100644
+   --- a/tests/knnshow.cpp
+   +++ b/tests/knnshow.cpp
+   @@ -30,6 +30,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    */
+    
+    #include "nabo/nabo.h"
+   +#include <cassert>
+    #include <iostream>
+    #include <fstream>
+    #include <stdexcept>
+   diff --git a/tests/knnvalidate.cpp b/tests/knnvalidate.cpp
+   index 2430249..2a7dcc4 100644
+   --- a/tests/knnvalidate.cpp
+   +++ b/tests/knnvalidate.cpp
+   @@ -32,6 +32,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+    #include "nabo/nabo.h"
+    #include "helpers.h"
+    //#include "experimental/nabo_experimental.h"
+   +#include <cassert>
+    #include <iostream>
+    #include <fstream>
+    #include <stdexcept>
+   ```
+   </details>
+   ```bash
    git clone https://github.com/ethz-asl/libpointmatcher.git
    cd libpointmatcher 
    git checkout 1.4.4
@@ -440,7 +538,9 @@ For packages built from source, normally they should build from their latest ver
    make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
-   * Note that with latest homebrew's boost version (1.89), there is no boost "system" component anymore, manually remove "system" from the `find_package(boost ...)` in top CMakelists.txt of libpointmatcher and its cmake's config.
+   <details>
+   <summary>libpointmatcher patch for boost compilation errors</summary>
+
    ```diff
    diff --git a/CMakeLists.txt b/CMakeLists.txt
    index 9dabfd0..7b73418 100644
@@ -453,8 +553,8 @@ For packages built from source, normally they should build from their latest ver
    -find_package(Boost REQUIRED COMPONENTS thread system program_options date_time)
    +find_package(Boost REQUIRED COMPONENTS thread program_options date_time)
     if (Boost_MINOR_VERSION GREATER 47)
-   -       find_package(Boost REQUIRED COMPONENTS thread system program_options date_time chrono)
-   +       find_package(Boost REQUIRED COMPONENTS thread program_options date_time chrono)
+   -	find_package(Boost REQUIRED COMPONENTS thread system program_options date_time chrono)
+   +	find_package(Boost REQUIRED COMPONENTS thread program_options date_time chrono)
     endif ()
     
     #--------------------
@@ -473,7 +573,10 @@ For packages built from source, normally they should build from their latest ver
    +  find_package(Boost COMPONENTS thread program_options date_time chrono REQUIRED)
     endif ()
     include(${CMAKE_CURRENT_LIST_DIR}/libpointmatcher-config.cmake)
+    
+   
    ```
+   </details>
 
 * Install SDK of the camera you want to use.
 

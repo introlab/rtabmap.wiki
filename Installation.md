@@ -357,6 +357,24 @@ For packages built from source, normally they should build from their latest ver
    <summary> GTSAM patch for Eigen version 5.0.1 </summary> 
    
    ```diff
+   diff --git a/cmake/HandleEigen.cmake b/cmake/HandleEigen.cmake
+   index b3b4f66b6..651cd1009 100644
+   --- a/cmake/HandleEigen.cmake
+   +++ b/cmake/HandleEigen.cmake
+   @@ -59,7 +59,12 @@ else()
+    endif()
+    
+    # Detect Eigen version:
+   -set(EIGEN_VER_H "${GTSAM_EIGEN_INCLUDE_FOR_BUILD}/Eigen/src/Core/util/Macros.h")
+   +# Since Eigen 5.0.0 the version macros moved from Eigen/src/Core/util/Macros.h
+   +# to a dedicated Eigen/Version header, so check the new location first.
+   +set(EIGEN_VER_H "${GTSAM_EIGEN_INCLUDE_FOR_BUILD}/Eigen/Version")
+   +if (NOT EXISTS ${EIGEN_VER_H})
+   +    set(EIGEN_VER_H "${GTSAM_EIGEN_INCLUDE_FOR_BUILD}/Eigen/src/Core/util/Macros.h")
+   +endif()
+    if (EXISTS ${EIGEN_VER_H})
+        file(READ "${EIGEN_VER_H}" STR_EIGEN_VERSION)
+    
    diff --git a/gtsam/base/Matrix.h b/gtsam/base/Matrix.h
    index cfedf6d8c..9c9771407 100644
    --- a/gtsam/base/Matrix.h

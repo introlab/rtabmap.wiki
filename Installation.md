@@ -345,43 +345,80 @@ For packages built from source, normally they should build from their latest ver
    ```bash
    git clone https://github.com/borglab/gtsam.git
    cd gtsam 
-   git checkout 4.2.0
+   git checkout 4.2.1
    mkdir build
    cd build
-   cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON .. 
+   cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_WITH_TBB=OFF -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_TESTS=OFF -DGTSAM_BUILD_UNSTABLE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON -DCMAKE_POLICY_VERSION_MINIMUM=3.5 .. 
    make -j$(sysctl -n hw.logicalcpu)
    sudo make install
    ```
-   * Note that with latest homebrew's boost version (1.89), there is no boost "system" component anymore, manually remove the three spots referencing "system" in `cmake/HandleBoost.cmake` of gtsam. 
-   * You may also increase the minimum cmake version required from 3.0 to 3.5 on the files mentioned if you get the corresponding error.
+   * Note that with latest homebrew's Eigen version (5.0.1), there are some compilation errors that can be fixed by this patch: 
    ```diff
-   diff --git a/cmake/HandleBoost.cmake b/cmake/HandleBoost.cmake
-   index 6c742cfe5..b9348ee7a 100644
-   --- a/cmake/HandleBoost.cmake
-   +++ b/cmake/HandleBoost.cmake
-   @@ -23,12 +23,12 @@ endif()
+   diff --git a/gtsam/base/Matrix.h b/gtsam/base/Matrix.h
+   index cfedf6d8c..9c9771407 100644
+   --- a/gtsam/base/Matrix.h
+   +++ b/gtsam/base/Matrix.h
+   @@ -54,7 +54,7 @@ using Matrix7##N = Eigen::Matrix<double, 7, N>;  \
+    using Matrix8##N = Eigen::Matrix<double, 8, N>;  \
+    using Matrix9##N = Eigen::Matrix<double, 9, N>;  \
+    static const Eigen::MatrixBase<Matrix##N>::IdentityReturnType I_##N##x##N = Matrix##N::Identity(); \
+   -static const Eigen::MatrixBase<Matrix##N>::ConstantReturnType Z_##N##x##N = Matrix##N::Zero();
+   +static const decltype(Matrix##N::Zero()) Z_##N##x##N = Matrix##N::Zero();
     
-    # Store these in variables so they are automatically replicated in GTSAMConfig.cmake and such.
-    set(BOOST_FIND_MINIMUM_VERSION 1.65)
-   -set(BOOST_FIND_MINIMUM_COMPONENTS serialization system filesystem thread program_options date_time timer chrono regex)
-   +set(BOOST_FIND_MINIMUM_COMPONENTS serialization filesystem thread program_options date_time timer chrono regex)
+    GTSAM_MAKE_MATRIX_DEFS(1)
+    GTSAM_MAKE_MATRIX_DEFS(2)
+   diff --git a/gtsam/base/Vector.h b/gtsam/base/Vector.h
+   index f7923ff88..5410393f6 100644
+   --- a/gtsam/base/Vector.h
+   +++ b/gtsam/base/Vector.h
+   @@ -27,6 +27,7 @@
     
-    find_package(Boost ${BOOST_FIND_MINIMUM_VERSION} COMPONENTS ${BOOST_FIND_MINIMUM_COMPONENTS})
+    #include <gtsam/global_includes.h>
+    #include <Eigen/Core>
+   +#include <cassert>
+    #include <iosfwd>
+    #include <list>
     
-    # Required components
-   -if(NOT Boost_SERIALIZATION_LIBRARY OR NOT Boost_SYSTEM_LIBRARY OR NOT Boost_FILESYSTEM_LIBRARY OR
-   +if(NOT Boost_SERIALIZATION_LIBRARY OR NOT Boost_FILESYSTEM_LIBRARY OR
-        NOT Boost_THREAD_LIBRARY OR NOT Boost_DATE_TIME_LIBRARY)
-      message(FATAL_ERROR "Missing required Boost components >= v1.65, please install/upgrade Boost or configure your search paths.")
-    endif()
-   @@ -37,7 +37,6 @@ option(GTSAM_DISABLE_NEW_TIMERS "Disables using Boost.chrono for timing" OFF)
-    # Allow for not using the timer libraries on boost < 1.48 (GTSAM timing code falls back to old timer library)
-    set(GTSAM_BOOST_LIBRARIES
-      Boost::serialization
-   -  Boost::system
-      Boost::filesystem
-      Boost::thread
-      Boost::date_time
+   @@ -42,14 +43,14 @@ typedef Eigen::Matrix<double, 1, 1> Vector1;
+    typedef Eigen::Vector2d Vector2;
+    typedef Eigen::Vector3d Vector3;
+    
+   -static const Eigen::MatrixBase<Vector2>::ConstantReturnType Z_2x1 = Vector2::Zero();
+   -static const Eigen::MatrixBase<Vector3>::ConstantReturnType Z_3x1 = Vector3::Zero();
+   +static const decltype(Vector2::Zero()) Z_2x1 = Vector2::Zero();
+   +static const decltype(Vector3::Zero()) Z_3x1 = Vector3::Zero();
+    
+    // Create handy typedefs and constants for vectors with N>3
+    // VectorN and Z_Nx1, for N=1..9
+    #define GTSAM_MAKE_VECTOR_DEFS(N)                \
+      using Vector##N = Eigen::Matrix<double, N, 1>; \
+   -  static const Eigen::MatrixBase<Vector##N>::ConstantReturnType Z_##N##x1 = Vector##N::Zero();
+   +  static const decltype(Vector##N::Zero()) Z_##N##x1 = Vector##N::Zero();
+    
+    GTSAM_MAKE_VECTOR_DEFS(4)
+    GTSAM_MAKE_VECTOR_DEFS(5)
+   diff --git a/gtsam/linear/iterative.h b/gtsam/linear/iterative.h
+   index 22f65b8de..20a0c936e 100644
+   --- a/gtsam/linear/iterative.h
+   +++ b/gtsam/linear/iterative.h
+   @@ -61,7 +61,7 @@ namespace gtsam {
+    
+        /** Apply operator A'*e */
+        Vector operator^(const Vector& e) const {
+   -      return A_ ^ e;
+   +      return gtsam::operator^(A_, e);
+        }
+    
+        /**
+   @@ -71,7 +71,7 @@ namespace gtsam {
+    
+        /** gradient of objective function 0.5*|Ax-b_|^2 at x = A_'*(Ax-b_) */
+        Vector gradient(const Vector& x) const {
+   -      return A() ^ (A() * x - b());
+   +      return gtsam::operator^(A(), Vector(A() * x - b()));
+        }
+    
+        /** Apply operator A */
    ```
 * Optional but recommended if you use ICP: Build/install [libpointmatcher](https://github.com/ethz-asl/libpointmatcher).
    ```bash

@@ -690,7 +690,7 @@ Note that the installation script has been tested on **Apple Silicon only**. The
 _Updated March 2023_
 #### vcpkg
 
-You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager. Set environment variable `VCPKG_DEFAULT_TRIPLET=x64-windows` for convenience. **WARNING**: you should have at least 30-35 GB space left on your hard drive to avoid vcpkg compilation failures. Instructions below will assume you are using `x64-windows` triplet by default. From a "x64 visual studio command prompt" (Administrator mode):
+You can download and install rtabmap using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager. Set environment variable `VCPKG_DEFAULT_TRIPLET=x64-windows` for convenience. **WARNING**: you should have at least 30-35 GB space left on your hard drive to avoid vcpkg compilation failures. Instructions below will assume you are using `x64-windows` triplet by default. From a "x64 visual studio command prompt":
  ```
  git clone https://github.com/Microsoft/vcpkg.git
  cd vcpkg

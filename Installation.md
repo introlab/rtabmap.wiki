@@ -701,7 +701,7 @@ You can download and install rtabmap using the [vcpkg](https://github.com/Micros
  # If qtdeclarative step is failing, try reducing path length of 
  # the build tree and decrease parallel jobs (RAM issue):
  set VCPKG_MAX_CONCURRENCY=4
- vcpkg install rtabmap[tools] --x-buildtrees-root=C:\b
+ vcpkg install rtabmap[tools] --clean-after-build --x-buildtrees-root=C:\b
  ```
 The rtabmap port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.
 

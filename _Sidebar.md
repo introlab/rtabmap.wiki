@@ -24,6 +24,7 @@
     * [Benchmark](https://github.com/introlab/rtabmap/wiki/Benchmark)
     * [Plot statistics](https://github.com/introlab/rtabmap/wiki/Plot-statistics)
     * [ICP](https://github.com/introlab/rtabmap/wiki/ICP)
+    * [Learned features with ONNX](https://github.com/introlab/rtabmap/wiki/Learned-Features-with-ONNX)
     * [IROS 2014 Kinect Challenge](https://github.com/introlab/rtabmap/wiki/IROS-2014-Kinect-Challenge)
     * [C++ RGB-D Mapping](https://github.com/introlab/rtabmap/wiki/Cplusplus-RGBD-Mapping)
     * [C++ Loop closure detection](https://github.com/introlab/rtabmap/wiki/Cplusplus-Loop-Closure-Detection)

@@ -101,6 +101,7 @@ Visit [rtabmap_ros](https://github.com/introlab/rtabmap_ros#rtabmap_ros-) for in
         ```
     * (Recommended) [GTSAM](https://gtsam.org/get_started/):
         * Install via PPA to avoid building from source. If you install from source (version>=4), make sure to build with `cmake -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON`.
+    * (Optional) [ONNX Runtime](https://onnxruntime.ai): learned features and matchers (SuperPoint, LightGlue...) on CPU or GPU, built with `cmake -DWITH_ONNXRUNTIME=ON`. See [Learned features with ONNX](https://github.com/introlab/rtabmap/wiki/Learned-Features-with-ONNX).
     * (Optional) [cvsba](https://github.com/willdzeng/cvsba): Follow installation instructions from [here](https://github.com/willdzeng/cvsba). Their installation is not standard CMake, you need these extra steps so RTAB-Map can find it:
         ```bash
         $ mkdir /usr/local/lib/cmake/cvsba 

@@ -1,3 +1,5 @@
+_**Experimental**_: https://github.com/introlab/rtabmap/pull/1816
+
 RTAB-Map can use learned local features (SuperPoint, ALIKED, DISK, XFeat...) and learned matchers (LightGlue, SuperGlue) exported to [ONNX](https://onnx.ai) files, run in C++ by [ONNX Runtime](https://onnxruntime.ai) on the CPU or on a GPU (CUDA, TensorRT, OpenVINO). Unlike the Python-based `PyDetector`/`PyMatcher`, no Python or PyTorch is needed at runtime: a model is selected only with its file path.
 
 | Component | Parameter to select it | Model parameter | Example models |
